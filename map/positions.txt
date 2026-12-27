@@ -29047,19 +29047,17 @@
     }
 }
 2133 = {
-    text_position = { x = 1830.50 y = 2118.50 }
+    text_position = { x = 1808.50 y = 2066.50 }
     text_scale = 2.0
-    unit = { x = 1830.50 y = 2118.50 }
-    city = { x = 1830.50 y = 2118.50 }
-    factory = { x = 1830.50 y = 2118.50 }
-    building_construction = { x = 1830.50 y = 2118.50 }
-    military_construction = { x = 1830.50 y = 2118.50 }
+    unit = { x = 1808.50 y = 2066.50 }
+    city = { x = 1808.50 y = 2066.50 }
+    factory = { x = 1808.50 y = 2066.50 }
+    building_construction = { x = 1808.50 y = 2066.50 }
+    military_construction = { x = 1808.50 y = 2066.50 }
     building_position = {
-        fort = { x = 1830.50 y = 2118.50 }
-        railroad = { x = 1830.50 y = 2118.50 }
-        naval_base = { x = 1829.50 y = 2119.50 }
+        fort = { x = 1808.50 y = 2066.50 }
+        railroad = { x = 1808.50 y = 2066.50 }
     }
-    building_rotation = { naval_base = 1.570796 }
 }
 2134 = {
     text_position = { x = 1724.50 y = 1870.50 }
@@ -30294,19 +30292,17 @@
     }
 }
 2220 = {
-    text_position = { x = 1866.50 y = 2100.50 }
+    text_position = { x = 1828.50 y = 2076.50 }
     text_scale = 2.0
-    unit = { x = 1866.50 y = 2100.50 }
-    city = { x = 1866.50 y = 2100.50 }
-    factory = { x = 1866.50 y = 2100.50 }
-    building_construction = { x = 1866.50 y = 2100.50 }
-    military_construction = { x = 1866.50 y = 2100.50 }
+    unit = { x = 1828.50 y = 2076.50 }
+    city = { x = 1828.50 y = 2076.50 }
+    factory = { x = 1828.50 y = 2076.50 }
+    building_construction = { x = 1828.50 y = 2076.50 }
+    military_construction = { x = 1828.50 y = 2076.50 }
     building_position = {
-        fort = { x = 1866.50 y = 2100.50 }
-        railroad = { x = 1866.50 y = 2100.50 }
-        naval_base = { x = 1861.50 y = 2085.50 }
+        fort = { x = 1828.50 y = 2076.50 }
+        railroad = { x = 1828.50 y = 2076.50 }
     }
-    building_rotation = { naval_base = 1.570796 }
 }
 2221 = {
     text_position = { x = 4516.50 y = 1980.50 }
@@ -36672,29 +36668,29 @@
     building_rotation = { naval_base = 0.000000 }
 }
 2666 = {
-    text_position = { x = 1782.50 y = 1584.50 }
+    text_position = { x = 2004.50 y = 1960.50 }
     text_scale = 2.0
-    unit = { x = 1782.50 y = 1584.50 }
-    city = { x = 1782.50 y = 1584.50 }
-    factory = { x = 1782.50 y = 1584.50 }
-    building_construction = { x = 1782.50 y = 1584.50 }
-    military_construction = { x = 1782.50 y = 1584.50 }
+    unit = { x = 2004.50 y = 1960.50 }
+    city = { x = 2004.50 y = 1960.50 }
+    factory = { x = 2004.50 y = 1960.50 }
+    building_construction = { x = 2004.50 y = 1960.50 }
+    military_construction = { x = 2004.50 y = 1960.50 }
     building_position = {
-        fort = { x = 1782.50 y = 1584.50 }
-        railroad = { x = 1782.50 y = 1584.50 }
+        fort = { x = 2004.50 y = 1960.50 }
+        railroad = { x = 2004.50 y = 1960.50 }
     }
 }
 2667 = {
-    text_position = { x = 1872.50 y = 1910.50 }
+    text_position = { x = 1828.50 y = 2074.50 }
     text_scale = 2.0
-    unit = { x = 1872.50 y = 1910.50 }
-    city = { x = 1872.50 y = 1910.50 }
-    factory = { x = 1872.50 y = 1910.50 }
-    building_construction = { x = 1872.50 y = 1910.50 }
-    military_construction = { x = 1872.50 y = 1910.50 }
+    unit = { x = 1828.50 y = 2074.50 }
+    city = { x = 1828.50 y = 2074.50 }
+    factory = { x = 1828.50 y = 2074.50 }
+    building_construction = { x = 1828.50 y = 2074.50 }
+    military_construction = { x = 1828.50 y = 2074.50 }
     building_position = {
-        fort = { x = 1872.50 y = 1910.50 }
-        railroad = { x = 1872.50 y = 1910.50 }
+        fort = { x = 1828.50 y = 2074.50 }
+        railroad = { x = 1828.50 y = 2074.50 }
     }
 }
 2668 = {
@@ -36711,19 +36707,17 @@
     }
 }
 2669 = {
-    text_position = { x = 1890.50 y = 2136.50 }
+    text_position = { x = 1830.50 y = 2076.50 }
     text_scale = 2.0
-    unit = { x = 1890.50 y = 2136.50 }
-    city = { x = 1890.50 y = 2136.50 }
-    factory = { x = 1890.50 y = 2136.50 }
-    building_construction = { x = 1890.50 y = 2136.50 }
-    military_construction = { x = 1890.50 y = 2136.50 }
+    unit = { x = 1830.50 y = 2076.50 }
+    city = { x = 1830.50 y = 2076.50 }
+    factory = { x = 1830.50 y = 2076.50 }
+    building_construction = { x = 1830.50 y = 2076.50 }
+    military_construction = { x = 1830.50 y = 2076.50 }
     building_position = {
-        fort = { x = 1890.50 y = 2136.50 }
-        railroad = { x = 1890.50 y = 2136.50 }
-        naval_base = { x = 1890.50 y = 2148.50 }
+        fort = { x = 1830.50 y = 2076.50 }
+        railroad = { x = 1830.50 y = 2076.50 }
     }
-    building_rotation = { naval_base = 0.000000 }
 }
 2670 = {
     text_position = { x = 4660.50 y = 2068.50 }
@@ -39904,19 +39898,17 @@
     unit = { x = 744.50 y = 108.50 }
 }
 3246 = {
-    text_position = { x = 1854.50 y = 2098.50 }
+    text_position = { x = 1822.50 y = 2072.50 }
     text_scale = 2.0
-    unit = { x = 1854.50 y = 2098.50 }
-    city = { x = 1854.50 y = 2098.50 }
-    factory = { x = 1854.50 y = 2098.50 }
-    building_construction = { x = 1854.50 y = 2098.50 }
-    military_construction = { x = 1854.50 y = 2098.50 }
+    unit = { x = 1822.50 y = 2072.50 }
+    city = { x = 1822.50 y = 2072.50 }
+    factory = { x = 1822.50 y = 2072.50 }
+    building_construction = { x = 1822.50 y = 2072.50 }
+    military_construction = { x = 1822.50 y = 2072.50 }
     building_position = {
-        fort = { x = 1854.50 y = 2098.50 }
-        railroad = { x = 1854.50 y = 2098.50 }
-        naval_base = { x = 1854.50 y = 2095.50 }
+        fort = { x = 1822.50 y = 2072.50 }
+        railroad = { x = 1822.50 y = 2072.50 }
     }
-    building_rotation = { naval_base = 3.141593 }
 }
 3247 = {
     text_position = { x = 70.50 y = 540.50 }

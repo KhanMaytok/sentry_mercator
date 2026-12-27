@@ -35,6 +35,11 @@
 2355;2396;sea;2975;0;Generated strait
 2433;2437;sea;3209;0;Generated strait
 2489;2506;sea;2965;0;Generated strait
+2928;2133;impassable;0;0;Ghost Harbor blockade
+2666;400;sea;2927;0;Canterbury to Dunkirk
+2666;2701;sea;2927;0;Canterbury to Hong Kong Island
+2666;1297;sea;2927;0;Canterbury to Bombay
+2841;2220;sea;0;0;#Sea of Japan
 3144;1;sea;0;0;Port access
 3144;5;sea;0;0;Port access
 3145;7;sea;0;0;Port access
@@ -701,7 +706,6 @@
 3202;2125;sea;0;0;Port access
 3058;2126;sea;0;0;Port access
 2987;2131;sea;0;0;Port access
-2928;2133;sea;0;0;Port access
 2744;2136;sea;0;0;Port access
 3160;2137;sea;0;0;Port access
 3161;2138;sea;0;0;Port access
@@ -759,7 +763,6 @@
 2951;2212;sea;0;0;Port access
 2950;2213;sea;0;0;Port access
 2932;2217;sea;0;0;Port access
-2928;2220;sea;0;0;Port access
 2931;2223;sea;0;0;Port access
 2932;2228;sea;0;0;Port access
 2932;2230;sea;0;0;Port access
@@ -1049,7 +1052,6 @@
 2750;2663;sea;0;0;Port access
 2833;2664;sea;0;0;Port access
 2833;2665;sea;0;0;Port access
-2927;2669;sea;0;0;Port access
 2973;2671;sea;0;0;Port access
 2833;2674;sea;0;0;Port access
 2705;2675;sea;0;0;Port access
@@ -1067,4 +1069,3 @@
 2703;2696;sea;0;0;Port access
 2712;2697;sea;0;0;Port access
 2705;2702;sea;0;0;Port access
-2928;3246;sea;0;0;Port access
