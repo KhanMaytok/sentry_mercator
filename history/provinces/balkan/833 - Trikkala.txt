@@ -1,14 +1,8 @@
-owner = TUR
-controller = TUR
-add_core = TUR
-add_core = GRE
+owner = ENG
+controller = ENG
+add_core = ENG
 trade_goods = raw_grain
 life_rating = 5
-1913.1.1 = {
-	owner = GRE
-	controller = GRE
-	remove_core = TUR
-}
 1913.1.1 = {
 	colonial = 0
 }

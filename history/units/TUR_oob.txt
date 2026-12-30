@@ -131,11 +131,11 @@ leader = {
 
 army = {
 	name = "Imperial Guards"
-	location = 860
+	location = 863
 	regiment = {
 		name= "1. Bostancy-yy Hassa"
 		type = guard
-		home = 860
+		home = 863
 	}
 
 	regiment = {
@@ -248,7 +248,7 @@ army = {
 	regiment = {
 		name= "1. Askäris"
 		type = cavalry
-		home = 824
+		home = 863
 	}
 
 	regiment = {
@@ -312,7 +312,7 @@ army = {
 	regiment = {
 		name= "2. Redif Trabzon"
 		type = irregular
-		home = 860
+		home = 863
 	}
 
 	regiment = {
@@ -359,7 +359,7 @@ army = {
 	regiment = {
 		name= "11. Piyade Tümeni"
 		type = infantry
-		home = 824
+		home = 863
 	}
 
 	regiment = {
@@ -425,7 +425,7 @@ army = {
 
 navy = {
 	name = "Ottoman Navy"
-	location = 860
+	location = 863
 	ship = {
 		name= "Masudiya"
 		type = manowar

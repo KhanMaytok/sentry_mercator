@@ -225,7 +225,7 @@ navy = {
 
 navy = {
 	name = "1st Transport Squadron"
-	location = 824
+	location = 834
 
 	ship = {
 		name= "1st Steam Transport"
@@ -285,12 +285,12 @@ army = {
 	regiment = {
 		name= "1st Regiment"
 		type = infantry
-		home = 824
+		home = 834
 	}
 	regiment = {
 		name= "2nd Regiment"
 		type = infantry
-		home = 824
+		home = 834
 	}
 	regiment = {
 		name= "1st Battery Royal Artillery"
@@ -305,7 +305,7 @@ army = {
 	regiment = {
 		name= "1st Hussar"
 		type = hussar
-		home = 833
+		home = 834
 	}
 	regiment = {
 		name= "3rd Regiment"
@@ -381,7 +381,7 @@ army = {
 	regiment = {
 		name= "7th Battery Royal Artillery"
 		type = artillery
-		home = 827
+		home = 834
 	
 	}
 	regiment = {
@@ -397,7 +397,7 @@ army = {
 }
 army = {
 	name = "III Corps"
-	location = 824
+	location = 834
 	regiment = {
 		name= "9th Regiment"
 		type = infantry
@@ -441,7 +441,7 @@ army = {
 	regiment = {
 		name= "12th Battery Royal Artillery"
 		type = artillery
-		home = 847
+		home = 834
 	}
 	regiment = {
 		name= "III Corps Artillery"

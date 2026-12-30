@@ -1,4 +1,4 @@
-capital = 300
+capital = 860
 primary_culture = british
 religion = protestant
 government = hms_government

@@ -827,487 +827,487 @@
 #Istanbul (764000/191000 POPS)
 860 = {
 	aristocrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 962
 	}
 
 	capitalists = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 57
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1634
 	}
 
 	officers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 218
 	}
 
 	clergymen = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1147
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 10633
 	}
 
 	soldiers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 17832
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 74106
 	}
 
 	aristocrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 153
 	}
 
 	officers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 174
 	}
 
 	clergymen = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 561
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 5315
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 33715
 	}
 
 	aristocrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 153
 	}
 
 	officers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 174
 	}
 
 	clergymen = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 121
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 5315
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 500
 	}
 
 	aristocrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 153
 	}
 
 	officers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 174
 	}
 
 	clergymen = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 228
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 5315
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 34858
 	}
 
 	clergymen = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 100
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1085
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 9995
 	}
 
 	clergymen = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1021
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 8240
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1060
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 338
 	}
 
 	zbankers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 10861
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 962
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 6714
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 480
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 3052
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 480
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 45
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 480
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 3158
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 97
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 903
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 744
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 94
 	}
 
 	clerks = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1968
 	}
 
 	clerks = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 956
 	}
 
 	clerks = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 208
 	}
 
 	clerks = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 388
 	}
 
 	clerks = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 168
 	}
 
 	clerks = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1748
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1811
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 12624
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 905
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 5744
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 905
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 85
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 905
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 5938
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 184
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1702
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1403
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 181
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 57
 	}
 
 	labourers = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1850
 	}
 
 	capitalists = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 131
 	}
 
 	capitalists = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 21
 	}
 
 	capitalists = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 21
 	}
 
 	capitalists = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 21
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 187
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 1306
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 93
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 594
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 93
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 8
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 93
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 614
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 19
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 176
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 145
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 18
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 5
 	}
 
 	bureaucrats = {
-		culture = turkish
+		culture = british
 		religion = sunni
 		size = 191
 	}

@@ -1395,301 +1395,301 @@
 #Janina (504000/126000 POPS)
 824 = {
 	aristocrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 157
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 339
 	}
 
 	officers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 350
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 98
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 510
 	}
 
 	soldiers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 4900
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 204
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 121
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1122
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 8245
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 147
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 255
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 15930
 	}
 
 	aristocrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 3276
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 2173
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 833
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1122
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 52541
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 51
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 21
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 114
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 848
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 25
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1638
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 114
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 5401
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 168
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 212
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 252
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1428
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 131
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 53
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 289
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 2125
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 65
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 4106
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 289
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 13542
 	}
 
 	capitalists = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 18
 	}
 
 	capitalists = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 364
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 11
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 16
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 6
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 35
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 255
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 8
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 493
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 67
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 35
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1625
 	}
@@ -2168,79 +2168,79 @@
 #Zante (76000/19000 POPS)
 827 = {
 	aristocrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 378
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 70
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 2698
 	}
 
 	soldiers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1792
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 29123
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 302
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 3263
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 280
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 695
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 7505
 	}
 
 	capitalists = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 42
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 83
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 901
 	}
@@ -3072,163 +3072,163 @@
 #Trikala (44000/11000 POPS)
 833 = {
 	aristocrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 252
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 98
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 204
 	}
 
 	soldiers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 2630
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 459
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 98
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 357
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 39919
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1183
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 21
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 46
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 36
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 4103
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 121
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 168
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 168
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 53
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 119
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 92
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 10288
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 305
 	}
 
 	capitalists = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 28
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 6
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 14
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 11
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1235
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 37
 	}
@@ -4373,157 +4373,157 @@
 #Hania (72000/18000 POPS)
 847 = {
 	aristocrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 472
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 68
 	}
 
 	officers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 70
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 77
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1328
 	}
 
 	soldiers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1100
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 6075
 	}
 
 	clergymen = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 77
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1224
 	}
 
 	zbankers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 8909
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 135
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 624
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 126
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 917
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 104
 	}
 
 	clerks = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 104
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 341
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 1566
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 316
 	}
 
 	labourers = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 2296
 	}
 
 	capitalists = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 53
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 2
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 41
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 188
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 38
 	}
 
 	bureaucrats = {
-		culture = greek
+		culture = british
 		religion = orthodox
 		size = 276
 	}

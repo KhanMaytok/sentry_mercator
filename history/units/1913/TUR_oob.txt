@@ -446,32 +446,32 @@ army = {
 	regiment = {
 		name= "2nd Division"
 		type = infantry
-		home = 860
+		home = 863
 	}
 	regiment = {
 		name= "3rd Division"
 		type = infantry
-		home = 860
+		home = 863
 	}
 	regiment = {
 		name= "4th Division"
 		type = infantry
-		home = 860
+		home = 863
 	}
 	regiment = {
 		name= "5th Division"
 		type = infantry
-		home = 860
+		home = 863
 	}
 	regiment = {
 		name= "6th Division"
 		type = infantry
-		home = 860
+		home = 863
 	}
 	regiment = {
 		name= "7th Division"
 		type = infantry
-		home = 860
+		home = 863
 	}
 	regiment = {
 		name= "8th Division"

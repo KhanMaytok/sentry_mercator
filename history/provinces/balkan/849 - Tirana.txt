@@ -1,5 +1,5 @@
-owner = TUR
-controller = TUR
+owner = ION
+controller = ION
 add_core = TUR
 add_core = ALB
 trade_goods = raw_grain
@@ -15,8 +15,6 @@ state_building = {
 	upgrade = yes
 }
 1913.1.1 = {
-	owner = ALB
-	controller = ALB
 	remove_core = TUR
 }
 1913.1.1 = {
