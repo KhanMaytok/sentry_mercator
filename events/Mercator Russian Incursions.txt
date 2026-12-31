@@ -1,0 +1,841 @@
+# Opt-in Russian incursion cycle. The internal events are not console entry points.
+country_event = {
+	id = 985410
+	title = MERCATOR_INCURSION_ENABLE
+	desc = MERCATOR_INCURSION_ENABLE_DESC
+	is_triggered_only = yes
+	trigger = { tag = RUS }
+	option = {
+		name = MERCATOR_INCURSION_ENABLE_OK
+		RUS = {
+			set_country_flag = mercator_incursion_enabled
+			clr_country_flag = mercator_incursion_pending
+			country_event = { id = 985417 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = 985411
+	title = MERCATOR_INCURSION_MUSTER
+	desc = MERCATOR_INCURSION_MUSTER_DESC
+	trigger = {
+		tag = RUS
+		war = no
+		is_vassal = no
+		has_country_flag = mercator_incursion_enabled
+		NOT = { has_country_flag = mercator_incursion_active }
+		NOT = { has_country_flag = mercator_incursion_pending }
+		NOT = { has_country_modifier = mercator_incursion_pause }
+		any_country = {
+			exists = yes
+			neighbour = RUS
+			OR = { tag = TUR tag = MOL tag = FIN tag = HRT tag = MEX tag = HUN tag = KAZ tag = PER tag = KDS tag = MYN tag = WAL tag = DAG tag = BUK tag = KND tag = MAH tag = KHI tag = CIR }
+			war = no
+			is_vassal = no
+			is_greater_power = no
+			NOT = { alliance_with = RUS }
+			NOT = { truce_with = RUS }
+			NOT = { has_country_flag = utility_tag }
+		}
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = MERCATOR_INCURSION_MUSTER_OK
+		country_event = { id = 985417 days = 0 }
+	}
+}
+
+# Inert compatibility events for saves that queued the old relay.
+country_event = {
+	id = 985412
+	title = MERCATOR_INCURSION_OMEN
+	desc = MERCATOR_INCURSION_OMEN_DESC
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_OMEN_OK
+		RUS = { clr_country_flag = mercator_incursion_pending }
+		clr_country_flag = mercator_incursion_selected
+	}
+}
+
+country_event = {
+	id = 985413
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_WAR_DESC
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		clr_country_flag = mercator_incursion_pending
+	}
+}
+
+country_event = {
+	id = 985414
+	title = MERCATOR_INCURSION_PEACE
+	desc = MERCATOR_INCURSION_PEACE_DESC
+	trigger = {
+		tag = RUS
+		has_country_flag = mercator_incursion_active
+		OR = {
+			NOT = { has_country_modifier = mercator_incursion_combat }
+			NOT = {
+				any_country = {
+					has_country_flag = mercator_incursion_target
+					war_with = RUS
+				}
+			}
+		}
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = MERCATOR_INCURSION_PEACE_OK
+		any_country = {
+			limit = {
+				has_country_flag = mercator_incursion_target
+				war_with = RUS
+			}
+			end_war = RUS
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_target }
+			clr_country_flag = mercator_incursion_target
+		}
+		clr_country_flag = mercator_incursion_active
+		remove_country_modifier = mercator_incursion_combat
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+	}
+}
+
+country_event = {
+	id = 985415
+	title = MERCATOR_INCURSION_STOP
+	desc = MERCATOR_INCURSION_STOP_DESC
+	is_triggered_only = yes
+	trigger = { tag = RUS }
+	option = {
+		name = MERCATOR_INCURSION_STOP_OK
+		clr_country_flag = mercator_incursion_enabled
+	}
+}
+
+country_event = {
+	id = 985416
+	title = MERCATOR_INCURSION_SKIP
+	desc = MERCATOR_INCURSION_SKIP_DESC
+	is_triggered_only = yes
+	trigger = { tag = RUS }
+	option = {
+		name = MERCATOR_INCURSION_SKIP_OK
+		remove_country_modifier = mercator_incursion_combat
+		remove_country_modifier = mercator_incursion_pause
+	}
+}
+
+country_event = {
+	id = 985417
+	title = MERCATOR_INCURSION_TEST
+	desc = MERCATOR_INCURSION_TEST_DESC
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_TEST_OK
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+		}
+		random_country = {
+			limit = {
+				exists = yes
+				neighbour = RUS
+				OR = { tag = TUR tag = MOL tag = FIN tag = HRT tag = MEX tag = HUN tag = KAZ tag = PER tag = KDS tag = MYN tag = WAL tag = DAG tag = BUK tag = KND tag = MAH tag = KHI tag = CIR }
+				RUS = {
+					war = no
+					is_vassal = no
+					has_country_flag = mercator_incursion_enabled
+					NOT = { has_country_flag = mercator_incursion_pending }
+					NOT = { has_country_flag = mercator_incursion_active }
+					NOT = { has_country_modifier = mercator_incursion_pause }
+				}
+				war = no
+				is_vassal = no
+				is_greater_power = no
+				NOT = { alliance_with = RUS }
+				NOT = { truce_with = RUS }
+				NOT = { has_country_flag = utility_tag }
+				NOT = { has_country_flag = mercator_incursion_last_target }
+			}
+			RUS = { set_country_flag = mercator_incursion_pending }
+			set_country_flag = mercator_incursion_selected
+		}
+		random_country = {
+			limit = {
+				exists = yes
+				neighbour = RUS
+				OR = { tag = TUR tag = MOL tag = FIN tag = HRT tag = MEX tag = HUN tag = KAZ tag = PER tag = KDS tag = MYN tag = WAL tag = DAG tag = BUK tag = KND tag = MAH tag = KHI tag = CIR }
+				RUS = {
+					war = no
+					is_vassal = no
+					has_country_flag = mercator_incursion_enabled
+					NOT = { has_country_flag = mercator_incursion_pending }
+					NOT = { has_country_flag = mercator_incursion_active }
+					NOT = { has_country_modifier = mercator_incursion_pause }
+				}
+				war = no
+				is_vassal = no
+				is_greater_power = no
+				NOT = { alliance_with = RUS }
+				NOT = { truce_with = RUS }
+				NOT = { has_country_flag = utility_tag }
+			}
+			RUS = { set_country_flag = mercator_incursion_pending }
+			set_country_flag = mercator_incursion_selected
+		}
+		any_country = {
+			limit = { tag = TUR has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985430 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = MOL has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985431 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = FIN has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985432 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = HRT has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985433 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = MEX has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985434 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = HUN has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985435 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = KAZ has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985436 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = PER has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985437 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = KDS has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985438 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = MYN has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985439 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = WAL has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985440 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = DAG has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985441 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = BUK has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985442 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = KND has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985443 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = MAH has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985444 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = KHI has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985445 days = 1 } }
+		}
+		any_country = {
+			limit = { tag = CIR has_country_flag = mercator_incursion_selected }
+			clr_country_flag = mercator_incursion_selected
+			RUS = { country_event = { id = 985446 days = 1 } }
+		}
+		any_country = {
+			limit = {
+				tag = RUS
+				has_country_flag = mercator_incursion_enabled
+				NOT = { has_country_flag = mercator_incursion_pending }
+				NOT = { has_country_flag = mercator_incursion_active }
+			}
+			country_event = { id = 985418 days = 0 }
+		}
+	}
+}
+
+country_event = {
+	id = 985418
+	title = MERCATOR_INCURSION_NO_TARGET
+	desc = MERCATOR_INCURSION_NO_TARGET_DESC
+	is_triggered_only = yes
+	option = { name = MERCATOR_INCURSION_NO_TARGET_OK }
+}
+
+# Fixed target events avoid relative country scopes in the declaration.
+country_event = {
+	id = 985430
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_TUR
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = TUR
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		TUR = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985431
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_MOL
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = MOL
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		MOL = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985432
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_FIN
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = FIN
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		FIN = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985433
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_HRT
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = HRT
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		HRT = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985434
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_MEX
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = MEX
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		MEX = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985435
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_HUN
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = HUN
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		HUN = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985436
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_KAZ
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = KAZ
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		KAZ = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985437
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_PER
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = PER
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		PER = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985438
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_KDS
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = KDS
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		KDS = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985439
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_MYN
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = MYN
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		MYN = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985440
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_WAL
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = WAL
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		WAL = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985441
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_DAG
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = DAG
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		DAG = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985442
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_BUK
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = BUK
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		BUK = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985443
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_KND
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = KND
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		KND = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985444
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_MAH
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = MAH
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		MAH = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985445
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_KHI
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = KHI
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		KHI = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 985446
+	title = MERCATOR_INCURSION_WAR
+	desc = MERCATOR_INCURSION_TARGET_CIR
+	is_triggered_only = yes
+	option = {
+		name = MERCATOR_INCURSION_WAR_OK
+		war = {
+			target = CIR
+			attacker_goal = { casus_belli = mercator_demonic_incursion }
+			call_ally = no
+		}
+		any_country = {
+			limit = { has_country_flag = mercator_incursion_last_target }
+			clr_country_flag = mercator_incursion_last_target
+		}
+		CIR = {
+			set_country_flag = mercator_incursion_target
+			set_country_flag = mercator_incursion_last_target
+		}
+		clr_country_flag = mercator_incursion_pending
+		set_country_flag = mercator_incursion_active
+		add_country_modifier = { name = mercator_incursion_combat duration = 120 }
+	}
+	option = {
+		name = MERCATOR_INCURSION_CANCEL
+		clr_country_flag = mercator_incursion_pending
+		add_country_modifier = { name = mercator_incursion_pause duration = 180 }
+		ai_chance = { factor = 0 }
+	}
+}

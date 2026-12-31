@@ -1501,3 +1501,11 @@ macmillan_bloedel = {
 william_sandford = {
 	icon = 42
 }
+
+mercator_incursion_combat = {
+	icon = 17
+}
+
+mercator_incursion_pause = {
+	icon = 17
+}
