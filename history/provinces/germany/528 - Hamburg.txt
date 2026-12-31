@@ -1,5 +1,5 @@
-owner = HAM
-controller = HAM
+owner = USA
+controller = USA
 add_core = HAM
 add_core = GER
 trade_goods = raw_grain
@@ -10,6 +10,13 @@ state_building = {
 	building = canned_food_factory
 	upgrade = yes
 }
+
+# Mercator: United States in the 1836 scenario
+1861.4.14 = {
+	owner = HAM
+	controller = HAM
+}
+
 1913.1.1 = {
 	owner = GER
 	controller = GER

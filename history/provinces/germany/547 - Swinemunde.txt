@@ -1,5 +1,5 @@
-owner = PRU
-controller = PRU
+owner = USA
+controller = USA
 add_core = PRU
 add_core = GER
 trade_goods = raw_grain
@@ -10,6 +10,13 @@ state_building = {
 	upgrade = yes
 }
 naval_base = 1
+
+# Mercator: United States in the 1836 scenario
+1861.4.14 = {
+	owner = PRU
+	controller = PRU
+}
+
 1913.1.1 = {
 	owner = GER
 	controller = GER

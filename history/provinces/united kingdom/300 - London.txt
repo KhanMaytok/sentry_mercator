@@ -1,5 +1,5 @@
-owner = ENG
-controller = ENG
+owner = USA
+controller = USA
 add_core = ENG
 trade_goods = raw_stocks
 life_rating = 5
@@ -19,6 +19,13 @@ state_building = {
 	building = stock_exchange
 	upgrade = yes
 }
+
+# Mercator: United States in the 1836 scenario
+1861.4.14 = {
+	owner = ENG
+	controller = ENG
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 40

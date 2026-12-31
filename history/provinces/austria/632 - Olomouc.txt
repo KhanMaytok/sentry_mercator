@@ -1,10 +1,17 @@
-owner = AUS
-controller = AUS
+owner = USA
+controller = USA
 add_core = AUS
 add_core = BOH
 add_core = CZH
 trade_goods = raw_grain
 life_rating = 5
+
+# Mercator: United States in the 1836 scenario
+1861.4.14 = {
+	owner = AUS
+	controller = AUS
+}
+
 1913.1.1 = {
 	owner = KUK
 	controller = KUK

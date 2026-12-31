@@ -1,10 +1,17 @@
-owner = AUS
-controller = AUS
+owner = USA
+controller = USA
 add_core = VEN
 add_core = ITA
 trade_goods = raw_silk
 life_rating = 5
 naval_base = 1
+
+# Mercator: United States in the 1836 scenario
+1861.4.14 = {
+	owner = AUS
+	controller = AUS
+}
+
 1913.1.1 = {
 	owner = ITA
 	controller = ITA

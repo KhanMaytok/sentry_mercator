@@ -1,8 +1,15 @@
-owner = ENG
-controller = ENG
+owner = USA
+controller = USA
 add_core = SRI
 trade_goods = raw_tea
 life_rating = 5
+
+# Mercator: United States in the 1836 scenario
+1861.4.14 = {
+	owner = ENG
+	controller = ENG
+}
+
 1913.1.1 = {
 	colonial = 0
 }

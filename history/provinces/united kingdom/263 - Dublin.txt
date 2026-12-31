@@ -1,5 +1,5 @@
-owner = ENG
-controller = ENG
+owner = USA
+controller = USA
 add_core = ENG
 add_core = IRE
 trade_goods = raw_cattle
@@ -25,6 +25,13 @@ state_building = {
 	building = canned_food_factory
 	upgrade = yes
 }
+
+# Mercator: United States in the 1836 scenario
+1861.4.14 = {
+	owner = ENG
+	controller = ENG
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 5
