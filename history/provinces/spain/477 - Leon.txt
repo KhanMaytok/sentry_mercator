@@ -1,28 +1,33 @@
-owner = SPA
-controller = SPA
 add_core = SPA
 trade_goods = raw_coal
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = SPA
+	controller = SPA
+	state_building = {
 	level = 3
 	building = coal_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = cement_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = machine_parts_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = steel_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 6

@@ -1,5 +1,5 @@
-owner = SAR
-controller = SAR
+owner = SPA
+controller = SPA
 add_core = SAR
 add_core = ITA
 trade_goods = raw_timber
@@ -19,6 +19,13 @@ state_building = {
 	building = small_arms_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = SAR
+	controller = SAR
+}
+
 1913.1.1 = {
 	owner = FRA
 	controller = FRA

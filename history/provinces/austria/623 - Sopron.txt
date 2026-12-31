@@ -1,5 +1,5 @@
-owner = HUN
-controller = HUN
+owner = MOL
+controller = MOL
 add_core = HUN
 trade_goods = raw_fruit
 life_rating = 5
@@ -28,6 +28,13 @@ state_building = {
 	building = explosives_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = HUN
+	controller = HUN
+}
+
 1836.1.2 = {
 	owner = AUS
 	controller = AUS

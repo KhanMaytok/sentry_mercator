@@ -1,4 +1,4 @@
-capital = 397
+capital = 614
 primary_culture = north_german
 culture = french
 religion = catholic
@@ -83,6 +83,11 @@ consciousness = 3
 nonstate_consciousness = 1
 
 oob = "LUX_oob.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 397
+}
 
 1913.1.1 = {
 	oob = "/1913/LUX_oob.txt"

@@ -1,10 +1,10 @@
+capital = 357
 govt_flag = 
 {
 	government = democracy
 	flag = hms_government
 }
 
-capital = 354
 primary_culture = russian
 culture = north_german
 religion = catholic
@@ -84,4 +84,11 @@ basic_chemistry = 1
 
 #Inventions
 
-oob = "UBD_oob.txt"
+oob = "UBD_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 354
+	oob = "UBD_oob.txt"
+}
+

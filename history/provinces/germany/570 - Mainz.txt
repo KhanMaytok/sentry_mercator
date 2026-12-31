@@ -1,14 +1,19 @@
-owner = HES
-controller = HES
 add_core = HES
 add_core = GER
 trade_goods = raw_grain
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = HES
+	controller = HES
+	state_building = {
 	level = 3
 	building = cement_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	owner = GER
 	controller = GER

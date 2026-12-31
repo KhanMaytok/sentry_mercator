@@ -1,5 +1,5 @@
-owner = PRU
-controller = PRU
+owner = NET
+controller = NET
 add_core = PRU
 add_core = GER
 trade_goods = raw_grain
@@ -9,6 +9,13 @@ state_building = {
 	building = explosives_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = PRU
+	controller = PRU
+}
+
 1913.1.1 = {
 	owner = GER
 	controller = GER

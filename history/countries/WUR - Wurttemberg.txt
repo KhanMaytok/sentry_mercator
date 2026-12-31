@@ -1,4 +1,4 @@
-capital = 589
+capital = 732
 primary_culture = south_german
 religion = catholic
 government = absolute_monarchy
@@ -82,4 +82,11 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "WUR_oob.txt"
+oob = "WUR_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 589
+	oob = "WUR_oob.txt"
+}
+

@@ -1,4 +1,4 @@
-capital = 313
+capital = 319
 primary_culture = norwegian
 culture = danish
 culture = sami
@@ -79,7 +79,13 @@ basic_chemistry = 1
 
 #Inventions
 
-oob = "NOR_oob.txt"
+oob = "NOR_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 313
+	oob = "NOR_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/NOR_oob.txt"

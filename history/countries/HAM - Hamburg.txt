@@ -1,4 +1,4 @@
-capital = 528
+capital = 693
 primary_culture = north_german
 religion = protestant
 government = democracy
@@ -81,4 +81,11 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "HAM_oob.txt"
+oob = "HAM_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 528
+	oob = "HAM_oob.txt"
+}
+

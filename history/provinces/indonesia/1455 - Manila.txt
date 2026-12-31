@@ -1,20 +1,25 @@
-owner = SPA
-controller = SPA
 add_core = PHL
 trade_goods = raw_grain
 life_rating = 5
-fort = 1
-naval_base = 1
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = SPA
+	controller = SPA
+	fort = 1
+	naval_base = 1
+	state_building = {
 	level = 1
 	building = grain_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = cattle_fertilizer_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	owner = USA
 	controller = USA

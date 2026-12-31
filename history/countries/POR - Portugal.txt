@@ -1,4 +1,4 @@
-capital = 521
+capital = 461
 primary_culture = portuguese
 religion = catholic
 government = hms_government
@@ -85,8 +85,13 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "POR_oob.txt"
+oob = "POR_mercator_europe_1836.txt"
 
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 521
+	oob = "POR_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/POR_oob.txt"

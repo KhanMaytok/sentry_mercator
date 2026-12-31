@@ -1,4 +1,4 @@
-capital = 720
+capital = 724
 primary_culture = north_italian
 religion = catholic
 government = absolute_monarchy
@@ -85,4 +85,11 @@ nonstate_consciousness = 1
 
 schools = army_tech_school
 
-oob = "SAR_oob.txt"
+oob = "SAR_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 720
+	oob = "SAR_oob.txt"
+}
+

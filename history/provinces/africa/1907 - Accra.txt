@@ -1,9 +1,14 @@
-owner = DEN
-controller = DEN
 add_core = ASH
 trade_goods = raw_cattle
 life_rating = 5
-naval_base = 1
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = DEN
+	controller = DEN
+	naval_base = 1
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

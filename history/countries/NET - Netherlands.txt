@@ -1,4 +1,4 @@
-capital = 375
+capital = 594
 primary_culture = dutch
 culture = flemish
 religion = protestant
@@ -85,7 +85,13 @@ battleship_column_doctrine = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "NET_oob.txt"
+oob = "NET_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 375
+	oob = "NET_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/NET_oob.txt"

@@ -1,4 +1,4 @@
-capital = 736
+capital = 952
 primary_culture = north_italian
 religion = catholic
 government = absolute_monarchy
@@ -44,3 +44,9 @@ upper_house = {
 	socialist = 0
 	communist = 0
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 736
+}
+

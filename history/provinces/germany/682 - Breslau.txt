@@ -1,5 +1,5 @@
-owner = PRU
-controller = PRU
+owner = LUC
+controller = LUC
 add_core = PRU
 add_core = GER
 add_core = POL
@@ -15,6 +15,13 @@ state_building = {
 	building = steel_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = PRU
+	controller = PRU
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 3

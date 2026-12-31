@@ -1,16 +1,21 @@
-owner = DEN
-controller = DEN
 add_core = DEN
 add_core = ICL
 add_core = SCA
 trade_goods = raw_grain
 life_rating = 5
-naval_base = 1
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = DEN
+	controller = DEN
+	naval_base = 1
+	state_building = {
 	level = 1
 	building = fishery
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 1

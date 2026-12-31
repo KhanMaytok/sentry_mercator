@@ -1,4 +1,4 @@
-capital = 690
+capital = 777
 primary_culture = north_german
 culture = polish
 religion = protestant
@@ -45,3 +45,9 @@ upper_house = {
 	socialist = 0
 	communist = 0
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 690
+}
+

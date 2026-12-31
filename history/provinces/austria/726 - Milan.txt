@@ -1,5 +1,5 @@
-owner = AUS
-controller = AUS
+owner = BAD
+controller = BAD
 add_core = LOM
 add_core = SAR
 add_core = ITA
@@ -26,6 +26,13 @@ state_building = {
 	building = cotton_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = AUS
+	controller = AUS
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 5

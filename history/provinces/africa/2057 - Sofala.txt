@@ -1,13 +1,18 @@
-owner = POR
-controller = POR
 add_core = GAZ
 trade_goods = raw_rubber
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = POR
+	controller = POR
+	state_building = {
 	level = 1
 	building = grain_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	colonial = 0
 }

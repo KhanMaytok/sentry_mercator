@@ -1,4 +1,4 @@
-capital = 746
+capital = 682
 primary_culture = north_italian
 religion = catholic
 government = absolute_monarchy
@@ -81,4 +81,11 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "LUC_oob.txt"
+oob = "LUC_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 746
+	oob = "LUC_oob.txt"
+}
+

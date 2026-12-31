@@ -1,9 +1,14 @@
-owner = FRA
-controller = FRA
 add_core = FRA
 trade_goods = raw_cattle
 life_rating = 5
-naval_base = 2
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = FRA
+	controller = FRA
+	naval_base = 2
+}
+
 1913.1.1 = {
 	colonial = 0
 }

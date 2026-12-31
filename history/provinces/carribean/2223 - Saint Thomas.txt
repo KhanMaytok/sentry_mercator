@@ -1,14 +1,19 @@
-owner = DEN
-controller = DEN
 add_core = WIF
 trade_goods = raw_tobacco
 life_rating = 5
-naval_base = 1
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = DEN
+	controller = DEN
+	naval_base = 1
+	state_building = {
 	level = 4
 	building = tobacco_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	owner = USA
 	controller = USA

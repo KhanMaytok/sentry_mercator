@@ -1,5 +1,5 @@
-owner = SWI
-controller = SWI
+owner = AUS
+controller = AUS
 add_core = SWI
 trade_goods = raw_fruit
 life_rating = 5
@@ -24,6 +24,13 @@ state_building = {
 	building = machine_parts_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = SWI
+	controller = SWI
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 5

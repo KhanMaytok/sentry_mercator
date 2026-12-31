@@ -1,19 +1,24 @@
-owner = BEL
-controller = BEL
 add_core = BEL
 add_core = NET
 trade_goods = raw_timber
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = BEL
+	controller = BEL
+	state_building = {
 	level = 1
 	building = timber_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 1
 	building = paper_mill
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	remove_core = NET
 }

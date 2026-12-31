@@ -1,4 +1,4 @@
-capital = 372
+capital = 414
 primary_culture = danish
 culture = icelandic
 culture = norwegian
@@ -86,7 +86,13 @@ battleship_column_doctrine = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "DEN_oob.txt"
+oob = "DEN_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 372
+	oob = "DEN_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/DEN_oob.txt"

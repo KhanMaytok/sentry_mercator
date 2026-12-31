@@ -1,4 +1,4 @@
-capital = 322
+capital = 359
 primary_culture = swedish
 culture = finnish
 culture = norwegian
@@ -86,7 +86,13 @@ nonstate_consciousness = 0
 
 schools = industrial_tech_school
 
-oob = "SWE_oob.txt"
+oob = "SWE_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 322
+	oob = "SWE_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/SWE_oob.txt"

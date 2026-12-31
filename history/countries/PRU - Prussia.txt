@@ -1,4 +1,4 @@
-capital = 549
+capital = 692
 primary_culture = north_german
 culture = south_german
 religion = protestant
@@ -94,4 +94,11 @@ nonstate_consciousness = 1
 
 schools = army_tech_school
 
-oob = "PRU_oob.txt"
+oob = "PRU_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 549
+	oob = "PRU_oob.txt"
+}
+

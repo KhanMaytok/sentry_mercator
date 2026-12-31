@@ -1,5 +1,5 @@
-owner = MEC
-controller = MEC
+owner = CAN
+controller = CAN
 add_core = MEC
 add_core = GER
 trade_goods = raw_grain
@@ -9,6 +9,12 @@ state_building = {
 	building = machine_parts_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = MEC
+	controller = MEC
+}
+
 1913.1.1 = {
 	owner = GER
 	controller = GER

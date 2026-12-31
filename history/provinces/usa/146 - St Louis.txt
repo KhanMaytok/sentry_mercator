@@ -1,18 +1,22 @@
-owner = USA
-controller = USA
 add_core = USA
 trade_goods = raw_cattle
 life_rating = 5
-state_building = {
+
+1861.4.14 = {
+	owner = USA
+	controller = USA
+	state_building = {
 	level = 2
 	building = cattle_fertilizer_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 1
 	building = explosives_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 3

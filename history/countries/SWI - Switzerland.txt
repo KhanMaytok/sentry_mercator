@@ -85,7 +85,12 @@ schools = industrial_tech_school
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "SWI_oob.txt"
+oob = "SWI_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	oob = "SWI_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/SWI_oob.txt"

@@ -77,8 +77,11 @@ industrial_revolution = 1
 consciousness = 3
 nonstate_consciousness = 0
 
-oob = "TUR_oob.txt"
+oob = "TUR_mercator_france_1836.txt"
 
+1861.4.14 = {
+	oob = "TUR_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/TUR_oob.txt"

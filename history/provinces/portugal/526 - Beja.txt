@@ -1,9 +1,14 @@
-owner = POR
-controller = POR
 add_core = POR
 trade_goods = raw_sulphur
 life_rating = 5
-naval_base = 1
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = POR
+	controller = POR
+	naval_base = 1
+}
+
 1913.1.1 = {
 	colonial = 0
 }

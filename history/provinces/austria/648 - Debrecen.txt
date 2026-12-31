@@ -1,8 +1,15 @@
-owner = HUN
-controller = HUN
+owner = MOL
+controller = MOL
 add_core = HUN
 trade_goods = raw_iron
 life_rating = 5
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = HUN
+	controller = HUN
+}
+
 1836.1.2 = {
 	owner = AUS
 	controller = AUS

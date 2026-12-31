@@ -1,5 +1,5 @@
-owner = AUS
-controller = AUS
+owner = WUR
+controller = WUR
 add_core = VEN
 add_core = ITA
 trade_goods = raw_coal
@@ -19,6 +19,13 @@ state_building = {
 	building = luxury_clothes_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = AUS
+	controller = AUS
+}
+
 1913.1.1 = {
 	owner = ITA
 	controller = ITA

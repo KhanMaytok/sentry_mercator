@@ -1,4 +1,4 @@
-capital = 220
+capital = 729
 primary_culture = yankee
 culture = dixie
 culture = texan
@@ -98,7 +98,12 @@ nonstate_consciousness = 1
 
 schools = commerce_tech_school
 
-oob = "USA_oob.txt"
+oob = "USA_mercator_east_of_postojna_1836.txt"
+
+1861.4.14 = {
+	capital = 220
+	oob = "USA_oob.txt"
+}
 
 1848.1.1 = { set_country_flag = usa_destiny_manifested }
 

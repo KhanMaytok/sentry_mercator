@@ -99,8 +99,11 @@ foreign_investment = {
 	DEN = 2000
 }
 
-oob = "ENG_oob.txt"
+oob = "ENG_mercator_eastern_start.txt"
 
+1861.4.14 = {
+	oob = "ENG_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/ENG_oob.txt"

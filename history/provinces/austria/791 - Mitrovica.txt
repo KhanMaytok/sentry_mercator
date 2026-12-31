@@ -1,5 +1,5 @@
-owner = HUN
-controller = HUN
+owner = SER
+controller = SER
 add_core = HUN
 add_core = SER
 add_core = YUG
@@ -20,6 +20,13 @@ state_building = {
 	building = glass_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = HUN
+	controller = HUN
+}
+
 1836.1.2 = {
 	owner = AUS
 	controller = AUS

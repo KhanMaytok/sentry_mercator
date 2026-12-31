@@ -1,5 +1,5 @@
-owner = FIN
-controller = FIN
+owner = HUN
+controller = HUN
 add_core = FIN
 add_core = SWE
 trade_goods = raw_grain
@@ -24,6 +24,13 @@ state_building = {
 	building = fertilizer_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = FIN
+	controller = FIN
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 8

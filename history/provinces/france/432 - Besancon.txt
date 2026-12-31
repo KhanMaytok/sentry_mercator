@@ -1,5 +1,5 @@
-owner = FRA
-controller = FRA
+owner = DEN
+controller = DEN
 add_core = FRA
 trade_goods = raw_coal
 life_rating = 5
@@ -8,6 +8,13 @@ state_building = {
 	building = timber_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = FRA
+	controller = FRA
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 5

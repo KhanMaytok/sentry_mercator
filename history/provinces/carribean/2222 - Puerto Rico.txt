@@ -1,13 +1,18 @@
-owner = SPA
-controller = SPA
 add_core = WIF
 trade_goods = raw_cotton
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = SPA
+	controller = SPA
+	state_building = {
 	level = 1
 	building = cotton_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	owner = USA
 	controller = USA

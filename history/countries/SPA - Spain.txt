@@ -1,3 +1,4 @@
+capital = 743
 govt_flag = 
 {
 government = hms_government
@@ -10,7 +11,6 @@ government = democracy
 flag = presidential_dictatorship
 }
 
-capital = 487
 primary_culture = spanish
 #culture = catalan
 #culture = basque
@@ -99,8 +99,13 @@ basic_chemistry = 1
 consciousness = 4
 nonstate_consciousness = 4
 
-oob = "SPA_oob.txt"
+oob = "SPA_mercator_europe_1836.txt"
 
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 487
+	oob = "SPA_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/SPA_oob.txt"

@@ -1,10 +1,10 @@
+capital = 831
 govt_flag = 
 {
 government = hms_government
 flag = democracy
 }
 
-capital = 425
 primary_culture = french
 culture = french_canadian
 religion = catholic
@@ -102,7 +102,13 @@ upper_house = {
 
 schools = culture_tech_school
 
-oob = "FRA_oob.txt"
+oob = "FRA_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 425
+	oob = "FRA_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/FRA_oob.txt"

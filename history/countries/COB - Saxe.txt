@@ -1,4 +1,4 @@
-capital = 562
+capital = 662
 primary_culture = north_german
 culture = south_german
 religion = protestant
@@ -82,4 +82,11 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "COB_oob.txt"
+oob = "COB_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 562
+	oob = "COB_oob.txt"
+}
+

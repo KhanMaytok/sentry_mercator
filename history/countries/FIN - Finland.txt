@@ -1,4 +1,4 @@
-capital = 343
+capital = 346
 primary_culture = finnish
 culture = swedish
 culture = sami
@@ -79,4 +79,11 @@ basic_chemistry = 1
 
 #Inventions
 
-oob = "FIN_oob.txt"
+oob = "FIN_mercator_europe_1836.txt"
+
+# Mercator Europe 1836
+1861.4.14 = {
+	capital = 343
+	oob = "FIN_oob.txt"
+}
+

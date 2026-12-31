@@ -1,5 +1,5 @@
-owner = SPA
-controller = SPA
+owner = POR
+controller = POR
 add_core = SPA
 add_core = BSQ
 trade_goods = raw_iron
@@ -25,6 +25,13 @@ state_building = {
 	building = machine_parts_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = SPA
+	controller = SPA
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 5

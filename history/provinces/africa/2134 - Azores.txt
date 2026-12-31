@@ -1,18 +1,23 @@
-owner = POR
-controller = POR
 add_core = POR
 trade_goods = raw_fruit
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = POR
+	controller = POR
+	state_building = {
 	level = 1
 	building = cement_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 1
 	building = canned_food_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	colonial = 0
 }

@@ -1,28 +1,33 @@
-owner = NET
-controller = NET
 add_core = JAV
 trade_goods = raw_cotton
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = NET
+	controller = NET
+	state_building = {
 	level = 2
 	building = coffee_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = dye_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = grain_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = canned_food_factory
 	upgrade = yes
 }
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 5

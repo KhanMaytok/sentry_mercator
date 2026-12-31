@@ -1,5 +1,5 @@
-owner = ION
-controller = ION
+owner = SIC
+controller = SIC
 add_core = TUR
 add_core = ALB
 trade_goods = raw_grain
@@ -14,6 +14,13 @@ state_building = {
 	building = cattle_fertilizer_factory
 	upgrade = yes
 }
+
+# Mercator Europe 1836
+1861.4.14 = {
+	owner = ION
+	controller = ION
+}
+
 1913.1.1 = {
 	remove_core = TUR
 }
