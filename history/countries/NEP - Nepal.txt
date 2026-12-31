@@ -23,7 +23,7 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "NEP_oob.txt"
+oob = "NEP_mercator_armies_1836.txt"
 
 # Political Reforms
 slavery = no_slavery
@@ -54,6 +54,10 @@ economic_laws = interventionism_law
 
 water_wheel_power = 1
 guild_based_production = 1
+
+1861.4.14 = {
+	oob = "NEP_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/NEP_oob.txt"

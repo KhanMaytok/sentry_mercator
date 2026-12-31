@@ -50,4 +50,9 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "MEW_oob.txt"
+oob = "MEW_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "MEW_oob.txt"
+}
+

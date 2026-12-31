@@ -58,4 +58,9 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "ASH_oob.txt"
+oob = "ASH_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "ASH_oob.txt"
+}
+

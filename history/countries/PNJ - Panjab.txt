@@ -52,7 +52,7 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "PNJ_oob.txt"
+oob = "PNJ_mercator_armies_1836.txt"
 
 foreign_weapons = yes_foreign_weapons
 foreign_artillery = yes_foreign_artillery
@@ -71,3 +71,8 @@ guild_based_production = 1
 introspectionism = 1
 water_wheel_power = 1
 mechanized_mining = 1
+
+1861.4.14 = {
+	oob = "PNJ_oob.txt"
+}
+

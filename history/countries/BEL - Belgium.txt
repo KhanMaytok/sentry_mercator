@@ -88,7 +88,7 @@ experimental_railroad = 1
 consciousness = 4
 nonstate_consciousness = 2
 
-oob = "BEL_mercator_europe_1836.txt"
+oob = "BEL_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

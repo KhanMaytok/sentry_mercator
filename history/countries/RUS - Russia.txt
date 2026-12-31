@@ -104,7 +104,11 @@ nonstate_consciousness = 1
 
 schools = culture_tech_school
 
-oob = "RUS_oob.txt"
+oob = "RUS_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "RUS_oob.txt"
+}
 
 1856.1.1 = { set_country_flag = circassian_genocide }
 

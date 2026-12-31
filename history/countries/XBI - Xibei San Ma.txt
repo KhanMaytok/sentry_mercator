@@ -1,4 +1,4 @@
-capital = 2062
+capital = 1557
 primary_culture = beifaren
 culture = tibetan
 religion = sunni
@@ -58,3 +58,8 @@ guild_based_production = 1
 # Starting Consciousness
 consciousness = 0
 nonstate_consciousness = 0
+
+1861.4.14 = {
+	capital = 2062
+}
+

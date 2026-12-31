@@ -82,7 +82,7 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "GRE_mercator_europe_1836.txt"
+oob = "GRE_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

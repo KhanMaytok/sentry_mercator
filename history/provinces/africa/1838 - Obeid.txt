@@ -1,5 +1,5 @@
-owner = EGY
-controller = EGY
+owner = SPA
+controller = SPA
 add_core = EGY
 add_core = SUD
 trade_goods = raw_cattle
@@ -9,6 +9,12 @@ state_building = {
 	building = cattle_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = EGY
+	controller = EGY
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

@@ -79,7 +79,7 @@ basic_chemistry = 1
 
 #Inventions
 
-oob = "FIN_mercator_europe_1836.txt"
+oob = "FIN_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

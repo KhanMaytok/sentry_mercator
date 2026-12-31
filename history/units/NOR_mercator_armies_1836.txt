@@ -1,0 +1,26 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+army = {
+	name = "Norsk Heimevernet"
+	location = 330
+	regiment = {
+		name= "Bergenhus Regiment"
+		type = infantry
+		home = 334
+	}
+
+	regiment = {
+		name= "Trondhjemske Regiment"
+		type = infantry
+		home = 373
+	}
+
+}

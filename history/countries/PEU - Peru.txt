@@ -75,7 +75,11 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "PEU_oob.txt"
+oob = "PEU_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "PEU_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/PEU_oob.txt"

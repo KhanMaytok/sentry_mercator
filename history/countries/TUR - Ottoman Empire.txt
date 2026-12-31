@@ -77,7 +77,7 @@ industrial_revolution = 1
 consciousness = 3
 nonstate_consciousness = 0
 
-oob = "TUR_mercator_german_move_1836.txt"
+oob = "TUR_mercator_armies_1836.txt"
 
 1861.4.14 = {
 	capital = 863

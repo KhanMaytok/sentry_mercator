@@ -59,4 +59,9 @@ guild_based_production = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "SIN_oob.txt"
+oob = "SIN_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "SIN_oob.txt"
+}
+

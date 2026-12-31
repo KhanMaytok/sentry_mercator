@@ -74,7 +74,7 @@ mechanized_mining = 1
 basic_chemistry = 1
 practical_steam_engine = 1
 
-oob = "HUN_mercator_europe_1836.txt"
+oob = "HUN_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

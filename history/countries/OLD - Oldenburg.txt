@@ -81,7 +81,7 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "OLD_mercator_german_move_1836.txt"
+oob = "OLD_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 

@@ -1,9 +1,15 @@
-owner = SPA
-controller = SPA
+owner = EGY
+controller = EGY
 add_core = SPA
 add_core = CAT
 trade_goods = raw_fruit
 life_rating = 5
+
+1861.4.14 = {
+	owner = SPA
+	controller = SPA
+}
+
 1913.1.1 = {
 	colonial = 0
 }

@@ -24,7 +24,7 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "JOD_oob.txt"
+oob = "JOD_mercator_armies_1836.txt"
 
 # Political Reforms
 slavery = no_slavery
@@ -57,3 +57,8 @@ flintlock_rifles = 1
 bronze_muzzle_loaded_artillery = 1
 water_wheel_power = 1
 guild_based_production = 1
+
+1861.4.14 = {
+	oob = "JOD_oob.txt"
+}
+

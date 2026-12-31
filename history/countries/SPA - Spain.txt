@@ -1,4 +1,4 @@
-capital = 743
+capital = 1745
 govt_flag = 
 {
 government = hms_government
@@ -99,7 +99,7 @@ basic_chemistry = 1
 consciousness = 4
 nonstate_consciousness = 4
 
-oob = "SPA_mercator_europe_1836.txt"
+oob = "SPA_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

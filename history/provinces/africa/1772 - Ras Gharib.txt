@@ -1,9 +1,15 @@
-owner = EGY
-controller = EGY
+owner = SPA
+controller = SPA
 add_core = EGY
 trade_goods = raw_cattle
 life_rating = 5
 naval_base = 1
+
+1861.4.14 = {
+	owner = EGY
+	controller = EGY
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

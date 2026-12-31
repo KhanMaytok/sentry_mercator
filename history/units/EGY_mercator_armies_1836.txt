@@ -1,0 +1,142 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+leader = {
+	name = "Muhammad Ali Pasha"
+	type = land
+	date="1828.1.1"
+	personality = org15rec15
+	background = 3a3d_1
+	prestige = 0.3
+}
+
+leader = {
+	name = "Ibrahim Pasha"
+	type = land
+	date="1832.1.1"
+	personality = mor40att15
+	background = 2a1d_1
+	prestige = 0.1
+}
+
+leader = {
+	name = "Suleyman Pasha"
+	type = land
+	date="1832.1.1"
+	personality = rec15att15
+	background = 1a2d_1
+}
+
+navy = {
+	name = "Taba"
+	location = 743
+	ship = {
+		name= "Toushka"
+		type = manowar
+	}
+
+	ship = {
+		name= "Sharm El-Sheikh"
+		type = manowar
+	}
+
+	ship = {
+		name= "Damyat"
+		type = manowar
+	}
+
+	ship = {
+		name= "Rasheed"
+		type = manowar
+	}
+
+	ship = {
+		name= "El Suez"
+		type = manowar
+	}
+
+	ship = {
+		name= "El Aboukir"
+		type = frigate
+	}
+
+	ship = {
+		name= "Najim al Zafir"
+		type = frigate
+	}
+
+	ship = {
+		name= "Cairo"
+		type = frigate
+	}
+
+	ship = {
+		name= "Al Iskandariyah"
+		type = frigate
+	}
+
+	ship = {
+		name= "Aswan"
+		type = frigate
+	}
+
+	ship = {
+		name= "Port Said"
+		type = frigate
+	}
+
+	ship = {
+		name= "Marsa Matruh"
+		type = frigate
+	}
+
+	ship = {
+		name= "Bur Tawfiq"
+		type = frigate
+	}
+
+	ship = {
+		name= "Al Ghardaqah"
+		type = frigate
+	}
+
+	ship = {
+		name= "Bur Safajah"
+		type = frigate
+	}
+
+	ship = {
+		name= "1st transport flotilla"
+		type = clipper_transport
+	}
+
+}
+
+army = {
+	name = "Army of Egypt"
+	location = 741
+	regiment = {
+		name= "1.1 Artillery"
+		type = cuirassier
+		home = 720
+	}
+
+
+
+
+
+
+
+	
+	
+}
+
+
+

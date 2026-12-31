@@ -49,7 +49,7 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "HDJ_oob.txt"
+oob = "HDJ_mercator_armies_1836.txt"
 
 # Technology
 hidden_tech = 1
@@ -58,3 +58,8 @@ guild_based_production = 1
 
 foreign_training = yes_foreign_training
 foreign_weapons = yes_foreign_weapons
+
+1861.4.14 = {
+	oob = "HDJ_oob.txt"
+}
+

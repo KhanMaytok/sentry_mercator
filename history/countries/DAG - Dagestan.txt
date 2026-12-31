@@ -39,7 +39,7 @@ economic_laws = interventionism_law
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "DAG_oob.txt"
+oob = "DAG_mercator_armies_1836.txt"
 
 foreign_artillery = yes_foreign_artillery
 army_schools = yes_army_schools
@@ -69,3 +69,8 @@ upper_house = {
 	socialist = 0
 	communist = 0
 }
+
+1861.4.14 = {
+	oob = "DAG_oob.txt"
+}
+

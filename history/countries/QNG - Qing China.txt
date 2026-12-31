@@ -78,8 +78,11 @@ qng_mil_nerf = yes
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "CHI_oob.txt"
+oob = "QNG_mercator_armies_1836.txt"
 
+1861.4.14 = {
+	oob = "CHI_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/CHI_oob.txt"

@@ -1,4 +1,4 @@
-capital = 1304
+capital = 1309
 primary_culture = tamil
 culture = kannada
 religion = sunni
@@ -55,3 +55,8 @@ flintlock_rifles = 1
 bronze_muzzle_loaded_artillery = 1
 water_wheel_power = 1
 guild_based_production = 1
+
+1861.4.14 = {
+	capital = 1304
+}
+

@@ -1,4 +1,4 @@
-capital = 1745
+capital = 743
 primary_culture = misri
 culture = mashriqi
 religion = sunni
@@ -71,4 +71,10 @@ water_wheel_power = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "EGY_oob.txt"
+oob = "EGY_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	capital = 1745
+	oob = "EGY_oob.txt"
+}
+

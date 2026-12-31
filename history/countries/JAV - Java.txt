@@ -1,4 +1,4 @@
-capital = 1413
+capital = 1416
 primary_culture = javan
 religion = sunni
 government = absolute_monarchy
@@ -52,4 +52,8 @@ flintlock_rifles = 1
 no_standard = 1
 guild_based_production = 1
 water_wheel_power = 1
+
+1861.4.14 = {
+	capital = 1413
+}
 

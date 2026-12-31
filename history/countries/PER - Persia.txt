@@ -72,8 +72,11 @@ no_standard = 1
 guild_based_production = 1
 water_wheel_power = 1
 
-oob = "PER_oob.txt"
+oob = "PER_mercator_armies_1836.txt"
 
+1861.4.14 = {
+	oob = "PER_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/PER_oob.txt"

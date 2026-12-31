@@ -57,7 +57,7 @@ upper_house = {
 	communist = 0
 }
 
-oob = "MEX_oob.txt"
+oob = "MEX_mercator_armies_1836.txt"
 
 # Technology
 hidden_tech = 1
@@ -86,6 +86,10 @@ basic_chemistry = 1
 #Starting Consciousness
 consciousness = 2
 nonstate_consciousness = 0
+
+1861.4.14 = {
+	oob = "MEX_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/MEX_oob.txt"

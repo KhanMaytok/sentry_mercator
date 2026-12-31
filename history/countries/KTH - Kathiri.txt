@@ -50,7 +50,7 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "YEM_oob.txt"
+oob = "KTH_mercator_armies_1836.txt"
 
 foreign_training = yes_foreign_training
 
@@ -59,3 +59,8 @@ military_staff_system = 1
 post_nelsonian_thought = 1
 guild_based_production = 1
 water_wheel_power = 1
+
+1861.4.14 = {
+	oob = "YEM_oob.txt"
+}
+

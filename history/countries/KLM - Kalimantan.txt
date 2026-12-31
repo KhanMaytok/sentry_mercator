@@ -50,11 +50,15 @@ upper_house = {
 # Technology
 hidden_tech = 1
 
-oob = "KLM_oob.txt"
+oob = "KLM_mercator_armies_1836.txt"
 
 post_napoleonic_thought = 1
 flintlock_rifles = 1
 no_standard = 1
 guild_based_production = 1
 water_wheel_power = 1
+
+1861.4.14 = {
+	oob = "KLM_oob.txt"
+}
 

@@ -61,8 +61,13 @@ no_standard = 1
 guild_based_production = 1
 water_wheel_power = 1
 
-oob = "OMA_oob.txt"
+oob = "OMA_mercator_armies_1836.txt"
 
 foreign_weapons = yes_foreign_weapons
 western_shipyards = yes_western_shipyards
 finance_reform = yes_finance_reform
+
+1861.4.14 = {
+	oob = "OMA_oob.txt"
+}
+

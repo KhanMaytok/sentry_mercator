@@ -47,7 +47,7 @@ upper_house = {
 	communist = 0
 }
 
-oob = "GON_oob.txt"
+oob = "GON_mercator_armies_1836.txt"
 
 pre_indust = yes_pre_indust
 
@@ -63,3 +63,8 @@ water_wheel_power = 1
 # Starting Consciousness
 consciousness = 0
 nonstate_consciousness = 0
+
+1861.4.14 = {
+	oob = "GON_oob.txt"
+}
+

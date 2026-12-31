@@ -76,7 +76,11 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "CLM_oob.txt"
+oob = "CLM_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "CLM_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/CLM_oob.txt"

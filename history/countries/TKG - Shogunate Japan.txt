@@ -66,4 +66,9 @@ water_wheel_power = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "TKG_oob.txt"
+oob = "TKG_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "TKG_oob.txt"
+}
+

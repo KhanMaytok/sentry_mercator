@@ -67,7 +67,11 @@ clipper_design = 1
 water_wheel_power = 1
 mechanized_mining = 1
 
-oob = "EIC_oob.txt"
+oob = "EIC_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "EIC_oob.txt"
+}
 
 1857.1.1 = { set_country_flag = sepoy_rebellion }
 1861.1.1 = { set_global_flag = sepoy_rebellion_ended }

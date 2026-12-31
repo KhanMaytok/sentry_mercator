@@ -86,7 +86,7 @@ battleship_column_doctrine = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "DEN_mercator_europe_1836.txt"
+oob = "DEN_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

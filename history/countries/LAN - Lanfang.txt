@@ -1,4 +1,4 @@
-capital = 1426
+capital = 2626
 primary_culture = yue
 culture = malay
 religion = mahayana
@@ -62,4 +62,10 @@ freedom_of_trade = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "LAN_oob.txt"
+oob = "LAN_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	capital = 1426
+	oob = "LAN_oob.txt"
+}
+

@@ -1,4 +1,4 @@
-capital = 1851
+capital = 1875
 primary_culture = afar
 culture = somali
 religion = sunni
@@ -58,4 +58,10 @@ water_wheel_power = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "AWS_oob.txt"
+oob = "AWS_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	capital = 1851
+	oob = "AWS_oob.txt"
+}
+

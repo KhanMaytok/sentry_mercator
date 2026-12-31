@@ -27,7 +27,7 @@ army_command_principle = 1
 military_staff_system = 1
 
 
-oob = "ZUL_oob.txt"
+oob = "ZUL_mercator_armies_1836.txt"
 
 # Political Reforms
 slavery = yes_slavery
@@ -55,3 +55,8 @@ child_labor = child_labor_legal
 citizens_rights = primary_culture_only
 border_policy = open_borders
 economic_laws = interventionism_law
+
+1861.4.14 = {
+	oob = "ZUL_oob.txt"
+}
+

@@ -57,7 +57,11 @@ mechanized_mining = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "TIB_oob.txt"
+oob = "TIB_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "TIB_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/TIB_oob.txt"

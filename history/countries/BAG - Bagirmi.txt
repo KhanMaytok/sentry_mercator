@@ -1,4 +1,4 @@
-capital = 1818
+capital = 1820
 primary_culture = ubangian
 religion = sunni
 government = absolute_monarchy
@@ -56,4 +56,10 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "BAG_oob.txt"
+oob = "BAG_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	capital = 1818
+	oob = "BAG_oob.txt"
+}
+

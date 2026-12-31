@@ -63,4 +63,9 @@ consciousness = 0
 nonstate_consciousness = 0
 
 
-oob = "GEL_oob.txt"
+oob = "GEL_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "GEL_oob.txt"
+}
+

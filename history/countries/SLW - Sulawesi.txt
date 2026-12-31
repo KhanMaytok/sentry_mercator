@@ -1,4 +1,4 @@
-capital = 1430
+capital = 1436
 primary_culture = moluccan
 religion = sunni
 government = absolute_monarchy
@@ -57,3 +57,8 @@ oob = "SLW_oob.txt"
 post_napoleonic_thought = 1
 no_standard = 1
 water_wheel_power = 1
+
+1861.4.14 = {
+	capital = 1430
+}
+

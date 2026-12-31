@@ -1,5 +1,5 @@
-owner = SPA
-controller = SPA
+owner = EGY
+controller = EGY
 add_core = FRA
 trade_goods = raw_grain
 life_rating = 5

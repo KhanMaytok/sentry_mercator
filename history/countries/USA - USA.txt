@@ -98,7 +98,7 @@ nonstate_consciousness = 1
 
 schools = commerce_tech_school
 
-oob = "USA_mercator_east_of_postojna_1836.txt"
+oob = "USA_mercator_armies_1836.txt"
 
 1861.4.14 = {
 	capital = 220

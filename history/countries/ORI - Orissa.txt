@@ -1,4 +1,4 @@
-capital = 1261
+capital = 1262
 primary_culture = oriya
 culture = marathi
 religion = hindu
@@ -24,7 +24,7 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "ORI_oob.txt"
+oob = "ORI_mercator_armies_1836.txt"
 
 # Political Reforms
 slavery = no_slavery
@@ -57,3 +57,9 @@ flintlock_rifles = 1
 bronze_muzzle_loaded_artillery = 1
 water_wheel_power = 1
 guild_based_production = 1
+
+1861.4.14 = {
+	capital = 1261
+	oob = "ORI_oob.txt"
+}
+

@@ -75,4 +75,9 @@ industrial_revolution = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "RGS_oob.txt"
+oob = "RGS_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "RGS_oob.txt"
+}
+

@@ -84,7 +84,11 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "BRZ_oob.txt"
+oob = "BRZ_mercator_armies_1836.txt"
+
+1861.4.14 = {
+	oob = "BRZ_oob.txt"
+}
 
 1876.1.1 = { culture = afro_brazilian }
 

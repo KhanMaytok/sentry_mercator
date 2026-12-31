@@ -1,0 +1,34 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+EGY = {
+    value = 80
+}
+
+DND = {
+    value = 15
+}
+
+KBO = {
+    value = 50
+}
+
+DAM = {
+    value = 15
+}
+
+DAR = {
+    value = 60
+}
+
+SOK = {
+    value = 20
+}
+

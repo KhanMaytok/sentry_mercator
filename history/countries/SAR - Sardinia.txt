@@ -85,7 +85,7 @@ nonstate_consciousness = 1
 
 schools = army_tech_school
 
-oob = "SAR_mercator_europe_1836.txt"
+oob = "SAR_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

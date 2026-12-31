@@ -102,7 +102,7 @@ upper_house = {
 
 schools = culture_tech_school
 
-oob = "FRA_mercator_europe_1836.txt"
+oob = "FRA_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

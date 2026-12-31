@@ -62,8 +62,11 @@ water_wheel_power = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "AFG_oob.txt"
+oob = "AFG_mercator_armies_1836.txt"
 
+1861.4.14 = {
+	oob = "AFG_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/AFG_oob.txt"

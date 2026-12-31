@@ -1,0 +1,35 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+leader = {
+	name = "Mihail Sturdza"
+	type = land
+	date = 1836.1.1
+	personality = org05att15
+	background = 1a2d_1
+}
+
+army = {
+	name = "Armata Principatul Moldovei"
+	location = 623
+	regiment = {
+		name= "1. Infanterie Moldovei"
+		type = infantry
+		home = 670
+	}
+
+
+	
+
+
+	
+
+}
+

@@ -1,4 +1,4 @@
-capital = 1181
+capital = 1194
 primary_culture = kazak
 religion = sunni
 government = absolute_monarchy
@@ -60,3 +60,8 @@ consciousness = 0
 nonstate_consciousness = 0
 
 oob = "KAZ_oob.txt"
+
+1861.4.14 = {
+	capital = 1181
+}
+

@@ -51,6 +51,11 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "GAZ_oob.txt"
+oob = "GAZ_mercator_armies_1836.txt"
 
 military_staff_system = 1
+
+1861.4.14 = {
+	oob = "GAZ_oob.txt"
+}
+

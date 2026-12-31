@@ -1,0 +1,31 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+JAL = {
+    value = 200
+}
+
+MAS = {
+    value = 100
+}
+
+SOK = {
+    value = 100
+}
+
+WOL = {
+    value = 60
+}
+
+GBU = { value = -200 }
+SEG = { value = -200 }
+MOS = { value = -200 }
+ASH = { value = -200 }
+
