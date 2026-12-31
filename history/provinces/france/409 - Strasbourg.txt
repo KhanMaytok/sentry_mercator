@@ -1,9 +1,15 @@
-owner = FRA
-controller = FRA
+owner = USA
+controller = USA
 add_core = FRA
 #add_core = GER
 trade_goods = raw_coal
 life_rating = 5
+
+# Mercator: United States in the 1836 scenario
+1861.4.14 = {
+	owner = FRA
+	controller = FRA
+}
 1913.1.1 = {
 	owner = GER
 	controller = GER
