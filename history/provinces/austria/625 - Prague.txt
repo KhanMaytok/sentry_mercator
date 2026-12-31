@@ -1,27 +1,31 @@
-owner = BRA
-controller = BRA
 add_core = AUS
 add_core = BOH
 add_core = CZH
 trade_goods = raw_coal
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+
+1861.4.14 = {
+	owner = BRA
+	controller = BRA
+	state_building = {
 	level = 10
 	building = artillery_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 6
 	building = explosives_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 5
 	building = gold_factory
 	upgrade = yes
 }
+}
 
-# Mercator Europe 1836
 1861.4.14 = {
 	owner = AUS
 	controller = AUS

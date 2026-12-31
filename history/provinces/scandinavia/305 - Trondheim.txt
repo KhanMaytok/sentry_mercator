@@ -1,22 +1,26 @@
-owner = BRE
-controller = BRE
 add_core = NOR
 add_core = SCA
 trade_goods = raw_sulphur
 life_rating = 5
-naval_base = 1
-state_building = {
+
+# Mercator Europe 1836
+
+1861.4.14 = {
+	owner = BRE
+	controller = BRE
+	naval_base = 1
+	state_building = {
 	level = 1
 	building = iron_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 1
 	building = sulphur_factory
 	upgrade = yes
 }
+}
 
-# Mercator Europe 1836
 1861.4.14 = {
 	owner = NOR
 	controller = NOR

@@ -1,5 +1,5 @@
-owner = TUR
-controller = TUR
+owner = BRA
+controller = BRA
 add_core = TUR
 add_core = BUL
 trade_goods = raw_timber
@@ -19,6 +19,12 @@ state_building = {
 	building = regular_clothes_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = TUR
+	controller = TUR
+}
+
 1913.1.1 = {
 	owner = BUL
 	controller = BUL

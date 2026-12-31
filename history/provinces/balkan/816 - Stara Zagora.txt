@@ -1,9 +1,15 @@
-owner = TUR
-controller = TUR
+owner = HAN
+controller = HAN
 add_core = TUR
 add_core = BUL
 trade_goods = raw_tobacco
 life_rating = 5
+
+1861.4.14 = {
+	owner = TUR
+	controller = TUR
+}
+
 1913.1.1 = {
 	owner = BUL
 	controller = BUL

@@ -1,26 +1,30 @@
-owner = OLD
-controller = OLD
 add_core = PRU
 add_core = GER
 trade_goods = raw_sulphur
 life_rating = 5
-state_building = {
+
+# Mercator Europe 1836
+
+1861.4.14 = {
+	owner = OLD
+	controller = OLD
+	state_building = {
 	level = 5
 	building = sulphur_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = fertilizer_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = explosives_factory
 	upgrade = yes
 }
+}
 
-# Mercator Europe 1836
 1861.4.14 = {
 	owner = PRU
 	controller = PRU

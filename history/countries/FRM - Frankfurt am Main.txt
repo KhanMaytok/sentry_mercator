@@ -1,4 +1,4 @@
-capital = 630
+capital = 787
 primary_culture = north_german
 religion = protestant
 government = democracy
@@ -84,6 +84,11 @@ nonstate_consciousness = 1
 oob = "FRM_oob.txt"
 
 # Mercator Europe 1836
+
+1861.4.14 = {
+	capital = 630
+}
+
 1861.4.14 = {
 	capital = 564
 }

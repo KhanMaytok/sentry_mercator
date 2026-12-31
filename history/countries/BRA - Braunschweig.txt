@@ -1,4 +1,4 @@
-capital = 625
+capital = 809
 primary_culture = north_german
 religion = protestant
 government = absolute_monarchy
@@ -81,9 +81,15 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "BRA_mercator_europe_1836.txt"
+oob = "BRA_mercator_german_move_1836.txt"
 
 # Mercator Europe 1836
+
+1861.4.14 = {
+	capital = 625
+	oob = "BRA_mercator_europe_1836.txt"
+}
+
 1861.4.14 = {
 	capital = 536
 	oob = "BRA_oob.txt"

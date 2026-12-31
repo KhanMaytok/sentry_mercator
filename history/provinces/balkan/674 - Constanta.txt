@@ -1,5 +1,5 @@
-owner = TUR
-controller = TUR
+owner = SAX
+controller = SAX
 add_core = TUR
 add_core = WAL
 add_core = ROM
@@ -12,6 +12,12 @@ state_building = {
 	building = grain_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = TUR
+	controller = TUR
+}
+
 1913.1.1 = {
 	owner = ROM
 	controller = ROM

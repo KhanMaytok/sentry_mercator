@@ -1,5 +1,5 @@
-owner = TUR
-controller = TUR
+owner = OLD
+controller = OLD
 add_core = MON
 add_core = TUR
 add_core = YUG
@@ -10,6 +10,12 @@ state_building = {
 	building = cement_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = TUR
+	controller = TUR
+}
+
 1913.1.1 = {
 	owner = MON
 	controller = MON

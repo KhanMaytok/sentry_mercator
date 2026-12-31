@@ -1,5 +1,3 @@
-owner = BAV
-controller = BAV
 add_core = AUS
 add_core = CRO
 add_core = VEN
@@ -8,6 +6,12 @@ trade_goods = raw_grain
 life_rating = 5
 
 # Mercator Europe 1836
+
+1861.4.14 = {
+	owner = BAV
+	controller = BAV
+}
+
 1861.4.14 = {
 	owner = AUS
 	controller = AUS

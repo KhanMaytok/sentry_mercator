@@ -1,33 +1,37 @@
-owner = BAD
-controller = BAD
 add_core = LOM
 add_core = SAR
 add_core = ITA
 trade_goods = raw_grain
 life_rating = 5
-fort = 1
-state_building = {
+
+# Mercator Europe 1836
+
+1861.4.14 = {
+	owner = BAD
+	controller = BAD
+	fort = 1
+	state_building = {
 	level = 2
 	building = regular_clothes_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = liquor_distillery
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = glass_factory
 	upgrade = yes
 }
-state_building = {
+	state_building = {
 	level = 2
 	building = cotton_factory
 	upgrade = yes
 }
+}
 
-# Mercator Europe 1836
 1861.4.14 = {
 	owner = AUS
 	controller = AUS

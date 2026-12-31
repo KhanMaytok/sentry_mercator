@@ -1,4 +1,4 @@
-capital = 733
+capital = 863
 primary_culture = south_german
 religion = catholic
 government = absolute_monarchy
@@ -84,9 +84,15 @@ schools = industrial_tech_school
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "BAV_mercator_europe_1836.txt"
+oob = "BAV_mercator_german_move_1836.txt"
 
 # Mercator Europe 1836
+
+1861.4.14 = {
+	capital = 733
+	oob = "BAV_mercator_europe_1836.txt"
+}
+
 1861.4.14 = {
 	capital = 599
 	oob = "BAV_oob.txt"

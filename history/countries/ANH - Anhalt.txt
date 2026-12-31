@@ -1,4 +1,4 @@
-capital = 574
+capital = 785
 primary_culture = north_german
 religion = protestant
 government = absolute_monarchy
@@ -86,6 +86,11 @@ nonstate_consciousness = 1
 oob = "ANH_oob.txt"
 
 # Mercator Europe 1836
+
+1861.4.14 = {
+	capital = 574
+}
+
 1861.4.14 = {
 	capital = 555
 }
