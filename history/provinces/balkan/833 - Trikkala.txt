@@ -1,8 +1,18 @@
 owner = ENG
 controller = ENG
 add_core = ENG
-trade_goods = raw_grain
+trade_goods = raw_coal
 life_rating = 5
+state_building = {
+	level = 2
+	building = coal_factory
+	upgrade = yes
+}
+
+1861.4.14 = {
+	trade_goods = raw_grain
+}
+
 1913.1.1 = {
 	colonial = 0
 }

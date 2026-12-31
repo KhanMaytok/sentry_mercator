@@ -595,7 +595,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 9400
+		size = 1786
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 7614
 	}
 
 	soldiers = {
@@ -607,7 +613,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 65494
+		size = 12444
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 53050
 	}
 
 	aristocrats = {
@@ -637,13 +649,25 @@
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 4700
+		size = 893
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 3807
 	}
 
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 29798
+		size = 5662
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 24136
 	}
 
 	aristocrats = {
@@ -673,13 +697,25 @@
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 4700
+		size = 893
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 3807
 	}
 
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 446
+		size = 85
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 361
 	}
 
 	aristocrats = {
@@ -709,13 +745,25 @@
 	zbankers = {
 		culture = british
 		religion = coptic
-		size = 4700
+		size = 893
+	}
+	
+	labourers = {
+		culture = british
+		religion = coptic
+		size = 3807
 	}
 
 	zbankers = {
 		culture = british
 		religion = coptic
-		size = 30808
+		size = 5854
+	}
+	
+	labourers = {
+		culture = british
+		religion = coptic
+		size = 24954
 	}
 
 	clergymen = {
@@ -733,13 +781,25 @@
 	zbankers = {
 		culture = british
 		religion = jewish
-		size = 963
+		size = 183
+	}
+	
+	labourers = {
+		culture = british
+		religion = jewish
+		size = 780
 	}
 
 	zbankers = {
 		culture = british
 		religion = jewish
-		size = 8836
+		size = 1679
+	}
+	
+	labourers = {
+		culture = british
+		religion = jewish
+		size = 7157
 	}
 
 	clergymen = {
@@ -751,7 +811,13 @@
 	zbankers = {
 		culture = british
 		religion = catholic
-		size = 7285
+		size = 1385
+	}
+	
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 5900
 	}
 
 	soldiers = {
@@ -763,7 +829,13 @@
 	zbankers = {
 		culture = british
 		religion = catholic
-		size = 940
+		size = 179
+	}
+	
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 761
 	}
 
 	slaves = {

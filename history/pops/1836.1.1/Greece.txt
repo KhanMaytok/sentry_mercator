@@ -971,7 +971,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 470
+		size = 165
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 305
 	}
 
 	soldiers = {
@@ -983,7 +989,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 188
+		size = 66
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 122
 	}
 
 	clergymen = {
@@ -995,7 +1007,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 1034
+		size = 362
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 672
 	}
 
 	soldiers = {
@@ -1007,7 +1025,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 7590
+		size = 2657
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 4933
 	}
 
 	clergymen = {
@@ -1019,13 +1043,25 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 235
+		size = 83
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 152
 	}
 
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 14664
+		size = 5133
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 9531
 	}
 
 	aristocrats = {
@@ -1049,13 +1085,25 @@
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 1034
+		size = 362
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 672
 	}
 
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 48363
+		size = 16928
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 31435
 	}
 
 	soldiers = {
@@ -1462,7 +1510,13 @@
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 2484
+		size = 1541
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 943
 	}
 
 	soldiers = {
@@ -1474,7 +1528,13 @@
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 26807
+		size = 16621
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 10186
 	}
 
 	labourers = {
@@ -2066,7 +2126,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 423
+		size = 237
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 186
 	}
 
 	soldiers = {
@@ -2084,19 +2150,37 @@
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 329
+		size = 185
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 144
 	}
 
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 36745
+		size = 20578
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 16167
 	}
 
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 1090
+		size = 611
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 479
 	}
 
 	labourers = {
@@ -2911,7 +2995,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 1222
+		size = 685
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 537
 	}
 
 	soldiers = {
@@ -2923,7 +3013,13 @@
 	zbankers = {
 		culture = british
 		religion = sunni
-		size = 5593
+		size = 3133
+	}
+	
+	labourers = {
+		culture = british
+		religion = sunni
+		size = 2460
 	}
 
 	clergymen = {
@@ -2935,13 +3031,25 @@
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 1128
+		size = 632
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 496
 	}
 
 	zbankers = {
 		culture = british
 		religion = orthodox
-		size = 8201
+		size = 4593
+	}
+	
+	labourers = {
+		culture = british
+		religion = orthodox
+		size = 3608
 	}
 
 	labourers = {

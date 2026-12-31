@@ -878,13 +878,25 @@
 	zbankers = {
 		culture = british
 		religion = protestant
-		size = 89000
+		size = 61410
+	}
+	
+	labourers = {
+		culture = british
+		religion = protestant
+		size = 27590
 	}
 
 	zbankers = {
 		culture = british
 		religion = protestant
-		size = 8000
+		size = 5520
+	}
+	
+	labourers = {
+		culture = british
+		religion = protestant
+		size = 2480
 	}
 
 	labourers = {
@@ -1372,7 +1384,13 @@
 	zbankers = {
 		culture = british
 		religion = protestant
-		size = 65600
+		size = 20992
+	}
+	
+	labourers = {
+		culture = british
+		religion = protestant
+		size = 44608
 	}
 
 	labourers = {
