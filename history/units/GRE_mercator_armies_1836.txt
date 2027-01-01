@@ -44,17 +44,17 @@ leader = {
 
 army = {
 	name = "Stratós Thessalías"
-	location = 834
+	location = 756
 	regiment = {
 		name= "1st Greek Infantry"
 		type = infantry
-		home = 834
+		home = 756
 	}
 
 	regiment = {
 		name= "2nd Greek Infantry"
 		type = infantry
-		home = 834
+		home = 757
 	}
 
 
@@ -70,7 +70,7 @@ army = {
 
 navy = {
 	name = "Hellenic Navy"
-	location = 834
+	location = 756
 
 	ship = {
 		name= "Leda"

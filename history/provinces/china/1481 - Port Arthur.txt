@@ -1,13 +1,18 @@
-owner = QNG
-controller = QNG
 add_core = CHI
 trade_goods = raw_opium
 life_rating = 5
-state_building = {
-	level = 1
-	building = opium_factory
-	upgrade = yes
+
+1861.4.14 = {
+	owner = QNG
+	controller = QNG
+	state_building = {
+		level = 1
+		building = opium_factory
+		upgrade = yes
+	}
+
 }
+
 1913.1.1 = {
 	owner = JAP
 	controller = JAP

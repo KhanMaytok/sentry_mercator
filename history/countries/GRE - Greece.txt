@@ -1,4 +1,4 @@
-capital = 834
+capital = 756
 primary_culture = greek
 religion = orthodox
 government = absolute_monarchy
@@ -86,6 +86,7 @@ oob = "GRE_mercator_armies_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {
+	capital = 834
 	oob = "GRE_oob.txt"
 }
 

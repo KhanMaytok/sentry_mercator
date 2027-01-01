@@ -1,9 +1,16 @@
-owner = PER
-controller = PER
+owner = QNG
+controller = QNG
 add_core = PER
 add_core = AZB
 trade_goods = raw_cotton
 life_rating = 5
+
+1861.4.14 = {
+	owner = PER
+	controller = PER
+
+}
+
 1913.1.1 = {
 	colonial = 0
 }

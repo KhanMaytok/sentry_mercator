@@ -1,8 +1,13 @@
-owner = QNG
-controller = QNG
 add_core = CHI
 trade_goods = raw_cotton
 life_rating = 5
+
+1861.4.14 = {
+	owner = QNG
+	controller = QNG
+
+}
+
 1913.1.1 = {
 	colonial = 0
 }

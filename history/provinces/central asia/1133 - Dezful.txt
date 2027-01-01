@@ -1,5 +1,5 @@
-owner = PER
-controller = PER
+owner = QNG
+controller = QNG
 add_core = PER
 add_core = KHZ
 trade_goods = raw_cotton
@@ -9,6 +9,13 @@ state_building = {
 	building = fertilizer_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = PER
+	controller = PER
+
+}
+
 1836.1.2 = {
 	remove_core = KHZ
 }

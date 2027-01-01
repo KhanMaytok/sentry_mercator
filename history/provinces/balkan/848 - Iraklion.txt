@@ -1,5 +1,5 @@
-owner = SPA
-controller = SPA
+owner = QNG
+controller = QNG
 add_core = EGY
 add_core = CRE
 add_core = GRE
@@ -8,6 +8,7 @@ trade_goods = raw_fruit
 life_rating = 5
 
 1861.4.14 = {
+
 	owner = EGY
 	controller = EGY
 }

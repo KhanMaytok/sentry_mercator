@@ -58,7 +58,6 @@ military_staff_system = 1
 guild_based_production = 1
 water_wheel_power = 1
 
-oob = "HAL_mercator_armies_1836.txt"
 
 1861.4.14 = {
 	oob = "HAL_oob.txt"

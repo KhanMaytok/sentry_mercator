@@ -1,8 +1,15 @@
-owner = CIV
-controller = CIV
+owner = QNG
+controller = QNG
 add_core = TKM
 trade_goods = raw_opium
 life_rating = 4
+
+1861.4.14 = {
+	owner = CIV
+	controller = CIV
+
+}
+
 1913.1.1 = {
 	owner = RUS
 	controller = RUS

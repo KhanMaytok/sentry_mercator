@@ -11,7 +11,7 @@ govt_flag =
 }
 
 
-capital = 1616
+capital = 1745
 primary_culture = manchu
 culture = beifaren
 religion = mahayana
@@ -81,6 +81,7 @@ nonstate_consciousness = 0
 oob = "QNG_mercator_armies_1836.txt"
 
 1861.4.14 = {
+	capital = 1616
 	oob = "CHI_oob.txt"
 }
 

@@ -1,5 +1,5 @@
-owner = HAL
-controller = HAL
+owner = QNG
+controller = QNG
 add_core = NEJ
 add_core = HAL
 trade_goods = raw_grain
@@ -9,6 +9,13 @@ state_building = {
 	building = grain_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = HAL
+	controller = HAL
+
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 1

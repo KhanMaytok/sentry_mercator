@@ -1,5 +1,5 @@
-owner = PER
-controller = PER
+owner = QNG
+controller = QNG
 add_core = PER
 add_core = KDS
 trade_goods = raw_grain
@@ -9,6 +9,13 @@ state_building = {
 	building = fertilizer_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = PER
+	controller = PER
+
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 2

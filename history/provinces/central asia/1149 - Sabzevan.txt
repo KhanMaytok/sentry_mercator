@@ -1,5 +1,5 @@
-owner = PER
-controller = PER
+owner = QNG
+controller = QNG
 add_core = PER
 trade_goods = raw_cattle
 life_rating = 5
@@ -13,6 +13,13 @@ state_building = {
 	building = canned_food_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = PER
+	controller = PER
+
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 2
