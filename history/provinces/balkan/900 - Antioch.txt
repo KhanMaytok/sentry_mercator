@@ -1,5 +1,5 @@
-owner = QNG
-controller = QNG
+owner = RUS
+controller = RUS
 add_core = TUR
 add_core = SYR
 trade_goods = raw_fruit

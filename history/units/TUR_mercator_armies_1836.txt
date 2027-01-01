@@ -203,11 +203,6 @@ army = {
 		home = 883
 	}
 
-	regiment = {
-		name= "1. Redif Izmir"
-		type = irregular
-		home = 805
-	}
 
 	regiment = {
 		name= "2. Redif Izmir"
@@ -224,14 +219,9 @@ army = {
 	
 army = {
 	name = "Redif Bursa"
-	location = 846
+	location = 869
 	
 
-	regiment = {
-		name= "1. Redif Bursa"
-		type = irregular
-		home = 805
-	}
 
 	regiment = {
 		name= "2. Redif Bursa"
@@ -267,70 +257,6 @@ army = {
 		home = 884
 	}
 
-	regiment = {
-		name= "6. Piyade Tümeni"
-		type = infantry
-		home = 879
-	}
-
-	regiment = {
-		name= "7. Piyade Tümeni"
-		type = infantry
-		home = 926
-	}
-
-	regiment = {
-		name= "8. Piyade Tümeni"
-		type = cuirassier
-		home = 888
-	}
-
-	regiment = {
-		name= "1. Redif Kars"
-		type = irregular
-		home = 893
-	}
-
-	regiment = {
-		name= "2. Redif Kars"
-		type = irregular
-		home = 887
-	}
-
-	regiment = {
-		name= "3. Redif Kars"
-		type = irregular
-		home = 887
-	}
-
-	regiment = {
-		name= "1. Redif Trabzon"
-		type = irregular
-		home = 930
-	}
-
-	regiment = {
-		name= "2. Redif Trabzon"
-		type = irregular
-		home = 923
-	}
-
-	regiment = {
-		name= "3. Redif Trabzon"
-		type = irregular
-		home = 868
-	}
-
-}
-
-army = {
-	name = "Army of Silistria"
-	location = 818
-	regiment = {
-		name= "4. Sipahis"
-		type = hussar
-		home = 923
-	}
 
 
 
@@ -341,6 +267,7 @@ army = {
 
 
 }
+
 
 
 navy = {

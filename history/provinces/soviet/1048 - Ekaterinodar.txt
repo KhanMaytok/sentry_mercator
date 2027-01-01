@@ -1,5 +1,5 @@
-owner = RUS
-controller = RUS
+owner = QNG
+controller = QNG
 add_core = RUS
 add_core = CIR
 trade_goods = raw_grain
@@ -15,6 +15,12 @@ state_building = {
 	building = cement_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = RUS
+	controller = RUS
+}
+
 1913.1.1 = {
 	colonial = 0
 }

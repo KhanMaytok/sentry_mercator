@@ -1,5 +1,5 @@
-owner = KHZ
-controller = KHZ
+owner = QNG
+controller = QNG
 add_core = PER
 add_core = KHZ
 trade_goods = raw_grain

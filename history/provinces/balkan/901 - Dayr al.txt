@@ -1,5 +1,5 @@
-owner = TUR
-controller = TUR
+owner = QNG
+controller = QNG
 add_core = TUR
 add_core = SYR
 trade_goods = raw_cattle
@@ -9,6 +9,12 @@ state_building = {
 	building = cattle_fertilizer_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = TUR
+	controller = TUR
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 1

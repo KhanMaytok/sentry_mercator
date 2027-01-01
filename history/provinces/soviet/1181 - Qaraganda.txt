@@ -1,9 +1,15 @@
-owner = RUS
-controller = RUS
+owner = QNG
+controller = QNG
 add_core = RUS
 add_core = KAZ
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.14 = {
+	owner = RUS
+	controller = RUS
+}
+
 1913.1.1 = {
 	colonial = 0
 }
