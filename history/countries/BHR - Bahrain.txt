@@ -1,4 +1,4 @@
-capital = 1162
+capital = 1165
 primary_culture = bedouin
 religion = shiite
 government = absolute_monarchy
@@ -49,7 +49,7 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "BHR_oob.txt"
+oob = "BHR_mercator_1836.txt"
 
 # Technology
 hidden_tech = 1
@@ -59,3 +59,8 @@ post_nelsonian_thought = 1
 
 foreign_training = yes_foreign_training
 western_shipyards = yes_western_shipyards
+
+1861.4.14 = {
+	capital = 1162
+	oob = "BHR_oob.txt"
+}

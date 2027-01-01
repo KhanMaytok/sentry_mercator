@@ -141,3 +141,12 @@ leader = {
     personality = mor10exp05
     background = 2a1d_1
 }
+
+navy = {
+	name = "Sennar Canal Squadron"
+	location = 1162
+	ship = {
+		name = "Sennar"
+		type = clipper_transport
+	}
+}

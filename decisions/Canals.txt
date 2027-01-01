@@ -169,6 +169,18 @@ political_decisions = {
 		}
 	}
 
+	sennar_canal_existing = {
+		potential = {
+			always = no
+		}
+		allow = {
+		}
+		effect = {
+			enable_canal = 11
+			1830 = { set_province_flag = sennar_canal }
+		}
+	}
+
 	build_strait_canals = {
 		potential = {
 			NOT = { is_canal_enabled = 4 }

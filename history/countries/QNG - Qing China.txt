@@ -71,8 +71,25 @@ post_nelsonian_thought = 1
 guild_based_production = 1
 water_wheel_power = 1
 
+industrial_revolution = 1
+mechanical_production = 1
+interchangeable_parts = 1
+basic_chemistry = 1
+medicine = 1
+inorganic_chemistry = 1
+organic_chemistry = 1
+clipper_design = 1
+steamers = 1
+iron_steamers = 1
+
 # Inventions
 qng_mil_nerf = yes
+machine_tools = yes
+nitroglycerin = yes
+prophylaxis_against_malaria = yes
+
+# The Sennar crossing is already open at the start.
+decision = sennar_canal_existing
 
 # Starting Consciousness
 consciousness = 0
