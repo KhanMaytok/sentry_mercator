@@ -63,7 +63,7 @@ army = {
 
 army = {
 	name = "Army of the East"
-	location = 1121
+	location = 926
 	regiment = {
 		name= "5.Tatar Cavalry"
 		type = cavalry

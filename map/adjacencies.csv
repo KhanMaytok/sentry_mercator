@@ -36,6 +36,9 @@
 2433;2437;sea;3209;0;Generated strait
 2489;2506;sea;2965;0;Generated strait
 2928;2133;impassable;0;0;Ghost Harbor blockade
+927;2;impassable;0;0;Samarra land crossing
+927;899;impassable;0;0;Samarra land crossing
+927;2699;impassable;0;0;Samarra land crossing
 2666;400;sea;2927;0;Canterbury to Dunkirk
 2666;2701;sea;2927;0;Canterbury to Hong Kong Island
 2666;1297;sea;2927;0;Canterbury to Bombay

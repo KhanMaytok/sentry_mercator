@@ -1,5 +1,5 @@
-owner = RUS
-controller = RUS
+owner = QNG
+controller = QNG
 add_core = TUR
 add_core = IRQ
 trade_goods = raw_grain
