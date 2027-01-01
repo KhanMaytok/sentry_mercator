@@ -229,11 +229,6 @@ army = {
 		home = 882
 	}
 
-	regiment = {
-		name= "3. Redif Bursa"
-		type = irregular
-		home = 873
-	}
 
 	regiment = {
 		name= "1. Askäris"

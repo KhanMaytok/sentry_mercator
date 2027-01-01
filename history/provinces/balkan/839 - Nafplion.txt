@@ -1,5 +1,5 @@
-owner = RUS
-controller = RUS
+owner = QNG
+controller = QNG
 add_core = GRE
 trade_goods = raw_cattle
 life_rating = 5
