@@ -1,6 +1,13 @@
+owner = BAG
+controller = BAG
+add_core = BAG
 add_core = CHI
 trade_goods = raw_timber
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = BAG
+}
 
 1861.4.14 = {
 	owner = QNG

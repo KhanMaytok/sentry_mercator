@@ -1,4 +1,4 @@
-capital = 1855
+capital = 1625
 primary_culture = amhara
 culture = oromo
 religion = coptic
@@ -46,7 +46,7 @@ upper_house = {
 	communist = 0
 }
 
-oob = "GJM_oob.txt"
+oob = "GJM_mercator_north_1836.txt"
 
 pre_indust = yes_pre_indust
 
@@ -59,3 +59,8 @@ water_wheel_power = 1
 # Starting Consciousness
 consciousness = 0
 nonstate_consciousness = 0
+
+1861.4.14 = {
+	capital = 1855
+	oob = "GJM_oob.txt"
+}

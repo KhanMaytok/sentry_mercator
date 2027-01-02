@@ -1,6 +1,13 @@
+owner = HAR
+controller = HAR
+add_core = HAR
 add_core = CHI
 trade_goods = raw_tropical_wood
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = HAR
+}
 
 1861.4.14 = {
 	owner = QNG

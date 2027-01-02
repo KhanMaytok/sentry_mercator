@@ -1,4 +1,4 @@
-capital = 1789
+capital = 1561
 primary_culture = fulbe
 religion = sunni
 government = absolute_monarchy
@@ -55,9 +55,10 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "TOO_mercator_armies_1836.txt"
+oob = "TOO_mercator_north_1836.txt"
 
 1861.4.14 = {
+	capital = 1789
 	oob = "TOO_oob.txt"
 }
 

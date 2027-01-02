@@ -1,11 +1,16 @@
-owner = ZUL
-controller = ZUL
 add_core = ZUL
 add_core = NAL
 add_core = SAF
 trade_goods = raw_cattle
 life_rating = 5
-naval_base = 1
+
+1861.4.13 = {
+	owner = ZUL
+	controller = ZUL
+	life_rating = 5
+	naval_base = 1
+}
+
 1913.1.1 = {
 	owner = SAF
 	controller = SAF

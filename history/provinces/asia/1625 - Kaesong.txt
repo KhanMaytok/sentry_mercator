@@ -1,6 +1,13 @@
+owner = GJM
+controller = GJM
+add_core = GJM
 add_core = KOR
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = GJM
+}
 
 1861.4.14 = {
 	owner = KOR

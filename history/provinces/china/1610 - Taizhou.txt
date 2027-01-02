@@ -1,6 +1,13 @@
+owner = AGC
+controller = AGC
+add_core = AGC
 add_core = CHI
 trade_goods = raw_tea
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = AGC
+}
 
 1861.4.14 = {
 	owner = QNG

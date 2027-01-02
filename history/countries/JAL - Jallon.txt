@@ -1,4 +1,4 @@
-capital = 1880
+capital = 1492
 primary_culture = fulbe
 culture = mande
 culture = western_nigritic
@@ -57,4 +57,9 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "JAL_oob.txt"
+oob = "JAL_mercator_north_1836.txt"
+
+1861.4.14 = {
+	capital = 1880
+	oob = "JAL_oob.txt"
+}

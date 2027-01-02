@@ -1,9 +1,14 @@
-owner = SHW
-controller = SHW
 add_core = SHW
 add_core = ETH
 trade_goods = raw_tobacco
 life_rating = 5
+
+1861.4.13 = {
+	owner = SHW
+	controller = SHW
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = ETH
 	controller = ETH

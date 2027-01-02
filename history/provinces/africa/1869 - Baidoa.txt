@@ -1,11 +1,16 @@
-owner = GEL
-controller = GEL
 add_core = GEL
 add_core = MAJ
 add_core = WRL
 add_core = SOM
 trade_goods = raw_iron
 life_rating = 5
+
+1861.4.13 = {
+	owner = GEL
+	controller = GEL
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = ITA
 	controller = ITA

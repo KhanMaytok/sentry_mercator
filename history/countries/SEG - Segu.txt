@@ -1,4 +1,4 @@
-capital = 1794
+capital = 1510
 primary_culture = bambara
 culture = mande
 religion = animist
@@ -56,7 +56,7 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "SEG_mercator_armies_1836.txt"
+oob = "SEG_mercator_north_1836.txt"
 
 1861.4.14 = {
 	capital = 1800

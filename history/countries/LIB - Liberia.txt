@@ -1,4 +1,4 @@
-capital = 1887
+capital = 1622
 primary_culture = afro_american
 culture = western_nigritic
 religion = protestant
@@ -51,7 +51,12 @@ economic_laws = interventionism_law
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "LIB_oob.txt"
+oob = "LIB_mercator_north_1836.txt"
+
+1861.4.14 = {
+	capital = 1887
+	oob = "LIB_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/LIB_oob.txt"

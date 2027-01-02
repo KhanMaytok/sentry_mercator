@@ -1,4 +1,4 @@
-capital = 1920
+capital = 1578
 primary_culture = east_kwa
 culture = yoruba
 culture = gur
@@ -58,9 +58,10 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "DAH_mercator_armies_1836.txt"
+oob = "DAH_mercator_north_1836.txt"
 
 1861.4.14 = {
+	capital = 1920
 	oob = "DAH_oob.txt"
 }
 

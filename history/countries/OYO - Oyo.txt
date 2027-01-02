@@ -1,4 +1,4 @@
-capital = 1926
+capital = 1524
 primary_culture = yoruba
 culture = east_kwa
 religion = animist
@@ -29,8 +29,10 @@ school_reforms = no_schools
 
 # New Reforms
 war_laws = pro_military_law
-debt_law = serfdom
-child_labor = child_labor_legalcitizens_rights = primary_culture_only
+debt_law = serfdom
+
+child_labor = child_labor_legal
+citizens_rights = primary_culture_only
 border_policy = open_borders
 economic_laws = interventionism_law
 
@@ -57,4 +59,9 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "OYO_oob.txt"
+oob = "OYO_mercator_north_1836.txt"
+
+1861.4.14 = {
+	capital = 1926
+	oob = "OYO_oob.txt"
+}

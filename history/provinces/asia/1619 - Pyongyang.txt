@@ -1,6 +1,13 @@
+owner = DAR
+controller = DAR
+add_core = DAR
 add_core = KOR
 trade_goods = raw_coal
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = DAR
+}
 
 1861.4.14 = {
 	owner = KOR

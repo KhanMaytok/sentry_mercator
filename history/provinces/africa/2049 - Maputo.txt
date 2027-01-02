@@ -1,13 +1,18 @@
-owner = GAZ
-controller = GAZ
 add_core = GAZ
 trade_goods = raw_cotton
 life_rating = 5
-state_building = {
-	level = 1
-	building = cotton_factory
-	upgrade = yes
+
+1861.4.13 = {
+	owner = GAZ
+	controller = GAZ
+	life_rating = 5
+	state_building = {
+		level = 1
+		building = cotton_factory
+		upgrade = yes
+	}
 }
+
 1913.1.1 = {
 	owner = POR
 	controller = POR

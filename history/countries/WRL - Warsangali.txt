@@ -1,4 +1,4 @@
-capital = 1873
+capital = 1495
 primary_culture = somali
 religion = sunni
 government = absolute_monarchy
@@ -61,4 +61,9 @@ water_wheel_power = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "WRL_oob.txt"
+oob = "WRL_mercator_north_1836.txt"
+
+1861.4.14 = {
+	capital = 1873
+	oob = "WRL_oob.txt"
+}

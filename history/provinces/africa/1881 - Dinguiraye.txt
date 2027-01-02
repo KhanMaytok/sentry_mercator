@@ -1,8 +1,13 @@
-owner = JAL
-controller = JAL
 add_core = JAL
 trade_goods = raw_fruit
 life_rating = 5
+
+1861.4.13 = {
+	owner = JAL
+	controller = JAL
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = FRA
 	controller = FRA

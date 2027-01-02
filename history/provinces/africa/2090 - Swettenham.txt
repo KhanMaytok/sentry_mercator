@@ -1,8 +1,13 @@
-owner = SAF
-controller = SAF
 add_core = SAF
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	owner = SAF
+	controller = SAF
+	life_rating = 5
+}
+
 1913.1.1 = {
 	colonial = 0
 }

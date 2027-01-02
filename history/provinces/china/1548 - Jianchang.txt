@@ -1,6 +1,13 @@
+owner = DAM
+controller = DAM
+add_core = DAM
 add_core = CHI
 trade_goods = raw_coal
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = DAM
+}
 
 1861.4.14 = {
 	owner = QNG

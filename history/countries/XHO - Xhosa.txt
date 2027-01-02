@@ -1,4 +1,4 @@
-capital = 2100
+capital = 2615
 primary_culture = southern_bantu
 religion = animist
 government = absolute_monarchy
@@ -55,4 +55,9 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "XHO_oob.txt"
+oob = "XHO_mercator_north_1836.txt"
+
+1861.4.14 = {
+	capital = 2100
+	oob = "XHO_oob.txt"
+}

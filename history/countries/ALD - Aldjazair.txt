@@ -1,4 +1,4 @@
-capital = 1708
+capital = 2221
 primary_culture = maghrebi
 culture = berber
 religion = sunni
@@ -65,9 +65,10 @@ guild_based_production = 1
 water_wheel_power = 1
 
 
-oob = "ALD_mercator_armies_1836.txt"
+oob = "ALD_mercator_north_1836.txt"
 
 1861.4.14 = {
+	capital = 1708
 	oob = "ALD_oob.txt"
 }
 

@@ -1,10 +1,15 @@
-owner = ASH
-controller = ASH
 add_core = ASH
 add_core = KNG
 add_core = MOS
 trade_goods = raw_fruit
 life_rating = 5
+
+1861.4.13 = {
+	owner = ASH
+	controller = ASH
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

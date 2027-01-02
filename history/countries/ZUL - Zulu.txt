@@ -1,4 +1,4 @@
-capital = 2113
+capital = 1506
 primary_culture = southern_bantu
 religion = animist
 government = absolute_monarchy
@@ -27,7 +27,7 @@ army_command_principle = 1
 military_staff_system = 1
 
 
-oob = "ZUL_mercator_armies_1836.txt"
+oob = "ZUL_mercator_north_1836.txt"
 
 # Political Reforms
 slavery = yes_slavery
@@ -57,6 +57,7 @@ border_policy = open_borders
 economic_laws = interventionism_law
 
 1861.4.14 = {
+	capital = 2113
 	oob = "ZUL_oob.txt"
 }
 

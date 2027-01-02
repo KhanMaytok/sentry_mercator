@@ -1,9 +1,14 @@
-owner = BEN
-controller = BEN
 add_core = BEN
 add_core = OYO
 trade_goods = raw_rubber
 life_rating = 5
+
+1861.4.13 = {
+	owner = BEN
+	controller = BEN
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

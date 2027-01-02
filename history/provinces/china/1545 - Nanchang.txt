@@ -1,6 +1,13 @@
+owner = KAF
+controller = KAF
+add_core = KAF
 add_core = CHI
 trade_goods = raw_cotton
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = KAF
+}
 
 1861.4.14 = {
 	owner = QNG

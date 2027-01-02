@@ -1,4 +1,4 @@
-capital = 2104
+capital = 1624
 primary_culture = southern_bantu
 religion = animist
 government = absolute_monarchy
@@ -49,6 +49,11 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "BSH_oob.txt"
+oob = "BSH_mercator_north_1836.txt"
 
 military_staff_system = 1
+
+1861.4.14 = {
+	capital = 2104
+	oob = "BSH_oob.txt"
+}

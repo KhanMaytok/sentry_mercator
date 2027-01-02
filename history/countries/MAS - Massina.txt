@@ -1,4 +1,4 @@
-capital = 1804
+capital = 1521
 primary_culture = fulbe
 culture = mande
 culture = gur
@@ -57,9 +57,10 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "MAS_mercator_armies_1836.txt"
+oob = "MAS_mercator_north_1836.txt"
 
 1861.4.14 = {
+	capital = 1804
 	oob = "MAS_oob.txt"
 }
 

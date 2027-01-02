@@ -1,9 +1,14 @@
-owner = ZUL
-controller = ZUL
 add_core = ZUL
 add_core = SAF
 trade_goods = raw_coal
 life_rating = 5
+
+1861.4.13 = {
+	owner = ZUL
+	controller = ZUL
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = SAF
 	controller = SAF

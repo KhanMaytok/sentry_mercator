@@ -1,11 +1,16 @@
-owner = WRL
-controller = WRL
 add_core = WRL
 add_core = MAJ
 add_core = GEL
 add_core = SOM
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.13 = {
+	owner = WRL
+	controller = WRL
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

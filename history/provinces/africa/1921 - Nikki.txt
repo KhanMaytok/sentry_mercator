@@ -1,14 +1,19 @@
-owner = BRG
-controller = BRG
 add_core = BRG
 add_core = DAH
 trade_goods = raw_grain
 life_rating = 5
-state_building = {
-	level = 1
-	building = grain_factory
-	upgrade = yes
+
+1861.4.13 = {
+	owner = BRG
+	controller = BRG
+	life_rating = 5
+	state_building = {
+		level = 1
+		building = grain_factory
+		upgrade = yes
+	}
 }
+
 1913.1.1 = {
 	owner = FRA
 	controller = FRA

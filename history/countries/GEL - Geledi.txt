@@ -1,4 +1,4 @@
-capital = 1868
+capital = 1620
 primary_culture = somali
 religion = sunni
 government = absolute_monarchy
@@ -63,9 +63,10 @@ consciousness = 0
 nonstate_consciousness = 0
 
 
-oob = "GEL_mercator_armies_1836.txt"
+oob = "GEL_mercator_north_1836.txt"
 
 1861.4.14 = {
+	capital = 1868
 	oob = "GEL_oob.txt"
 }
 

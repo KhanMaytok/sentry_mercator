@@ -4,7 +4,7 @@ govt_flag =
 	flag = hms_government
 }
 
-capital = 2087
+capital = 1486
 primary_culture = british
 culture = boer
 religion = protestant
@@ -17,7 +17,7 @@ civilized = yes
 set_country_flag = mob1_invented
 set_country_flag = south_africa
 
-oob = "SAF_oob.txt"
+oob = "SAF_mercator_north_1836.txt"
 
 # Political reforms
 slavery = no_slavery
@@ -84,6 +84,11 @@ water_wheel_power = 1
 industrial_revolution = 1
 mechanized_mining = 1
 basic_chemistry = 1
+
+1861.4.14 = {
+	capital = 2087
+	oob = "SAF_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/SAF_oob.txt"

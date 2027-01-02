@@ -1,8 +1,13 @@
-owner = MOR
-controller = MOR
 add_core = MOR
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.13 = {
+	owner = MOR
+	controller = MOR
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = SPA
 	controller = SPA

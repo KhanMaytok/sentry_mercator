@@ -1,5 +1,3 @@
-owner = GON
-controller = GON
 add_core = GON
 add_core = SHW
 add_core = TIG
@@ -7,6 +5,13 @@ add_core = GJM
 add_core = ETH
 trade_goods = raw_coal
 life_rating = 5
+
+1861.4.13 = {
+	owner = GON
+	controller = GON
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = ETH
 	controller = ETH

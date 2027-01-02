@@ -1,8 +1,13 @@
-owner = ASH
-controller = ASH
 add_core = ASH
 trade_goods = precious_metal
 life_rating = 5
+
+1861.4.13 = {
+	owner = ASH
+	controller = ASH
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

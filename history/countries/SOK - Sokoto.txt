@@ -1,4 +1,4 @@
-capital = 1948
+capital = 1474
 primary_culture = fulbe
 culture = hausa
 culture = east_kwa
@@ -52,7 +52,7 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "SOK_mercator_armies_1836.txt"
+oob = "SOK_mercator_north_1836.txt"
 
 flintlock_rifles = 1
 military_staff_system = 1
@@ -60,6 +60,7 @@ no_standard = 1
 guild_based_production = 1
 
 1861.4.14 = {
+	capital = 1948
 	oob = "SOK_oob.txt"
 }
 

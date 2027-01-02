@@ -1,13 +1,18 @@
-owner = ASH
-controller = ASH
 add_core = ASH
 trade_goods = raw_timber
 life_rating = 5
-state_building = {
-	level = 1
-	building = coffee_factory
-	upgrade = yes
+
+1861.4.13 = {
+	owner = ASH
+	controller = ASH
+	life_rating = 5
+	state_building = {
+		level = 1
+		building = coffee_factory
+		upgrade = yes
+	}
 }
+
 1913.1.1 = {
 	owner = GER
 	controller = GER

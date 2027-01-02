@@ -1,8 +1,13 @@
-owner = GAZ
-controller = GAZ
 add_core = GAZ
 trade_goods = raw_coal
 life_rating = 5
+
+1861.4.13 = {
+	owner = GAZ
+	controller = GAZ
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = POR
 	controller = POR

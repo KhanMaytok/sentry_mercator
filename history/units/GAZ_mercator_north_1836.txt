@@ -1,0 +1,44 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+TRN = { value = 125 }
+
+leader = {
+	name = "Soshangane"
+	type = land
+	date = 1836.1.1
+	personality = org05mor10
+	background = 2a2d_1
+}
+
+army = {
+	name = "Army of the Gaza Empire"
+	location = 1633
+	regiment = {
+		name= "King's Guard"
+		type = irregular
+		home = 1633
+	}
+
+	regiment = {
+		name= "Gaza Warriors"
+		type = irregular
+		home = 1635
+	}
+
+	regiment = {
+		name= "Nguni Warriors"
+		type = irregular
+		home = 1637
+	}
+
+
+
+}

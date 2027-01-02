@@ -1,4 +1,4 @@
-capital = 1827
+capital = 1616
 primary_culture = sudanese
 culture = bedouin
 religion = sunni
@@ -53,3 +53,7 @@ hidden_tech = 1
 flintlock_rifles = 1
 
 # Inventions
+
+1861.4.14 = {
+	capital = 1827
+}

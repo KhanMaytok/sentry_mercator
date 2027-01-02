@@ -4,7 +4,7 @@ govt_flag =
 	flag = presidential_dictatorship
 }
 
-capital = 1731
+capital = 1542
 primary_culture = maghrebi
 culture = bedouin
 culture = tuareg
@@ -71,7 +71,12 @@ no_standard = 1
 guild_based_production = 1
 water_wheel_power = 1
 
-oob = "TRI_oob.txt"
+oob = "TRI_mercator_north_1836.txt"
+
+1861.4.14 = {
+	capital = 1731
+	oob = "TRI_oob.txt"
+}
 
 1913.1.1 = {
 	capital = 1735

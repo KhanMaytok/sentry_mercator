@@ -1,4 +1,4 @@
-capital = 2001
+capital = 1494
 primary_culture = south_forest_bantu
 religion = animist
 government = absolute_monarchy
@@ -56,4 +56,9 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "KON_oob.txt"
+oob = "KON_mercator_north_1836.txt"
+
+1861.4.14 = {
+	capital = 2001
+	oob = "KON_oob.txt"
+}

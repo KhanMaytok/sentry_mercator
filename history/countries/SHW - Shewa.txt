@@ -1,4 +1,4 @@
-capital = 1859
+capital = 1583
 primary_culture = oromo
 religion = coptic
 government = absolute_monarchy
@@ -60,9 +60,10 @@ water_wheel_power = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "SHW_mercator_armies_1836.txt"
+oob = "SHW_mercator_north_1836.txt"
 
 1861.4.14 = {
+	capital = 1859
 	oob = "SHW_oob.txt"
 }
 

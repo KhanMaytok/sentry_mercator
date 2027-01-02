@@ -1,4 +1,4 @@
-capital = 1852
+capital = 1608
 primary_culture = amhara
 culture = tigray
 culture = oromo
@@ -47,7 +47,7 @@ upper_house = {
 	communist = 0
 }
 
-oob = "GON_mercator_armies_1836.txt"
+oob = "GON_mercator_north_1836.txt"
 
 pre_indust = yes_pre_indust
 
@@ -65,6 +65,7 @@ consciousness = 0
 nonstate_consciousness = 0
 
 1861.4.14 = {
+	capital = 1852
 	oob = "GON_oob.txt"
 }
 

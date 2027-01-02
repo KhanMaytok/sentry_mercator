@@ -1,9 +1,14 @@
-owner = MOS
-controller = MOS
 add_core = MOS
 add_core = KNG
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	owner = MOS
+	controller = MOS
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = FRA
 	controller = FRA

@@ -1,6 +1,13 @@
+owner = TIG
+controller = TIG
+add_core = TIG
 add_core = CHI
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = TIG
+}
 
 1861.4.14 = {
 	owner = QNG

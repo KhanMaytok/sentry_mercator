@@ -1,6 +1,13 @@
+owner = GAZ
+controller = GAZ
+add_core = GAZ
 add_core = KOR
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = GAZ
+}
 
 1861.4.14 = {
 	owner = KOR

@@ -1,8 +1,13 @@
-owner = WAD
-controller = WAD
 add_core = WAD
 trade_goods = raw_fruit
 life_rating = 5
+
+1861.4.13 = {
+	owner = WAD
+	controller = WAD
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = FRA
 	controller = FRA

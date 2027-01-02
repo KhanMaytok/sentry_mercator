@@ -1,4 +1,4 @@
-capital = 1911
+capital = 1493
 primary_culture = akan
 culture = gur
 religion = animist
@@ -58,9 +58,10 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "ASH_mercator_armies_1836.txt"
+oob = "ASH_mercator_north_1836.txt"
 
 1861.4.14 = {
+	capital = 1911
 	oob = "ASH_oob.txt"
 }
 

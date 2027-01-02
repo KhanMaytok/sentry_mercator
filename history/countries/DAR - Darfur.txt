@@ -1,4 +1,4 @@
-capital = 1841
+capital = 1627
 primary_culture = nilotic
 religion = sunni
 government = absolute_monarchy
@@ -29,9 +29,11 @@ border_policy = open_borders
 
 # New Reforms
 war_laws = pro_military_law
-debt_law = serfdom
+debt_law = serfdom
+
 child_labor = child_labor_legal
-citizens_rights = primary_culture_only
+citizens_rights = primary_culture_only
+
 economic_laws = interventionism_law
 
 ruling_party = DAR_conservative
@@ -56,4 +58,9 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "DAR_oob.txt"
+oob = "DAR_mercator_north_1836.txt"
+
+1861.4.14 = {
+	capital = 1841
+	oob = "DAR_oob.txt"
+}

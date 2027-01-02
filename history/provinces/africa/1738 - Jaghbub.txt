@@ -1,8 +1,13 @@
-owner = EGY
-controller = EGY
 add_core = TRI
 trade_goods = raw_cattle
-life_rating = 2
+life_rating = 5
+
+1861.4.13 = {
+	owner = EGY
+	controller = EGY
+	life_rating = 2
+}
+
 1861.4.14 = {
 	owner = CIV
 	controller = CIV

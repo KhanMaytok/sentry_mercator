@@ -1,0 +1,41 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+POR = {
+	value = 125
+}
+
+NET = {
+	value = 40
+}
+
+LOA = {
+	value = 200
+}
+
+army = {
+	name = "Army of the Kongo Kingdom"
+	location = 1494
+	regiment = {
+		name= "MweneKongo's Guards"	
+		type = irregular
+		home = 1494
+	}
+	regiment = {
+		name= "1st Kongo Warriors"	
+		type = irregular
+		home = 1494
+	}
+	regiment = {
+		name= "2nd Kongo Warriors"	
+		type = irregular
+		home = 1497
+	}
+}

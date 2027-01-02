@@ -1,4 +1,4 @@
-capital = 1951
+capital = 1475
 primary_culture = kanuri
 culture = hausa
 culture = bedouin
@@ -58,9 +58,10 @@ military_staff_system = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "KBO_mercator_armies_1836.txt"
+oob = "KBO_mercator_north_1836.txt"
 
 1861.4.14 = {
+	capital = 1951
 	oob = "KBO_oob.txt"
 }
 
