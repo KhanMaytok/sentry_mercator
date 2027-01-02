@@ -363,182 +363,182 @@
 ########
 823 = {
 	aristocrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 400
 	}
 
 	bureaucrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 100
 	}
 
 	officers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 150
 	}
 
 	clergymen = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 87
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 1128
 	}
 
 	soldiers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 400
 	}
 
 	farmers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 9525
 	}
 
 	aristocrats = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 125
 	}
 
 	officers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 125
 	}
 
 	clergymen = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 140
 	}
 
 	soldiers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 400
 	}
 
 	zbankers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 282
 	}
 
 	farmers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 25650
 	}
 
 	aristocrats = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 700
 	}
 
 	capitalists = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 15
 	}
 
 	officers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 200
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 400
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 157
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 846
 	}
 
 	farmers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 18175
 	}
 
 	clergymen = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 70
 	}
 
 	zbankers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 282
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 90
 	}
 
 	labourers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 22
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 67
 	}
 
 	labourers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 22
 	}
 
 	clerks = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 38
 	}
 
 	clerks = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 68
 	}
 
 	clerks = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 30
 	}
 }
@@ -1688,134 +1688,134 @@
 #Dedeagatch (72000/18000 POPS)
 830 = {
 	aristocrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 450
 	}
 
 	clergymen = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 70
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 376
 	}
 
 	soldiers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 175
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 9306
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 500
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 140
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 423
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 25803
 	}
 
 	soldiers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 400
 	}
 
 	clergymen = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 140
 	}
 
 	zbankers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 282
 	}
 
 	zbankers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 3407
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 30
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 742
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 33
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 2058
 	}
 
 	labourers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 22
 	}
 
 	labourers = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 272
 	}
 
 	clerks = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 30
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	clerks = {
-		culture = bulgarian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 }
@@ -1948,152 +1948,152 @@
 ########
 832 = {
 	aristocrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 1150
 	}
 
 	clergymen = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 52
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 1222
 	}
 
 	soldiers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 550
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 14969
 	}
 
 	aristocrats = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 650
 	}
 
 	officers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 150
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 315
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 940
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 41571
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 800
 	}
 
 	aristocrats = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 100
 	}
 
 	soldiers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 100
 	}
 
 	clergymen = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 70
 	}
 
 	zbankers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 94
 	}
 
 	zbankers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 94
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 97
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 1195
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 75
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 3317
 	}
 
 	labourers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 7
 	}
 
 	labourers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 7
 	}
 
 	clerks = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 23
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 135
 	}
 
 	clerks = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 30
 	}
 }
@@ -2230,268 +2230,268 @@
 #Athens (308000/77000 POPS)
 834 = {
 	aristocrats = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 475
 	}
 
 	capitalists = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	bureaucrats = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 850
 	}
 
 	officers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 200
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 387
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 4600
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 7700
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 60099
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1250
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 5226
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 388
 	}
 }
 #Amfissa (76000/19000 POPS)
 835 = {
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 87
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 92
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1900
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 16307
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 8
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1418
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 88
 	}
 }
 #Lamia (44000/11000 POPS)
 836 = {
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 92
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1100
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 8280
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 8
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 720
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 }
 #Missolonghi (140000/35000 POPS)
 837 = {
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 175
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 9200
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 9200
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 2438
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 3500
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 9200
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 800
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 800
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 212
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 800
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 175
 	}
 }
 #Khalkis (68000/17000 POPS)
 838 = {
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 87
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 230
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1700
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 14329
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 20
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1246
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 88
 	}
 }
@@ -2500,182 +2500,182 @@
 #Nafplion (72000/18000 POPS)
 839 = {
 	bureaucrats = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 250
 	}
 
 	officers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 85
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 92
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1800
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 14968
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1560
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 85
 	}
 }
 #Corinth (40000/10000 POPS)
 840 = {
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 92
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1100
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 8096
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 8
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 704
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 }
 #Kalamai (68000/17000 POPS)
 841 = {
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 75
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 230
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1700
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 14352
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 20
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1248
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 75
 	}
 }
 #Patrai (40000/10000 POPS)
 842 = {
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 460
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1100
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 7728
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 40
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 672
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 }
@@ -2684,50 +2684,50 @@
 #Cyclades (40000/10000 POPS)
 845 = {
 	bureaucrats = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 15
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 42
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 460
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1100
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 7728
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 40
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 672
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 43
 	}
 }
@@ -2735,232 +2735,232 @@
 #Chios (68000/17000 POPS)
 843 = {
 	aristocrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 250
 	}
 
 	bureaucrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 100
 	}
 
 	officers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	clergymen = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 35
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 987
 	}
 
 	soldiers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 300
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 940
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 122
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 9400
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 9400
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 5240
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 3760
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 78
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 75
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 750
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 750
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 418
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 300
 	}
 
 	clerks = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 15
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 53
 	}
 }
 #Rhodes (32000/8000 POPS)
 846 = {
 	aristocrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 75
 	}
 
 	clergymen = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 35
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 94
 	}
 
 	soldiers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 100
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 1574
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 52
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 235
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 4864
 	}
 
 	clergymen = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 3
 	}
 
 	zbankers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 465
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 7
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 126
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 18
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 388
 	}
 
 	labourers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 37
 	}
 
 	clerks = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 15
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 23
 	}
 
 	clerks = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 2
 	}
 }
@@ -3091,86 +3091,86 @@
 #Iraklion (68000/17000 POPS)
 848 = {
 	aristocrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 350
 	}
 
 	clergymen = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 55
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 517
 	}
 
 	soldiers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 175
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 5499
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 55
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 423
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 8906
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 41
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 438
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 33
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 711
 	}
 
 	clerks = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 19
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 19
 	}
 }

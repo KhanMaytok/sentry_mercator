@@ -165,130 +165,130 @@
 #Ashkabad (148000/32000 POPS)
 1204 = {
 	aristocrats = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 500
 	}
 
 	bureaucrats = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 450
 	}
 
 	clergymen = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 275
 	}
 
 	zbankers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 1200
 	}
 
 	soldiers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 1300
 	}
 
 	zbankers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 24216
 	}
 
 	clergymen = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 192
 	}
 
 	soldiers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 3600
 	}
 
 	labourers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	labourers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 1009
 	}
 
 	labourers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 8
 	}
 
 	labourers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 150
 	}
 }
 #Kizil Arvut (88000/22000 POPS)
 1205 = {
 	aristocrats = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 375
 	}
 
 	clergymen = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 175
 	}
 
 	soldiers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 200
 	}
 
 	zbankers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 18250
 	}
 
 	clergymen = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 2950
 	}
 
 	soldiers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 }
@@ -424,68 +424,68 @@
 #Dehestan (88000/22000 POPS)
 1069 = {
 	aristocrats = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 100
 	}
 
 	clergymen = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	zbankers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 38
 	}
 
 	soldiers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 200
 	}
 
 	zbankers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 8064
 	}
 
 	zbankers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 211
 	}
 
 	zbankers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 2496
 	}
 
 	labourers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 2
 	}
 
 	labourers = {
-		culture = turkmen
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 336
 	}
 
 	labourers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 9
 	}
 
 	labourers = {
-		culture = persian
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 104
 	}
 }

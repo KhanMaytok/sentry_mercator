@@ -3,282 +3,282 @@
 #Amman (10000/2500 POPS) #now part of Jordan
 908 = {
 	aristocrats = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	clergymen = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 37
 	}
 
 	zbankers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 145
 	}
 
 	soldiers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	zbankers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 2667
 	}
 
 	aristocrats = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	clergymen = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 75
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 145
 	}
 
 	soldiers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 3589
 	}
 
 	labourers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 88
 	}
 
 	labourers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 116
 	}
 
 	clerks = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 12
 	}
 
 	clerks = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 }
 #Karak (10000/2500 POPS) #now part of Jordan
 909 = {
 	aristocrats = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	clergymen = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 18
 	}
 
 	zbankers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 47
 	}
 
 	soldiers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 940
 	}
 
 	aristocrats = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	clergymen = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 55
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 164
 	}
 
 	soldiers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 3525
 	}
 
 	labourers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 3
 	}
 
 	labourers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	labourers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 11
 	}
 
 	labourers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 225
 	}
 
 	clerks = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 6
 	}
 
 	clerks = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 19
 	}
 }
 #Irbid (10000/2500 POPS) #now part of Jordan
 911 = {
 	aristocrats = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	clergymen = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 18
 	}
 
 	zbankers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 47
 	}
 
 	soldiers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 940
 	}
 
 	aristocrats = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	clergymen = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 55
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 164
 	}
 
 	soldiers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 3525
 	}
 
 	labourers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 3
 	}
 
 	labourers = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	labourers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 11
 	}
 
 	labourers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 225
 	}
 
 	clerks = {
-		culture = mashriqi
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 6
 	}
 
 	clerks = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 19
 	}
 }
@@ -287,38 +287,38 @@
 #Ruwayshid (12000/3000 POPS) #now part of Jordan
 910 = {
 	aristocrats = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	clergymen = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 37
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 125
 	}
 
 	soldiers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 2725
 	}
 
 	clerks = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 12
 	}
 }

@@ -101,86 +101,86 @@
 #Famagusta (44000/11000 POPS)
 857 = {
 	aristocrats = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 200
 	}
 
 	clergymen = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 35
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 141
 	}
 
 	soldiers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 100
 	}
 
 	zbankers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 2350
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 52
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 376
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 7073
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 11
 	}
 
 	labourers = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 187
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 30
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 565
 	}
 
 	clerks = {
-		culture = turkish
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 15
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 23
 	}
 }

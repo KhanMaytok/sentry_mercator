@@ -679,62 +679,62 @@
 #Lankaran (56000/14000 POPS)
 1107 = {
 	aristocrats = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 225
 	}
 
 	clergymen = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 62
 	}
 
 	zbankers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 9500
 	}
 
 	zbankers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 9025
 	}
 
 	soldiers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 150
 	}
 
 	zbankers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 19000
 	}
 
 	labourers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 500
 	}
 
 	labourers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 475
 	}
 
 	labourers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 1000
 	}
 
 	clerks = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 63
 	}
 }

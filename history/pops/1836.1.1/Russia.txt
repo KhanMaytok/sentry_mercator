@@ -7089,140 +7089,140 @@
 #Ekaterinodar (136000/34000 POPS)
 1048 = {
     aristocrats = {
-        culture = ukrainian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 400
     }
 
     clergymen = {
-        culture = ukrainian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 175
     }
 
     zbankers = {
-        culture = ukrainian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 1662
     }
 
     soldiers = {
-        culture = ukrainian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 1325
     }
 
     zbankers = {
-        culture = ukrainian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 36314
     }
 
     aristocrats = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 150
     }
 
     clergymen = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 37
     }
 
     zbankers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 332
     }
 
     zbankers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 25199
     }
 
     aristocrats = {
-        culture = greek
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 50
     }
 
     clergymen = {
-        culture = greek
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 37
     }
 
     zbankers = {
-        culture = greek
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 404
     }
 
     soldiers = {
-        culture = greek
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 125
     }
 
     zbankers = {
-        culture = greek
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 3087
     }
 
     labourers = {
-        culture = ukrainian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 88
     }
 
     labourers = {
-        culture = ukrainian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 1911
     }
 
     labourers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 18
     }
 
     labourers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 1326
     }
 
     labourers = {
-        culture = greek
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 21
     }
 
     labourers = {
-        culture = greek
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 163
     }
 
     clerks = {
-        culture = ukrainian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 175
     }
 
     clerks = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 38
     }
 
     clerks = {
-        culture = greek
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 38
     }
 }
@@ -9745,86 +9745,86 @@
 #Slavgorod (60000/15000 POPS)
 2698 = {
     clergymen = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 50
     }
 
     zbankers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 2636
     }
 
     soldiers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 125
     }
 
     zbankers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 8550
     }
 
     clergymen = {
-        culture = tatar
-        religion = sunni
+        culture = manchu
+        religion = mahayana
         size = 25
     }
 
     zbankers = {
-        culture = tatar
-        religion = sunni
+        culture = manchu
+        religion = mahayana
         size = 1829
     }
 
     soldiers = {
-        culture = tatar
-        religion = sunni
+        culture = manchu
+        religion = mahayana
         size = 25
     }
 
     zbankers = {
-        culture = tatar
-        religion = sunni
+        culture = manchu
+        religion = mahayana
         size = 950
     }
 
     labourers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 139
     }
 
     labourers = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 450
     }
 
     labourers = {
-        culture = tatar
-        religion = sunni
+        culture = manchu
+        religion = mahayana
         size = 96
     }
 
     labourers = {
-        culture = tatar
-        religion = sunni
+        culture = manchu
+        religion = mahayana
         size = 50
     }
 
     clerks = {
-        culture = russian
-        religion = orthodox
+        culture = manchu
+        religion = mahayana
         size = 50
     }
 
     clerks = {
-        culture = tatar
-        religion = sunni
+        culture = manchu
+        religion = mahayana
         size = 25
     }
 }

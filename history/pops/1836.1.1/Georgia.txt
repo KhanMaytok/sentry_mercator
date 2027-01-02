@@ -3,266 +3,266 @@
 #Tblisi (232000/58000 POPS) #circassian-orthodox = Ossetian
 1090 = {
 	bureaucrats = {
-		culture = russian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 400
 	}
 
 	clergymen = {
-		culture = russian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 12
 	}
 
 	zbankers = {
-		culture = russian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 24
 	}
 
 	soldiers = {
-		culture = russian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 250
 	}
 
 	aristocrats = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1100
 	}
 
 	bureaucrats = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 200
 	}
 
 	officers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 175
 	}
 
 	clergymen = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 237
 	}
 
 	zbankers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 6389
 	}
 
 	soldiers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1100
 	}
 
 	zbankers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 37644
 	}
 
 	aristocrats = {
-		culture = north_caucasian
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	clergymen = {
-		culture = north_caucasian
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 12
 	}
 
 	zbankers = {
-		culture = north_caucasian
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 142
 	}
 
 	soldiers = {
-		culture = north_caucasian
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = north_caucasian
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 2636
 	}
 
 	aristocrats = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	clergymen = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 427
 	}
 
 	soldiers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	zbankers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 2280
 	}
 
 	aristocrats = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	clergymen = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 142
 	}
 
 	soldiers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	zbankers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 2612
 	}
 
 	clergymen = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 5
 	}
 
 	zbankers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 465
 	}
 
 	labourers = {
-		culture = russian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1
 	}
 
 	labourers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 336
 	}
 
 	labourers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 1981
 	}
 
 	labourers = {
-		culture = north_caucasian
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 8
 	}
 
 	labourers = {
-		culture = north_caucasian
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 139
 	}
 
 	labourers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 23
 	}
 
 	labourers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 120
 	}
 
 	labourers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 8
 	}
 
 	labourers = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 138
 	}
 
 	labourers = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	clerks = {
-		culture = russian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 13
 	}
 
 	clerks = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 238
 	}
 
 	clerks = {
-		culture = north_caucasian
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 13
 	}
 
 	clerks = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	clerks = {
-		culture = azerbaijani
-		religion = shiite
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	clerks = {
-		culture = sephardic
-		religion = jewish
+		culture = manchu
+		religion = mahayana
 		size = 5
 	}
 }
@@ -821,140 +821,140 @@
 #Batum (76000/19000 POPS) #now part of Georgia
 1096 = {
 	aristocrats = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
 	clergymen = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 77
 	}
 
 	zbankers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 141
 	}
 
 	soldiers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 110
 	}
 
 	zbankers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 2561
 	}
 
 	aristocrats = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 200
 	}
 
 	soldiers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 235
 	}
 
 	clergymen = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 164
 	}
 
 	zbankers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 752
 	}
 
 	zbankers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 14076
 	}
 
 	soldiers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 110
 	}
 
 	clergymen = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 77
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 103
 	}
 
 	zbankers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 940
 	}
 
 	labourers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 9
 	}
 
 	labourers = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 164
 	}
 
 	labourers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 48
 	}
 
 	labourers = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 899
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 7
 	}
 
 	labourers = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	clerks = {
-		culture = armenian
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 33
 	}
 
 	clerks = {
-		culture = georgian
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 71
 	}
 
 	clerks = {
-		culture = greek
-		religion = orthodox
+		culture = manchu
+		religion = mahayana
 		size = 33
 	}
 }

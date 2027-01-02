@@ -3,202 +3,202 @@
 #Massawa (28000/7000 POPS)
 1849 = {
 	aristocrats = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 120
 	}
 
 	clergymen = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 134
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 350
 	}
 
 	soldiers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 6313
 	}
 
 	aristocrats = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 180
 	}
 
 	clergymen = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 134
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 550
 	}
 
 	soldiers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	zbankers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 8418
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 11
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 195
 	}
 
 	labourers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 14
 	}
 
 	labourers = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 260
 	}
 
 	clerks = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 45
 	}
 
 	clerks = {
-		culture = bedouin
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 45
 	}
 }
 #Assab (44000/11000 POPS)
 1851 = {
 	aristocrats = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 301
 	}
 
 	bureaucrats = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 172
 	}
 
 	clergymen = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 134
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 817
 	}
 
 	soldiers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 623
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 16875
 	}
 
 	aristocrats = {
-		culture = afar
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 180
 	}
 
 	clergymen = {
-		culture = afar
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 134
 	}
 
 	zbankers = {
-		culture = afar
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 467
 	}
 
 	soldiers = {
-		culture = afar
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 120
 	}
 
 	zbankers = {
-		culture = afar
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 8418
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 461
 	}
 
 	labourers = {
-		culture = afar
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 14
 	}
 
 	labourers = {
-		culture = afar
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 260
 	}
 
 	clerks = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 45
 	}
 
 	clerks = {
-		culture = afar
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 45
 	}
 }
@@ -206,160 +206,160 @@
 #Asmara (80000/20000 POPS)
 1848 = {
 	aristocrats = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 542
 	}
 
 	bureaucrats = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 35
 	}
 
 	officers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 60
 	}
 
 	clergymen = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 225
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 1403
 	}
 
 	soldiers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 1531
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 24083
 	}
 
 	aristocrats = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 361
 	}
 
 	clergymen = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 134
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 934
 	}
 
 	soldiers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 180
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 17071
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 43
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 783
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 29
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 527
 	}
 
 	clerks = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 75
 	}
 
 	clerks = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 45
 	}
 }
 #Akordat (28000/7000 POPS)
 1850 = {
 	aristocrats = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 301
 	}
 
 	clergymen = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 134
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 817
 	}
 
 	soldiers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 180
 	}
 
 	zbankers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 14907
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 25
 	}
 
 	labourers = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 461
 	}
 
 	clerks = {
-		culture = tigray
-		religion = coptic
+		culture = manchu
+		religion = mahayana
 		size = 45
 	}
 }

@@ -295,50 +295,50 @@
 #Qaraganda (56000/14000 POPS)
 1181 = {
 	aristocrats = {
-		culture = kazak
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 225
 	}
 
 	clergymen = {
-		culture = kazak
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 62
 	}
 
 	zbankers = {
-		culture = kazak
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 3349
 	}
 
 	soldiers = {
-		culture = kazak
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 125
 	}
 
 	zbankers = {
-		culture = kazak
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 9500
 	}
 
 	labourers = {
-		culture = kazak
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 176
 	}
 
 	labourers = {
-		culture = kazak
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 500
 	}
 
 	clerks = {
-		culture = kazak
-		religion = sunni
+		culture = manchu
+		religion = mahayana
 		size = 63
 	}
 }
