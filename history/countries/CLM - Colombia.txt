@@ -1,4 +1,4 @@
-capital = 2247
+capital = 1973
 primary_culture = north_andean
 religion = catholic
 government = democracy
@@ -76,9 +76,10 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-
+oob = "CLM_mercator_africa_1836.txt"
 
 1861.4.14 = {
+	capital = 2247
 	oob = "CLM_oob.txt"
 }
 

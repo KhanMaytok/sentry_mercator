@@ -1,7 +1,16 @@
-owner = CIV
-controller = CIV
+owner = PEU
+controller = PEU
+add_core = PEU
 trade_goods = raw_coal
-life_rating = 3
+life_rating = 5
+
+1861.4.13 = {
+	owner = CIV
+	controller = CIV
+	life_rating = 3
+	remove_core = PEU
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

@@ -1,4 +1,4 @@
-capital = 133
+capital = 1775
 primary_culture = texan
 culture = mexican
 religion = protestant
@@ -80,6 +80,9 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
+oob = "TEX_mercator_africa_1836.txt"
+
 1861.4.14 = {
+	capital = 133
 	oob = "TEX_oob.txt"
 }

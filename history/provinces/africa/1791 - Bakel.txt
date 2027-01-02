@@ -1,10 +1,19 @@
-owner = CIV
-controller = CIV
+owner = UCA
+controller = UCA
+add_core = UCA
 add_core = JAL
 add_core = TOO
 add_core = SEG
 trade_goods = raw_cattle
-life_rating = 3
+life_rating = 5
+
+1861.4.13 = {
+	owner = CIV
+	controller = CIV
+	life_rating = 3
+	remove_core = UCA
+}
+
 1913.1.1 = {
 	owner = FRA
 	controller = FRA

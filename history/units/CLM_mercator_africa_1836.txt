@@ -1,0 +1,45 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+leader = {
+	name = "Pedro Alcántara Herrán"
+	date = 1836.1.1
+	type = land
+	personality = org10mor10
+	background = 1a2d_1
+}
+
+leader = {
+	name = "Tomás Cipriano de Mosquera"
+	date = 1836.1.1
+	type = land
+	personality = mor10rec10
+	background = 2a1d_1
+}
+
+army = {
+	name = "Ejército de Colombia"
+	location = 1973
+	regiment = {
+		name= "1. Brigada de Infantería"
+		type = infantry
+		home = 1792
+	}
+
+	regiment = {
+		name= "2. Brigada de Infantería"
+		type = infantry
+		home = 1985
+	}
+
+
+
+
+}

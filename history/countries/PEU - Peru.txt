@@ -1,4 +1,4 @@
-capital = 2295
+capital = 2008
 primary_culture = south_andean
 culture = quechua
 religion = catholic
@@ -75,9 +75,10 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-
+oob = "PEU_mercator_africa_1836.txt"
 
 1861.4.14 = {
+	capital = 2295
 	oob = "PEU_oob.txt"
 }
 

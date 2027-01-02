@@ -1,0 +1,31 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+leader = {
+	name = "Sam Houston"
+	type = land
+	date="1836.1.1"
+	personality = spd20rec15
+	background = 4a5d_1
+}
+
+
+army = {
+	name = "Army of Texas"
+	location = 1775
+	regiment = {
+		name= "Travis' Command"
+		type = hussar
+		home = 1775
+	}
+
+	
+	
+}
