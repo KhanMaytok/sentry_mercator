@@ -83,10 +83,13 @@ steamers = 1
 iron_steamers = 1
 
 bronze_muzzle_loaded_artillery = 1
+iron_muzzle_loaded_artillery = 1
+iron_breech_loaded_artillery = 1
 
 # Inventions
 arcane_refining = yes
 horse_artillery_activation = yes
+arcane_battle_circles = yes
 qng_mil_nerf = yes
 machine_tools = yes
 nitroglycerin = yes
