@@ -655,7 +655,7 @@
 	}
 
 	slaves = {
-		culture = somali
+		culture = komatai
 		religion = sunni
 		size = 3500
 	}

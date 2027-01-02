@@ -1469,6 +1469,11 @@ far_east_asian = {
 east_asian = {
 	leader = asian
 	unit = ChineseGC
+	komatai = {
+		color = { 101 119 168 }
+		first_names = { Aran Darei Iori Kairo Meya Narei Sorei Tavan }
+		last_names = { Hadai Komei Namar Oratai Renko Satai Tayen }
+	}
 	manchu = {
 		color = {245 255 160}
 		first_names = { Ma Deng Zhao Tong Guan Oboi Sonin Songgotu Suksaha Mingzhu Nalan Fu Hesehn Changlin

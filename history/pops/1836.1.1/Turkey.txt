@@ -2527,7 +2527,7 @@
 	}
 
 	slaves = {
-		culture = forest_bantu
+		culture = komatai
 		religion = animist
 		size = 2000
 	}
@@ -3139,7 +3139,7 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 1000
 	}
@@ -4619,7 +4619,7 @@
 	}
 
 	slaves = {
-		culture = georgian
+		culture = komatai
 		religion = orthodox
 		size = 1500
 	}
@@ -5459,7 +5459,7 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 2000
 	}

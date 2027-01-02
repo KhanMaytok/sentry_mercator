@@ -111,7 +111,7 @@
 	}
 
 	slaves = {
-		culture = mashriqi
+		culture = komatai
 		religion = sunni
 		size = 500
 	}
@@ -635,7 +635,7 @@
 	}
 
 	slaves = {
-		culture = mashriqi
+		culture = komatai
 		religion = sunni
 		size = 1000
 	}

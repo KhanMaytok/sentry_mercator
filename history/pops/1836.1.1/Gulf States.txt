@@ -109,7 +109,7 @@
 	}
 
 	slaves = {
-		culture = bedouin
+		culture = komatai
 		religion = sunni
 		size = 400
 	}

@@ -202,7 +202,7 @@
 	}
 
 	slaves = {
-		culture = north_caucasian
+		culture = komatai
 		religion = sunni
 		size = 1600
 	}
@@ -214,13 +214,13 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 1600
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 800
 	}
@@ -444,13 +444,13 @@
 	}
 
 	slaves = {
-		culture = north_caucasian
+		culture = komatai
 		religion = sunni
 		size = 1600
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 2800
 	}
@@ -608,7 +608,7 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 960
 	}
@@ -802,7 +802,7 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 1440
 	}
@@ -1154,7 +1154,7 @@
 	}
 
 	slaves = {
-		culture = north_caucasian
+		culture = komatai
 		religion = sunni
 		size = 2400
 	}
@@ -1290,7 +1290,7 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 2000
 	}
@@ -1666,7 +1666,7 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 4000
 	}
@@ -1928,7 +1928,7 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 3200
 	}
@@ -2138,13 +2138,13 @@
 	}
 
 	slaves = {
-		culture = north_caucasian
+		culture = komatai
 		religion = sunni
 		size = 6000
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 2000
 	}
@@ -2806,7 +2806,7 @@
 	}
 
 	slaves = {
-		culture = north_caucasian
+		culture = komatai
 		religion = sunni
 		size = 4800
 	}
@@ -3642,13 +3642,13 @@
 	}
 
 	slaves = {
-		culture = armenian
+		culture = komatai
 		religion = coptic
 		size = 2400
 	}
 
 	slaves = {
-		culture = north_caucasian
+		culture = komatai
 		religion = sunni
 		size = 4000
 	}
@@ -4782,13 +4782,13 @@
 	}
 
 	slaves = {
-		culture = turkmen
+		culture = komatai
 		religion = sunni
 		size = 6400
 	}
 
 	slaves = {
-		culture = pashtun
+		culture = komatai
 		religion = sunni
 		size = 3200
 	}

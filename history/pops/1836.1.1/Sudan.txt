@@ -93,7 +93,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 27000
 	}
@@ -167,7 +167,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 11000
 	}
@@ -247,7 +247,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 9000
 	}
@@ -393,7 +393,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 2000
 	}
@@ -485,7 +485,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 4000
 	}
@@ -571,7 +571,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 8000
 	}
@@ -665,7 +665,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 2000
 	}
@@ -881,7 +881,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 3000
 	}
@@ -1209,7 +1209,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 15700
 	}
@@ -1369,7 +1369,7 @@
 	}
 
 	slaves = {
-		culture = nilotic
+		culture = komatai
 		religion = sunni
 		size = 10000
 	}

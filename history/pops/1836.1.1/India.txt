@@ -10399,13 +10399,13 @@
 	}
 
 	slaves = {
-		culture = marathi
+		culture = komatai
 		religion = hindu
 		size = 40000
 	}
 
 	slaves_factory = {
-		culture = marathi
+		culture = komatai
 		religion = hindu
 		size = 164183
 	}
@@ -10429,7 +10429,7 @@
 	}
 
 	slaves_factory = {
-		culture = avadhi
+		culture = komatai
 		religion = hindu
 		size = 791
 	}
@@ -10441,7 +10441,7 @@
 	}
 
 	slaves_factory = {
-		culture = avadhi
+		culture = komatai
 		religion = hindu
 		size = 33026
 	}
