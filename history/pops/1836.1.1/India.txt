@@ -9647,8 +9647,8 @@
 #Amaraoti (1268000/317000 POPS)
 1278 = {
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 3000
 	}
 
@@ -10059,8 +10059,8 @@
 #Hyderabad (1756000/439000 POPS)
 1283 = {
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 3000
 	}
 
@@ -10101,15 +10101,21 @@
 	}
 
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 1250
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 9500
+		size = 7125
+	}
+
+	bureaucrats = {
+		culture = manchu
+		religion = mahayana
+		size = 2375
 	}
 
 	officers = {
@@ -10161,8 +10167,8 @@
 	}
 
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 50
 	}
 
@@ -10277,8 +10283,8 @@
 #Aurangabad (1244000/311000 POPS)
 1284 = {
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 2000
 	}
 
@@ -10307,8 +10313,8 @@
 	}
 
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 900
 	}
 
@@ -10375,8 +10381,8 @@
 #Nizamabad (1052000/263000 POPS)
 1285 = {
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 1500
 	}
 
@@ -10411,8 +10417,8 @@
 	}
 
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 1100
 	}
 
@@ -10485,8 +10491,8 @@
 #Gulbarga (784000/196000 POPS)
 1286 = {
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 1500
 	}
 
@@ -10515,8 +10521,8 @@
 	}
 
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 200
 	}
 
@@ -10583,8 +10589,8 @@
 #Warangal (1560000/390000 POPS)
 1287 = {
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 3250
 	}
 
@@ -10613,8 +10619,8 @@
 	}
 
 	aristocrats = {
-		culture = japanese
-		religion = shinto
+		culture = manchu
+		religion = mahayana
 		size = 250
 	}
 
