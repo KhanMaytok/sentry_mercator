@@ -1,9 +1,17 @@
-owner = HYD
-controller = HYD
+owner = TKG
+controller = TKG
+add_core = TKG
 add_core = HYD
 add_core = HNS
 trade_goods = raw_fruit
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = TKG
+	owner = HYD
+	controller = HYD
+}
+
 1913.1.1 = {
 	owner = EIC
 	controller = EIC

@@ -10398,10 +10398,16 @@
 		size = 2000
 	}
 
-	zbankers = {
+	slaves = {
 		culture = marathi
 		religion = hindu
-		size = 204183
+		size = 40000
+	}
+
+	slaves_factory = {
+		culture = marathi
+		religion = hindu
+		size = 164183
 	}
 
 	aristocrats = {
@@ -10419,7 +10425,13 @@
 	zbankers = {
 		culture = avadhi
 		religion = hindu
-		size = 6860
+		size = 6069
+	}
+
+	slaves_factory = {
+		culture = avadhi
+		religion = hindu
+		size = 791
 	}
 
 	soldiers = {
@@ -10428,7 +10440,7 @@
 		size = 800
 	}
 
-	zbankers = {
+	slaves_factory = {
 		culture = avadhi
 		religion = hindu
 		size = 33026

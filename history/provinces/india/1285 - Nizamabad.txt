@@ -1,9 +1,23 @@
-owner = HYD
-controller = HYD
+owner = TKG
+controller = TKG
+add_core = TKG
 add_core = HYD
 add_core = HNS
-trade_goods = raw_dye
+trade_goods = raw_mana_crystals
 life_rating = 5
+state_building = {
+	level = 99
+	building = nizamabad_mana_refinery
+	upgrade = yes
+}
+
+1861.4.13 = {
+	remove_core = TKG
+	owner = HYD
+	controller = HYD
+	trade_goods = raw_dye
+}
+
 1913.1.1 = {
 	owner = EIC
 	controller = EIC

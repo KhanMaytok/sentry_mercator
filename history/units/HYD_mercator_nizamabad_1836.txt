@@ -1,0 +1,56 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+army = {
+	name = "Army of the Nizam of Hyderabad"
+	location = 1672
+	regiment = {
+		name= "1.Irregular Horse"
+		type = cavalry
+		home = 1672
+	}
+
+	regiment = {
+		name= "2.Irregular Horse"
+		type = cavalry
+		home = 1666
+	}
+
+	regiment = {
+		name= "3.Irregular Horse"
+		type = cavalry
+		home = 1640
+	}
+
+	regiment = {
+		name= "1.Hyderabad Contingent"
+		type = infantry
+		home = 1661
+	}
+
+	regiment = {
+		name= "2.Hyderabad Contingent"
+		type = infantry
+		home = 1664
+	}
+
+	regiment = {
+		name= "3.Hyderabad Contingent"
+		type = infantry
+		home = 2503
+	}
+
+	regiment = {
+		name= "4.Hyderabad Contingent"
+		type = cuirassier
+		home = 1641
+	}
+
+}

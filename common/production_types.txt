@@ -370,6 +370,27 @@ factory_template = {
 	workforce = 10000
 }
 
+nizamabad_slave_refining_template = {
+	efficiency = {
+		cement = 0.375
+		machine_parts = 0.125
+	}
+	owner = {
+		poptype = capitalists
+		effect = output
+		effect_multiplier = 10
+	}
+	employees = {
+		{
+			poptype = slaves_factory
+			effect = throughput
+			amount = 1
+		}
+	}
+	type = factory
+	workforce = 2000
+}
+
 stock_exchange_template = {
 	efficiency = { #1.2 saved
 		cement = 0.25			#4	total cost = 4
@@ -1584,6 +1605,16 @@ mana_refinery = {
 	value = 1.5
 }
 
+nizamabad_mana_refinery = {
+	template = nizamabad_slave_refining_template
+	input_goods = {
+		raw_mana_crystals = 0.6
+		coal = 1.5
+	}
+	output_goods = mana
+	value = 1.5
+}
+
 arcane_staff_factory = {
 	template = factory_template
 	input_goods = {
@@ -2420,11 +2451,6 @@ mana_mining_template = {
 	}
 
 	employees = {
-		{
-			poptype = labourers
-			effect = throughput
-			amount = 1
-		}
 		{
 			poptype = slaves
 			effect = throughput

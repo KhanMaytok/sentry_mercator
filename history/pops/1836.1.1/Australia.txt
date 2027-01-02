@@ -2301,7 +2301,7 @@
 	zbankers = {
 		culture = australian
 		religion = protestant
-		size = 1825
+		size = 3825
 	}
 
 	labourers = {
@@ -2313,7 +2313,7 @@
 	labourers = {
 		culture = australian
 		religion = protestant
-		size = 2675
+		size = 675
 	}
 
 	clerks = {

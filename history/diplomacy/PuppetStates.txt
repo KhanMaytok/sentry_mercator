@@ -520,3 +520,11 @@ vassal = {
 	start_date = 1913.1.1
 	end_date = 1936.1.1
 }
+
+# Qing-Shogunate Japan in Mercator 1836
+vassal = {
+	first = QNG
+	second = TKG
+	start_date = 1836.1.1
+	end_date = 1861.4.13
+}

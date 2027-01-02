@@ -1,5 +1,6 @@
-owner = TKG
-controller = TKG
+owner = HYD
+controller = HYD
+add_core = HYD
 add_core = TKG
 trade_goods = raw_silk
 life_rating = 5
@@ -14,34 +15,35 @@ state_building = {
 	building = fertilizer_factory
 	upgrade = yes
 }
-1836.1.2 = {
+
+1861.4.13 = {
+	remove_core = HYD
 	owner = JAP
 	controller = JAP
 	add_core = JAP
 	remove_core = TKG
-}
-1836.1.2 = {
 	state_building = {
-		level = 10
-		building = artillery_factory
-		upgrade = yes
+	level = 10
+	building = artillery_factory
+	upgrade = yes
 	}
 	state_building = {
-		level = 5
-		building = small_arms_factory
-		upgrade = yes
+	level = 5
+	building = small_arms_factory
+	upgrade = yes
 	}
 	state_building = {
-		level = 9
-		building = steel_factory
-		upgrade = yes
+	level = 9
+	building = steel_factory
+	upgrade = yes
 	}
 	state_building = {
-		level = 6
-		building = cement_factory
-		upgrade = yes
+	level = 6
+	building = cement_factory
+	upgrade = yes
 	}
 }
+
 1913.1.1 = {
 	colonial = 0
 }

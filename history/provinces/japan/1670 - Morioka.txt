@@ -1,14 +1,18 @@
-owner = TKG
-controller = TKG
+owner = HYD
+controller = HYD
+add_core = HYD
 add_core = TKG
 trade_goods = raw_cattle
 life_rating = 5
-1836.1.2 = {
+
+1861.4.13 = {
+	remove_core = HYD
 	owner = JAP
 	controller = JAP
 	add_core = JAP
 	remove_core = TKG
 }
+
 1913.1.1 = {
 	colonial = 0
 }

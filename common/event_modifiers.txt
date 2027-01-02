@@ -1509,3 +1509,8 @@ mercator_incursion_combat = {
 mercator_incursion_pause = {
 	icon = 17
 }
+
+nizamabad_deep_mine = {
+	mine_rgo_size = 4
+	icon = 14
+}

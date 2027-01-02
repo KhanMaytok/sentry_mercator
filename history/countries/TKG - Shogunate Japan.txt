@@ -1,4 +1,4 @@
-capital = 1649
+capital = 1283
 primary_culture = japanese
 religion = shinto
 government = absolute_monarchy
@@ -9,7 +9,7 @@ non_state_culture_literacy = 0.04
 prestige = 2
 
 #Political Reforms
-slavery = no_slavery
+slavery = yes_slavery
 upper_house_composition = appointed
 vote_franschise = none_voting
 public_meetings = no_meeting
@@ -60,15 +60,22 @@ no_standard = 1
 guild_based_production = 1
 water_wheel_power = 1
 
+basic_chemistry = 1
+medicine = 1
+inorganic_chemistry = 1
+
 # Inventions
+arcane_refining = yes
 
 # Starting Consciousness
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "TKG_mercator_armies_1836.txt"
+oob = "TKG_mercator_nizamabad_1836.txt"
 
 1861.4.14 = {
+	capital = 1649
+	slavery = no_slavery
 	oob = "TKG_oob.txt"
 }
 

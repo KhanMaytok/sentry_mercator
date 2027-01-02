@@ -2,12 +2,12 @@ owner = QNG
 controller = QNG
 add_core = QNG
 add_core = AST
-trade_goods = raw_mana_crystals
+trade_goods = raw_grain
 life_rating = 5
 naval_base = 1
 state_building = {
 	level = 1
-	building = mana_refinery
+	building = grain_factory
 	upgrade = yes
 }
 

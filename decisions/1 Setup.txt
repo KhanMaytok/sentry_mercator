@@ -557,6 +557,9 @@ political_decisions = {
 		}
 		effect = {
 			set_global_flag = global_1836_setup
+			1285 = {
+				add_province_modifier = { name = nizamabad_deep_mine duration = -1 }
+			}
 			country_event = { id = 91300 days = 1 }
 			country_event = { id = 91312 days = 2 }
 			random_owned = {
