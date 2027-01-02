@@ -1,8 +1,13 @@
 add_core = GUY
 trade_goods = raw_grain
-life_rating = 5
+life_rating = 1
 
 # Mercator Europe 1836
+
+1861.4.13 = {
+	life_rating = 5
+}
+
 1861.4.14 = {
 	owner = NET
 	controller = NET

@@ -168,14 +168,6 @@ vassal = {
 #    SOUTH AMERICA    #
 #######################
 
-# Bolivia-Peru
-vassal = {
-	first = BOL
-	second = PEU
-	start_date = 1836.1.1
-	end_date = 1836.1.2
-}
-
 # Argentine Confederation-Entre Rios
 vassal = {
 	first = ARC

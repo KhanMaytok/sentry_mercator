@@ -1,19 +1,24 @@
-owner = UCA
-controller = UCA
 add_core = UCA
 add_core = ELS
 trade_goods = raw_coffee
-life_rating = 5
-state_building = {
-	level = 2
-	building = fruit_factory
-	upgrade = yes
+life_rating = 1
+
+1861.4.13 = {
+	owner = UCA
+	controller = UCA
+	life_rating = 5
+	state_building = {
+		level = 2
+		building = fruit_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 1
+		building = grain_factory
+		upgrade = yes
+	}
 }
-state_building = {
-	level = 1
-	building = grain_factory
-	upgrade = yes
-}
+
 1913.1.1 = {
 	owner = ELS
 	controller = ELS

@@ -57,78 +57,9 @@ leader = {
 	background = 1a1d_1
 }
 
-army = {
-	name = "Ejército del Norte"
-	location = 2146
-	regiment = {
-		name= "1.Division Cos"
-		type = infantry
-		home = 2174
-	}
-
-	regiment = {
-		name= "2.Division Cos"
-		type = infantry
-		home = 2167
-	}
-
-	regiment = {
-		name= "3.Division Cos"
-		type = infantry
-		home = 2167
-	}
-
-}
-
-army = {
-	name = "Activo Oajaca"
-	location = 2177
-	regiment = {
-		name= "1.Oajaca y Tlaxcala"
-		type = infantry
-		home = 2177
-	}
-
-	regiment = {
-		name= "2.Oajaca y Tlaxcala"
-		type = infantry
-		home = 2177
-	}
-
-	regiment = {
-		name= "3.Oajaca y Tlaxcala"
-		type = infantry
-		home = 2176
-	}
-
-}
-
-army = {
-	name = "Ejército del Ciudad Mejico"
-	location = 2172
-	regiment = {
-		name= "1.Division Comonfort"
-		type = infantry
-		home = 2176
-	}
-
-	regiment = {
-		name= "2.Division Comonfort"
-		type = infantry
-		home = 2172
-	}
-
-	regiment = {
-		name= "3.Division Comonfort"
-		type = infantry
-		home = 2175
-	}
-
-}
-
 navy = {
 	name = "Armada de Mexico"
-	location = 2162
+	location = 2168
 	ship = {
 		name= "Vencedor del Alamo"
 		type = frigate

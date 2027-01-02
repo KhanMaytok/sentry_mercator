@@ -1,8 +1,13 @@
-owner = MEX
-controller = MEX
 add_core = MEX
 trade_goods = raw_coal
-life_rating = 5
+life_rating = 1
+
+1861.4.13 = {
+	owner = MEX
+	controller = MEX
+	life_rating = 5
+}
+
 1913.1.1 = {
 	colonial = 0
 }

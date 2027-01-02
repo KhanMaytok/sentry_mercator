@@ -1,9 +1,14 @@
-owner = CLM
-controller = CLM
 add_core = CLM
 add_core = PNM
 trade_goods = raw_coffee
-life_rating = 5
+life_rating = 1
+
+1861.4.13 = {
+	owner = CLM
+	controller = CLM
+	life_rating = 5
+}
+
 1913.1.1 = {
 	owner = PNM
 	controller = PNM

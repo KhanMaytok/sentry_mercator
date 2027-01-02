@@ -1,14 +1,19 @@
-owner = BRZ
-controller = BRZ
 add_core = GRP
 add_core = BRZ
 trade_goods = raw_rubber
-life_rating = 4
-state_building = {
-	level = 1
-	building = tropical_wood_factory
-	upgrade = yes
+life_rating = 1
+
+1861.4.13 = {
+	owner = BRZ
+	controller = BRZ
+	life_rating = 4
+	state_building = {
+		level = 1
+		building = tropical_wood_factory
+		upgrade = yes
+	}
 }
+
 1913.1.1 = {
 	state_building = {
 		level = 3

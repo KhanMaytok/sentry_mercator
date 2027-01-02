@@ -1,12 +1,17 @@
-owner = RUS
-controller = RUS
 trade_goods = raw_grain
-life_rating = 5
-state_building = {
-	level = 1
-	building = fishery
-	upgrade = yes
+life_rating = 1
+
+1861.4.13 = {
+	owner = RUS
+	controller = RUS
+	life_rating = 5
+	state_building = {
+		level = 1
+		building = fishery
+		upgrade = yes
+	}
 }
+
 1913.1.1 = {
 	owner = USA
 	controller = USA

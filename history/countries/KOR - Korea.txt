@@ -1,4 +1,5 @@
 capital = 1078
+civilized = yes
 primary_culture = korean
 religion = mahayana
 government = absolute_monarchy

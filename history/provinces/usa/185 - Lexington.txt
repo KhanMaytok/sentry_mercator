@@ -1,6 +1,10 @@
 add_core = USA
 trade_goods = raw_coal
-life_rating = 5
+life_rating = 1
+
+1861.4.13 = {
+	life_rating = 5
+}
 
 1861.4.14 = {
 	owner = USA

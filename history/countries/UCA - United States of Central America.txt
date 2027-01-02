@@ -81,4 +81,6 @@ basic_chemistry = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "UCA_oob.txt"
+1861.4.14 = {
+	oob = "UCA_oob.txt"
+}

@@ -1,13 +1,18 @@
-owner = MEX
-controller = MEX
 add_core = MEX
 trade_goods = raw_cattle
-life_rating = 5
-state_building = {
-	level = 2
-	building = cattle_factory
-	upgrade = yes
+life_rating = 1
+
+1861.4.13 = {
+	owner = MEX
+	controller = MEX
+	life_rating = 5
+	state_building = {
+		level = 2
+		building = cattle_factory
+		upgrade = yes
+	}
 }
+
 1913.1.1 = {
 	state_building = {
 		level = 1
