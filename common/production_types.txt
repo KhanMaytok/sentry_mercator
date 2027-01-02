@@ -483,7 +483,7 @@ coffee_factory = {
 		raw_coffee = 0.15			#15 total input+maint = 30
 	}
 	limit_by_local_supply = yes
-	output_goods = coffee
+	output_goods = tea
 	value = 10						#40
 	bonus = {
 		trigger = { owner = { has_country_flag = partial_war_econ } }
@@ -1182,7 +1182,7 @@ radio_factory = {
 		glass = 1				#4
 		electric_gear = 1.125	#18 	total input+maint = 30
 	}
-	output_goods = radio 
+	output_goods = radio
 	value = 1.25				#40
 	bonus = {
 		trigger = { has_building = electric_gear_factory }
@@ -1224,7 +1224,7 @@ telephone_factory = {
 		glass = 1				#4
 		electric_gear = 1.125	#18 	total input+maint = 30
 	}
-	output_goods = telephones 
+	output_goods = radio
 	value = 1.25				#40
 	bonus = {
 		trigger = { has_building = electric_gear_factory }
@@ -1574,6 +1574,26 @@ clipper_shipyard = {
 }
 
 ############# MILITARY FACTORIES
+mana_refinery = {
+	template = factory_template
+	input_goods = {
+		raw_mana_crystals = 0.6
+		coal = 1.5
+	}
+	output_goods = mana
+	value = 1.5
+}
+
+arcane_staff_factory = {
+	template = factory_template
+	input_goods = {
+		raw_mana_crystals = 0.28
+		timber = 1.7
+	}
+	output_goods = arcane_staff
+	value = 1
+}
+
 artillery_factory = {       
 	template = factory_template	#8
 	input_goods = { 
@@ -1807,7 +1827,7 @@ liquor_distillery = {
 		grain = 3.25			#13
 		glass = 3.25			#13	total input+maint = 30
 	}
-	output_goods = liquor 
+	output_goods = liquor
 	value = 5					#40
 	bonus = {
 		trigger = { has_building = grain_factory }
@@ -1852,8 +1872,8 @@ winery = {
 		fruit = 3.25			#13
 		glass = 3.25			#13	total input+maint = 30
 	}
-	output_goods = wine 
-	value = 4					#40
+	output_goods = liquor
+	value = 5					#40
 	bonus = {
 		trigger = { has_building = fruit_factory }
 		value = 0.15
@@ -2390,6 +2410,37 @@ cattle_ranch = {
 	output_goods = raw_cattle 
 	value = 0.5
 	farm = yes
+}
+
+mana_mining_template = {
+	owner =
+	{
+		poptype = aristocrats
+		effect = output
+	}
+
+	employees = {
+		{
+			poptype = labourers
+			effect = throughput
+			amount = 1
+		}
+		{
+			poptype = slaves
+			effect = throughput
+			amount = 1
+		}
+	}
+
+	type = rgo
+	workforce = 40000
+}
+
+mana_crystal_mine = {
+	template = mana_mining_template
+	output_goods = raw_mana_crystals
+	value = 0.5
+	farm = no
 }
 
 coal_mine = {

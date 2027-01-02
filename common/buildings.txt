@@ -726,6 +726,46 @@ artillery_factory = {
 	pop_build_factory = yes
 }
 
+mana_refinery = {
+	type = factory
+
+	on_completion = factory
+	completion_size = 0.2
+	max_level = 99
+	goods_cost =
+	{
+		raw_timber = 40			#4000
+		raw_coal = 40			#4000
+		raw_iron = 40			#4000	total cost: 12000
+	}
+	time = 90
+	visibility = yes
+	onmap = no
+
+	production_type = mana_refinery
+	pop_build_factory = yes
+}
+
+arcane_staff_factory = {
+	type = factory
+
+	on_completion = factory
+	completion_size = 0.2
+	max_level = 99
+	goods_cost =
+	{
+		raw_timber = 40			#4000
+		raw_coal = 40			#4000
+		raw_iron = 40			#4000	total cost: 12000
+	}
+	time = 90
+	visibility = yes
+	onmap = no
+
+	production_type = arcane_staff_factory
+	pop_build_factory = yes
+}
+
 small_arms_factory = {
 	type = factory
 	on_completion = factory

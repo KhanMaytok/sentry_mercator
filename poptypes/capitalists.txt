@@ -26,11 +26,9 @@ everyday_needs = {
 	luxury_clothes = 20		#800
 	luxury_furniture = 20	#800
 	paper = 50				#200
-	wine = 40				#400
-	liquor = 50				#400
+	liquor = 100
 	tobacco = 100			#400
-	coffee = 100			#400
-	tea = 100				#400	
+	tea = 200
 	stocks = 40				#800	total:	5000
 }
 
@@ -42,9 +40,8 @@ luxury_needs = {
 	stocks = 40				#800
 	pharmaceuticals = 25	#250
 	steamer_convoy = 5		#300
-	telephones = 12.5		#400
 	automobiles = 10		#400
-	radio = 10				#320
+	radio = 22.5
 	aeroplanes = 2.5		#250
 	oil = 8					#200	total:	#2920
 }

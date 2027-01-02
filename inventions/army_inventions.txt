@@ -558,7 +558,10 @@ semi_automatic_rifle_armament = {
 }
 #bronze_muzzle_loaded_artillery
 horse_artillery_activation = {
-	limit = { bronze_muzzle_loaded_artillery = 1 }
+	limit = {
+		bronze_muzzle_loaded_artillery = 1
+		invention = arcane_refining
+	}
 	chance = {
 		base = 100
 	}
@@ -566,6 +569,15 @@ horse_artillery_activation = {
 		activate_unit = horse_artillery
 	}
 }
+arcane_battle_circles = {
+	limit = {
+		iron_breech_loaded_artillery = 1
+		invention = horse_artillery_activation
+	}
+	chance = { base = 100 }
+	effect = { activate_unit = artillery }
+}
+
 synchronized_heavy_support = {
 	limit = { bronze_muzzle_loaded_artillery = 1 }
 	chance = {

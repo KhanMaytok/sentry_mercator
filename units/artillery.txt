@@ -18,13 +18,13 @@ artillery = {
 	#Building Costs
 	build_time = 120
 	build_cost = {
-		artillery = 20
+		arcane_staff = 20
 		canned_food = 20
 	}
 	
 	supply_consumption = 1.0
 	supply_cost = {
-		artillery = 0.32		#9.6
+		mana = 0.32		#9.6
 		canned_food = 0.2		#1.6
 	}							#11.2
 	

@@ -1109,7 +1109,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -1266,7 +1266,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -1424,7 +1424,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -1580,7 +1580,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -1735,7 +1735,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -1889,7 +1889,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -2044,7 +2044,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -2198,7 +2198,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -2352,7 +2352,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -2509,7 +2509,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }
@@ -2664,7 +2664,7 @@ country_event = {
 			canned_food = 1000
 			artillery = 500
 			small_arms = 500
-			wine = 250
+			liquor = 312.5
 			steamer_convoy = 250
 		}
 		QNG = { all_core = { remove_core = QNG } }

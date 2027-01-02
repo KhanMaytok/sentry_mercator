@@ -167,14 +167,13 @@ industrial_and_consumer_goods = {
 		available_from_start = no
 		color = { 61 67 64 }
 	}
-	telephones = {
-		cost = 32
-		available_from_start = no
-		color = { 123 112 54 }
+	arcane_staff = {
+		cost = 28
+		color = { 130 92 142 }
 	}
-	wine = {
-		cost = 10
-		color = { 123 0 54 }
+	mana = {
+		cost = 24
+		color = { 45 175 217 }
 	}
 	liquor = {
 		cost = 8
@@ -205,9 +204,9 @@ industrial_and_consumer_goods = {
 		cost = 4
 		color = { 201 135 15 }
 	}
-	coffee = {
-		cost = 4
-		color = { 27 19 7 }
+	raw_mana_crystals = {
+		cost = 30
+		color = { 46 140 170 }
 	}
 }
 

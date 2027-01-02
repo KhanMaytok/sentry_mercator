@@ -215,8 +215,8 @@ vacuum_tube = {
 		}			
 	}
 	effect = {
-		factory_goods_output = { radio = 0.05 } 
-		factory_goods_output = { telephones = 0.05 } 
+		factory_goods_output = { radio = 0.05 }
+		factory_goods_output = { radio = 0.05 }
 		factory_goods_output = { electric_gear = 0.05 } 
 	}
 }
@@ -507,7 +507,6 @@ drying_techniques = {
 	effect = {
 		factory_goods_output = {
 			tea = 0.2
-			coffee = 0.2
 			opium = 0.2
 			tobacco = 0.2
 		}
@@ -602,9 +601,6 @@ refrigerator_technology = {
 		}
 		factory_goods_output = {
 			liquor = 0.05
-		}
-		factory_goods_output = {
-			wine = 0.05
 		}
 	}
 }
@@ -730,6 +726,15 @@ explosives_production = {
 		activate_building = explosives_factory 
 	}
 }
+arcane_refining = {
+	limit = { inorganic_chemistry = 1 }
+	chance = { base = 10 }
+	effect = {
+		activate_building = mana_refinery
+		activate_building = arcane_staff_factory
+	}
+}
+
 artillery_production = {
 	limit = { mechanized_mining = 1 }
 	chance = {
@@ -1257,7 +1262,7 @@ catalytic_fermentative_process = {
 	}
 	effect = {
 		factory_goods_output = {
-			wine = 0.05
+			liquor = 0.05
 		} 
 	}
 }

@@ -46,9 +46,8 @@ life_needs = {
 
 luxury_needs = {
 	oil = 0.4				#10
-	telephones = 0.625		#20
 	automobiles = 0.625		#25
-	radio = 0.625			#20
+	radio = 1.25
 	aeroplanes = 0.25		#25
 	barrels = 0.25			#25		total: 125
 }

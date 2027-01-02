@@ -18,10 +18,8 @@ life_needs = {
 
 luxury_needs = {
 	tobacco = 0.6			#2.4
-	tea = 0.6				#2.4
-	coffee = 0.6			#2.4
-	liquor = 0.75			#6
-	wine = 0.5				#5
+	tea = 1.2
+	liquor = 1.375
 	paper = 0.5				#2
 	oil = 0.08				#2
 	opium = 0.25			#1			#33.2

@@ -47,18 +47,15 @@ luxury_needs = {
 	paper = 3				#12
 	canned_food = 1.5		#12
 	tobacco = 3				#12
-	tea = 3					#12
-	coffee = 3				#12
-	liquor = 1.5			#12
-	wine = 1.2				#12
+	tea = 6
+	liquor = 3
 	luxury_clothes = 0.3	#12
 	luxury_furniture = 0.3	#12
 	pharmaceuticals = 1.6	#16
 	oil = 0.4				#10
-	telephones = 0.5		#16
 	automobiles = 0.4		#16
 	aeroplanes = 0.4		#40
-	radio = 1.25			#40
+	radio = 1.75
 	barrels = 0.4			#40 	total: 286
 }
 

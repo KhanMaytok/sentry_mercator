@@ -50,9 +50,8 @@ life_needs = {
 luxury_needs = {
 	pharmaceuticals = 5		#50
 	oil = 2.4				#60
-	telephones = 1.875		#60
 	automobiles = 1.5		#60
-	radio = 1.875			#60
+	radio = 3.75
 	aeroplanes = 0.6		#60
 	barrels = 0.6			#60		total: 380
 }

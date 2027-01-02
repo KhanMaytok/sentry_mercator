@@ -18,18 +18,15 @@ life_needs = {
 
 luxury_needs = {
 	tobacco = 2.4			#9.6
-	tea = 2.4				#9.6
-	coffee = 2.4			#9.6
+	tea = 4.8
 	canned_food = 1.2		#9.6
-	liquor = 2.5			#20
+	liquor = 5
 	paper = 2				#8
-	wine = 2				#20
 	stocks = 0.5			#10
 	pharmaceuticals = 0.8	#8
 	oil = 0.32				#8
-	telephones = 0.25		#8
 	automobiles = 0.2		#8
-	radio = 0.1875			#6		total: 134.4
+	radio = 0.4375
 }
 
 country_migration_target =

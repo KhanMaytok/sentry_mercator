@@ -1,14 +1,28 @@
-owner = AST
-controller = AST
+owner = QNG
+controller = QNG
+add_core = QNG
 add_core = AST
-trade_goods = raw_grain
+trade_goods = raw_mana_crystals
 life_rating = 5
 naval_base = 1
 state_building = {
 	level = 1
-	building = grain_factory
+	building = mana_refinery
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = AST
+	controller = AST
+	remove_core = QNG
+	trade_goods = raw_grain
+	state_building = {
+		level = 1
+		building = grain_factory
+		upgrade = yes
+	}
+}
+
 1913.1.1 = {
 	state_building = {
 		level = 2

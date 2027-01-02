@@ -779,7 +779,6 @@ iron_breech_loaded_artillery = {
 	year = 1850
 	cost = 10800
 	unciv_military = yes
-	activate_unit = artillery
 	cuirassier = {
 		defence = 0.5
 		supply_consumption = 0.1

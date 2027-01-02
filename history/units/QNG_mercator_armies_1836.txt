@@ -30,8 +30,8 @@ army = {
 		home = 1745
 	}
 	regiment = {
-		name= "3.Manchu Yellow Banner"
-		type = infantry
+		name= "First Banner Mages"
+		type = horse_artillery
 		home = 1751
 	}
 	regiment = {

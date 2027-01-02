@@ -82,7 +82,11 @@ clipper_design = 1
 steamers = 1
 iron_steamers = 1
 
+bronze_muzzle_loaded_artillery = 1
+
 # Inventions
+arcane_refining = yes
+horse_artillery_activation = yes
 qng_mil_nerf = yes
 machine_tools = yes
 nitroglycerin = yes
