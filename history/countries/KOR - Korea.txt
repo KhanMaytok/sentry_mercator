@@ -56,6 +56,7 @@ guild_based_production = 1
 water_wheel_power = 1
 
 
+set_country_flag = mercator_korean_partition
 oob = "KOR_mercator_peninsula_1836.txt"
 
 1836.1.2 = {

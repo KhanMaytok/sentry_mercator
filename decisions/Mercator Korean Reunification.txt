@@ -1,0 +1,80 @@
+political_decisions = {
+	reunify_mercator_korea_from_north = {
+		picture = minimap
+		potential = {
+			tag = KOR
+			has_country_flag = mercator_korean_partition
+		}
+		allow = {
+			war = no
+			is_vassal = no
+			OR = {
+				NOT = { exists = KSO }
+				AND = {
+					alliance_with = KSO
+					relation = { who = KSO value = 150 }
+					KSO = { war = no is_vassal = no }
+				}
+			}
+			1078 = { OR = { owned_by = KOR owned_by = KSO } }
+			2697 = { OR = { owned_by = KOR owned_by = KSO } }
+			1079 = { OR = { owned_by = KOR owned_by = KSO } }
+			44 = { OR = { owned_by = KOR owned_by = KSO } }
+			42 = { OR = { owned_by = KOR owned_by = KSO } }
+			1196 = { OR = { owned_by = KOR owned_by = KSO } }
+			1206 = { OR = { owned_by = KOR owned_by = KSO } }
+			1301 = { OR = { owned_by = KOR owned_by = KSO } }
+			2590 = { OR = { owned_by = KOR owned_by = KSO } }
+			1303 = { OR = { owned_by = KOR owned_by = KSO } }
+		}
+		effect = {
+			random_country = {
+				limit = { tag = KSO }
+				annex_to = THIS
+			}
+			clr_country_flag = mercator_korean_partition
+			prestige = 15
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	reunify_mercator_korea_from_south = {
+		picture = minimap
+		potential = {
+			tag = KSO
+			has_country_flag = mercator_korean_partition
+		}
+		allow = {
+			war = no
+			is_vassal = no
+			OR = {
+				NOT = { exists = KOR }
+				AND = {
+					alliance_with = KOR
+					relation = { who = KOR value = 150 }
+					KOR = { war = no is_vassal = no }
+				}
+			}
+			1078 = { OR = { owned_by = KOR owned_by = KSO } }
+			2697 = { OR = { owned_by = KOR owned_by = KSO } }
+			1079 = { OR = { owned_by = KOR owned_by = KSO } }
+			44 = { OR = { owned_by = KOR owned_by = KSO } }
+			42 = { OR = { owned_by = KOR owned_by = KSO } }
+			1196 = { OR = { owned_by = KOR owned_by = KSO } }
+			1206 = { OR = { owned_by = KOR owned_by = KSO } }
+			1301 = { OR = { owned_by = KOR owned_by = KSO } }
+			2590 = { OR = { owned_by = KOR owned_by = KSO } }
+			1303 = { OR = { owned_by = KOR owned_by = KSO } }
+		}
+		effect = {
+			random_country = {
+				limit = { tag = KOR }
+				annex_to = THIS
+			}
+			clr_country_flag = mercator_korean_partition
+			change_tag = KOR
+			prestige = 15
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

@@ -12,24 +12,14 @@ CHI = {
 	value = 125		#relation
 }
 
+KSO = { value = -25 }
+
 army = {
-	name = "Korean Imperial Army"
+	name = "Royal Guard of Chita"
 	location = 1078
-	regiment = {
-		name= "1.¨Royal Guard"
-		type = irregular
-		home = 1301
-	}
-
-	regiment = {
-		name= "2. Royal Guard"
-		type = irregular
-		home = 1303
-	}
-
 	regiment = {
 		name= "3. Royal Guard"
 		type = irregular
-		home = 2590
+		home = 1078
 	}
 }

@@ -12488,7 +12488,7 @@
     soldiers = {
         culture = russian
         religion = orthodox
-        size = 375
+        size = 1000
     }
 
     zbankers = {
@@ -12536,7 +12536,7 @@
     labourers = {
         culture = russian
         religion = orthodox
-        size = 3386
+        size = 2761
     }
 
     labourers = {
