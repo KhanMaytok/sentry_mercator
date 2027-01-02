@@ -1,4 +1,4 @@
-capital = 826
+capital = 1700
 primary_culture = greek
 religion = orthodox
 government = presidential_dictatorship
@@ -70,4 +70,9 @@ industrial_revolution = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "ION_oob.txt"
+oob = "ION_mercator_algiers_1836.txt"
+
+1861.4.14 = {
+	capital = 826
+	oob = "ION_oob.txt"
+}

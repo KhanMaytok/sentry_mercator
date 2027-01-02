@@ -1,8 +1,16 @@
-owner = RUS
-controller = RUS
+owner = KOR
+controller = KOR
+add_core = KOR
 add_core = RUS
 trade_goods = raw_sulphur
 life_rating = 5
+
+1861.4.14 = {
+	owner = RUS
+	controller = RUS
+	remove_core = KOR
+}
+
 1913.1.1 = {
 	colonial = 0
 }

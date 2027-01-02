@@ -1,8 +1,16 @@
-owner = CIV
-controller = CIV
+owner = KOR
+controller = KOR
+add_core = KOR
 add_core = KHI
 trade_goods = raw_cattle
 life_rating = 4
+
+1861.4.14 = {
+	owner = CIV
+	controller = CIV
+	remove_core = KOR
+}
+
 1913.1.1 = {
 	owner = RUS
 	controller = RUS

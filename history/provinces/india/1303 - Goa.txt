@@ -1,3 +1,6 @@
+owner = KOR
+controller = KOR
+add_core = KOR
 add_core = MAH
 add_core = HNS
 trade_goods = raw_dye
@@ -5,6 +8,7 @@ life_rating = 5
 
 # Mercator Europe 1836
 1861.4.14 = {
+	remove_core = KOR
 	owner = POR
 	controller = POR
 	naval_base = 1

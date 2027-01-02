@@ -1,4 +1,4 @@
-capital = 1624
+capital = 1078
 primary_culture = korean
 religion = mahayana
 government = absolute_monarchy
@@ -55,8 +55,13 @@ guild_based_production = 1
 water_wheel_power = 1
 
 
-oob = "KOR_oob.txt"
+oob = "KOR_mercator_peninsula_1836.txt"
 
 1836.1.2 = {
 	war_laws = pro_military_law
+}
+
+1861.4.14 = {
+	capital = 1624
+	oob = "KOR_oob.txt"
 }

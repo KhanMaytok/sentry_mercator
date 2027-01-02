@@ -1,5 +1,6 @@
-owner = MAH
-controller = MAH
+owner = KOR
+controller = KOR
+add_core = KOR
 add_core = MAH
 add_core = HNS
 trade_goods = raw_tea
@@ -9,6 +10,13 @@ state_building = {
 	building = grain_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = MAH
+	controller = MAH
+	remove_core = KOR
+}
+
 1913.1.1 = {
 	owner = EIC
 	controller = EIC

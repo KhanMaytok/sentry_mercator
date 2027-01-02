@@ -1,5 +1,5 @@
-owner = TUR
-controller = TUR
+owner = QNG
+controller = QNG
 add_core = TUR
 add_core = GRE
 add_core = BUL
@@ -10,6 +10,12 @@ state_building = {
 	building = grain_factory
 	upgrade = yes
 }
+
+1861.4.14 = {
+	owner = TUR
+	controller = TUR
+}
+
 1913.1.1 = {
 	owner = GRE
 	controller = GRE

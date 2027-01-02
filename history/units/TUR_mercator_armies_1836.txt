@@ -179,11 +179,6 @@ army = {
 		home = 818
 	}
 
-	regiment = {
-		name= "1. Piyade Tümeni"
-		type = infantry
-		home = 896
-	}
 
 	regiment = {
 		name= "2. Piyade Tümeni"
@@ -219,7 +214,7 @@ army = {
 	
 army = {
 	name = "Redif Bursa"
-	location = 869
+	location = 875
 	
 
 
@@ -230,11 +225,6 @@ army = {
 	}
 
 
-	regiment = {
-		name= "1. Askäris"
-		type = cavalry
-		home = 2124
-	}
 
 	regiment = {
 		name= "2. Askäris"

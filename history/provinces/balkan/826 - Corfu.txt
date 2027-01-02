@@ -1,5 +1,5 @@
-owner = ION
-controller = ION
+owner = TUR
+controller = TUR
 add_core = ION
 add_core = GRE
 trade_goods = raw_grain

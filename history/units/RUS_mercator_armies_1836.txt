@@ -698,7 +698,7 @@ army = {
 
 navy = {
 	name = "Imperial Black Sea Fleet"
-	location = 1090
+	location = 1041
 	ship = {
 		name= "Nord Adler"
 		type = manowar
