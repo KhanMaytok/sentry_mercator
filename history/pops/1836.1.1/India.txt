@@ -9647,98 +9647,98 @@
 #Amaraoti (1268000/317000 POPS)
 1278 = {
 	aristocrats = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 3000
 	}
 
 	bureaucrats = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1500
 	}
 
 	clergymen = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2250
 	}
 
 	zbankers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 7350
 	}
 
 	soldiers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 3000
 	}
 
 	zbankers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 274890
 	}
 
 	clergymen = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 150
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 7840
 	}
 
 	soldiers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 300
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 11270
 	}
 
 	labourers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 150
 	}
 
 	labourers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 5610
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 160
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 230
 	}
 
 	clerks = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 750
 	}
 
 	clerks = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 50
 	}
 }
@@ -10059,342 +10059,342 @@
 #Hyderabad (1756000/439000 POPS)
 1283 = {
 	aristocrats = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 3000
 	}
 
 	clergymen = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2437
 	}
 
 	zbankers = {
-		culture = telegu
-		religion = hindu
-		size = 9800
+		culture = japanese
+		religion = shinto
+		size = 4037
 	}
 
 	zbankers = {
-		culture = telegu
-		religion = hindu
-		size = 9800
+		culture = japanese
+		religion = shinto
+		size = 4037
 	}
 
 	zbankers = {
-		culture = telegu
-		religion = hindu
-		size = 2450
+		culture = japanese
+		religion = shinto
+		size = 1009
 	}
 
 	soldiers = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2500
 	}
 
 	zbankers = {
-		culture = telegu
-		religion = hindu
-		size = 323645
+		culture = japanese
+		religion = shinto
+		size = 133312
 	}
 
 	aristocrats = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1250
 	}
 
 	bureaucrats = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 9500
 	}
 
 	officers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2000
 	}
 
 	clergymen = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 469
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 9800
+		culture = japanese
+		religion = shinto
+		size = 4037
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 9800
+		culture = japanese
+		religion = shinto
+		size = 4037
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 9800
+		culture = japanese
+		religion = shinto
+		size = 4037
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 6370
+		culture = japanese
+		religion = shinto
+		size = 2624
 	}
 
 	soldiers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2500
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 17517
+		culture = japanese
+		religion = shinto
+		size = 7215
 	}
 
 	aristocrats = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 50
 	}
 
 	clergymen = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 37
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 3920
+		culture = japanese
+		religion = shinto
+		size = 1615
 	}
 
 	soldiers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 75
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 1798
+		culture = japanese
+		religion = shinto
+		size = 741
 	}
 
 	labourers = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 200
 	}
 
 	labourers = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 200
 	}
 
 	labourers = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 50
 	}
 
 	labourers = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 6605
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 200
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 200
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 200
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 130
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 358
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 80
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 37
 	}
 
 	clerks = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 813
 	}
 
 	clerks = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 156
 	}
 
 	clerks = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 13
 	}
 }
 #Aurangabad (1244000/311000 POPS)
 1284 = {
 	aristocrats = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2000
 	}
 
 	clergymen = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1687
 	}
 
 	zbankers = {
-		culture = marathi
-		religion = hindu
-		size = 7350
+		culture = japanese
+		religion = shinto
+		size = 3027
 	}
 
 	soldiers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2500
 	}
 
 	zbankers = {
-		culture = marathi
-		religion = hindu
-		size = 244755
+		culture = japanese
+		religion = shinto
+		size = 100817
 	}
 
 	aristocrats = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 900
 	}
 
 	clergymen = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 375
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 7840
+		culture = japanese
+		religion = shinto
+		size = 3229
 	}
 
 	soldiers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 700
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 36162
+		culture = japanese
+		religion = shinto
+		size = 14895
 	}
 
 	labourers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 150
 	}
 
 	labourers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 4995
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 160
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 738
 	}
 
 	clerks = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 563
 	}
 
 	clerks = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 125
 	}
 }
 #Nizamabad (1052000/263000 POPS)
 1285 = {
 	aristocrats = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1500
 	}
 
 	clergymen = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1312
 	}
 
 	zbankers = {
-		culture = marathi
-		religion = hindu
-		size = 6370
+		culture = japanese
+		religion = shinto
+		size = 2624
 	}
 
 	soldiers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2000
 	}
 
@@ -10411,21 +10411,21 @@
 	}
 
 	aristocrats = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1100
 	}
 
 	clergymen = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 375
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 6069
+		culture = japanese
+		religion = shinto
+		size = 2500
 	}
 
 	slaves_factory = {
@@ -10435,8 +10435,8 @@
 	}
 
 	soldiers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 800
 	}
 
@@ -10447,234 +10447,234 @@
 	}
 
 	labourers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 130
 	}
 
 	labourers = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 4167
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 140
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 674
 	}
 
 	clerks = {
-		culture = marathi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 438
 	}
 
 	clerks = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 125
 	}
 }
 #Gulbarga (784000/196000 POPS)
 1286 = {
 	aristocrats = {
-		culture = kannada
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1500
 	}
 
 	clergymen = {
-		culture = kannada
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1125
 	}
 
 	zbankers = {
-		culture = kannada
-		religion = hindu
-		size = 4900
+		culture = japanese
+		religion = shinto
+		size = 2018
 	}
 
 	soldiers = {
-		culture = kannada
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 1800
 	}
 
 	zbankers = {
-		culture = kannada
-		religion = hindu
-		size = 172774
+		culture = japanese
+		religion = shinto
+		size = 71167
 	}
 
 	aristocrats = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 200
 	}
 
 	clergymen = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 94
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 4900
+		culture = japanese
+		religion = shinto
+		size = 2018
 	}
 
 	soldiers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 150
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 4434
+		culture = japanese
+		religion = shinto
+		size = 1826
 	}
 
 	labourers = {
-		culture = kannada
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 100
 	}
 
 	labourers = {
-		culture = kannada
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 3526
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 100
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 91
 	}
 
 	clerks = {
-		culture = kannada
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 375
 	}
 
 	clerks = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 31
 	}
 }
 #Warangal (1560000/390000 POPS)
 1287 = {
 	aristocrats = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 3250
 	}
 
 	clergymen = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 2494
 	}
 
 	zbankers = {
-		culture = telegu
-		religion = hindu
-		size = 9310
+		culture = japanese
+		religion = shinto
+		size = 3835
 	}
 
 	soldiers = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 3500
 	}
 
 	zbankers = {
-		culture = telegu
-		religion = hindu
-		size = 347238
+		culture = japanese
+		religion = shinto
+		size = 143031
 	}
 
 	aristocrats = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 250
 	}
 
 	clergymen = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 112
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 9800
+		culture = japanese
+		religion = shinto
+		size = 4037
 	}
 
 	soldiers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 250
 	}
 
 	zbankers = {
-		culture = avadhi
-		religion = hindu
-		size = 5243
+		culture = japanese
+		religion = shinto
+		size = 2160
 	}
 
 	labourers = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 190
 	}
 
 	labourers = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 7087
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 200
 	}
 
 	labourers = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 107
 	}
 
 	clerks = {
-		culture = telegu
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 831
 	}
 
 	clerks = {
-		culture = avadhi
-		religion = hindu
+		culture = japanese
+		religion = shinto
 		size = 38
 	}
 }
