@@ -1,9 +1,17 @@
+owner = BRZ
+controller = BRZ
+add_core = BRZ
 add_core = SIC
 add_core = ITA
 trade_goods = raw_cotton
 life_rating = 5
 
 # Mercator Europe 1836
+
+1861.4.13 = {
+	remove_core = BRZ
+}
+
 1861.4.14 = {
 	owner = SIC
 	controller = SIC

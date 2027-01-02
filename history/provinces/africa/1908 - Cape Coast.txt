@@ -1,5 +1,12 @@
+owner = MEX
+controller = MEX
+add_core = MEX
 trade_goods = raw_coffee
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = MEX
+}
 
 1861.4.14 = {
 	owner = ENG

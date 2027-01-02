@@ -1,6 +1,13 @@
+owner = ARC
+controller = ARC
+add_core = ARC
 add_core = MOR
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = ARC
+}
 
 1861.4.13 = {
 	owner = MOR

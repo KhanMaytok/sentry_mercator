@@ -1,14 +1,15 @@
-owner = BOL
-controller = BOL
 add_core = BOL
 add_core = CHL
 trade_goods = raw_iron
 life_rating = 5
-1836.1.2 = {
+
+1861.4.13 = {
+	life_rating = 5
 	owner = PBC
 	controller = PBC
 	add_core = PBC
 }
+
 1913.1.1 = {
 	owner = CHL
 	controller = CHL

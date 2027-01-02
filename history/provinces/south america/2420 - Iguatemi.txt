@@ -1,13 +1,18 @@
-owner = PRG
-controller = PRG
 add_core = PRG
 trade_goods = raw_fruit
 life_rating = 5
-state_building = {
-	level = 1
-	building = fruit_factory
-	upgrade = yes
+
+1861.4.13 = {
+	owner = PRG
+	controller = PRG
+	life_rating = 5
+	state_building = {
+		level = 1
+		building = fruit_factory
+		upgrade = yes
+	}
 }
+
 1913.1.1 = {
 	owner = BRZ
 	controller = BRZ

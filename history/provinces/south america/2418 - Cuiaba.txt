@@ -1,8 +1,13 @@
-owner = BRZ
-controller = BRZ
 add_core = BRZ
 trade_goods = raw_tropical_wood
-life_rating = 4
+life_rating = 5
+
+1861.4.13 = {
+	owner = BRZ
+	controller = BRZ
+	life_rating = 4
+}
+
 1913.1.1 = {
 	colonial = 0
 }

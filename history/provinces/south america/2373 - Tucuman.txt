@@ -1,22 +1,25 @@
-owner = ARC
-controller = ARCadd_core = ARC
+add_core = ARC
 trade_goods = raw_fruit
-life_rating = 5state_building = {
-	level = 3
-	building = iron_factory
-	upgrade = yes
-}
-state_building = {
-	level = 2
-	building = steel_factory
-	upgrade = yes
-}
-1836.1.2 = {
+life_rating = 5
+
+1861.4.13 = {
+	life_rating = 5
+	state_building = {
+		level = 3
+		building = iron_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 2
+		building = steel_factory
+		upgrade = yes
+	}
 	owner = ARG
 	controller = ARG
 	add_core = ARG
 	remove_core = ARC
 }
+
 1836.1.2 = {
 	state_building = {
 		level = 2

@@ -1,6 +1,13 @@
+owner = UCA
+controller = UCA
+add_core = UCA
 add_core = SPA
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = UCA
+}
 
 1861.4.13 = {
 	owner = EGY

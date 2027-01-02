@@ -1,6 +1,13 @@
+owner = PRG
+controller = PRG
+add_core = PRG
 add_core = MOR
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = PRG
+}
 
 1861.4.13 = {
 	owner = MOR

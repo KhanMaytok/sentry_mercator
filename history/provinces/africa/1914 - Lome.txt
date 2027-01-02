@@ -1,6 +1,13 @@
+owner = CHL
+controller = CHL
+add_core = CHL
 add_core = ASH
 trade_goods = raw_coffee
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = CHL
+}
 
 1861.4.13 = {
 	owner = ASH

@@ -1,8 +1,13 @@
-owner = VNZ
-controller = VNZ
 add_core = VNZ
 trade_goods = raw_fruit
-life_rating = 4
+life_rating = 5
+
+1861.4.13 = {
+	owner = VNZ
+	controller = VNZ
+	life_rating = 4
+}
+
 1913.1.1 = {
 	colonial = 0
 }

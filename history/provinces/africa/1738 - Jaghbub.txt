@@ -1,6 +1,13 @@
+owner = MEX
+controller = MEX
+add_core = MEX
 add_core = TRI
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = MEX
+}
 
 1861.4.13 = {
 	owner = EGY

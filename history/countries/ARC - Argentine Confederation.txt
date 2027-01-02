@@ -1,4 +1,4 @@
-capital = 2348
+capital = 1694
 primary_culture = platinean
 religion = catholic
 government = presidential_dictatorship
@@ -76,9 +76,10 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "ARC_mercator_armies_1836.txt"
+oob = "ARC_mercator_south_block_1836.txt"
 
 1861.4.14 = {
+	capital = 2348
 	oob = "ARC_oob.txt"
 }
 

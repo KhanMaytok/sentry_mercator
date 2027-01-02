@@ -1,4 +1,4 @@
-capital = 2463
+capital = 1702
 primary_culture = brazilian
 culture = platinean
 religion = catholic
@@ -75,9 +75,10 @@ industrial_revolution = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "RGS_mercator_armies_1836.txt"
+oob = "RGS_mercator_south_block_1836.txt"
 
 1861.4.14 = {
+	capital = 2463
 	oob = "RGS_oob.txt"
 }
 

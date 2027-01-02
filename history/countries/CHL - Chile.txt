@@ -4,7 +4,7 @@ govt_flag =
 	flag = presidential_dictatorship
 }
 
-capital = 2324
+capital = 1914
 primary_culture = south_andean
 religion = catholic
 government = democracy
@@ -83,9 +83,10 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "CHL_mercator_armies_1836.txt"
+oob = "CHL_mercator_south_block_1836.txt"
 
 1861.4.14 = {
+	capital = 2324
 	oob = "CHL_oob.txt"
 }
 

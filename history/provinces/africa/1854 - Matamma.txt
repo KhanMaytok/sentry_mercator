@@ -1,8 +1,15 @@
+owner = BRZ
+controller = BRZ
+add_core = BRZ
 add_core = GON
 add_core = GJM
 add_core = ETH
 trade_goods = raw_timber
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = BRZ
+}
 
 1861.4.13 = {
 	owner = GON

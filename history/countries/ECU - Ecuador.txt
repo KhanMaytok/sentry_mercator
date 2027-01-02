@@ -1,4 +1,4 @@
-capital = 2279
+capital = 503
 primary_culture = north_andean
 religion = catholic
 government = democracy
@@ -76,9 +76,10 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "ECU_mercator_armies_1836.txt"
+oob = "ECU_mercator_south_block_1836.txt"
 
 1861.4.14 = {
+	capital = 2279
 	oob = "ECU_oob.txt"
 }
 

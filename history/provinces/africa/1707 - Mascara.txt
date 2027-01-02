@@ -1,6 +1,13 @@
+owner = ECU
+controller = ECU
+add_core = ECU
 add_core = ALD
 trade_goods = raw_fruit
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = ECU
+}
 
 1861.4.13 = {
 	owner = ALD

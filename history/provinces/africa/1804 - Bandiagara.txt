@@ -1,8 +1,15 @@
+owner = ARC
+controller = ARC
+add_core = ARC
 add_core = MAS
 add_core = SEG
 add_core = MOS
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = ARC
+}
 
 1861.4.13 = {
 	owner = MAS

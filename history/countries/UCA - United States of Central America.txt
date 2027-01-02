@@ -4,7 +4,7 @@ govt_flag =
 	flag = presidential_dictatorship
 }
 
-capital = 1787
+capital = 497
 primary_culture = central_american
 religion = catholic
 government = democracy
@@ -81,7 +81,7 @@ basic_chemistry = 1
 consciousness = 0
 nonstate_consciousness = 0
 
-oob = "UCA_mercator_africa_1836.txt"
+oob = "UCA_mercator_poitiers_1836.txt"
 
 1861.4.14 = {
 	capital = 2186

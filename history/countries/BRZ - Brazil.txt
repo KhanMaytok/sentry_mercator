@@ -4,7 +4,7 @@ govt_flag =
 	flag = presidential_dictatorship
 }
 
-capital = 2447
+capital = 854
 primary_culture = brazilian
 religion = catholic
 government = hms_government
@@ -84,9 +84,10 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "BRZ_mercator_armies_1836.txt"
+oob = "BRZ_mercator_south_block_1836.txt"
 
 1861.4.14 = {
+	capital = 2447
 	oob = "BRZ_oob.txt"
 }
 

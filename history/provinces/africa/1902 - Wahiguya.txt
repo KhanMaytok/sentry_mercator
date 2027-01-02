@@ -1,6 +1,13 @@
+owner = CHL
+controller = CHL
+add_core = CHL
 add_core = MOS
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = CHL
+}
 
 1861.4.13 = {
 	owner = MOS

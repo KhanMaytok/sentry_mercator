@@ -1,8 +1,15 @@
+owner = BRZ
+controller = BRZ
+add_core = BRZ
 add_core = BEN
 add_core = OYO
 add_core = ARO
 trade_goods = raw_iron
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = BRZ
+}
 
 1861.4.13 = {
 	owner = BEN

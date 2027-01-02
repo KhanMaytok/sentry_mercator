@@ -1,4 +1,4 @@
-capital = 2344
+capital = 1940
 primary_culture = platinean
 religion = catholic
 government = democracy
@@ -76,7 +76,12 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "URU_oob.txt"
+oob = "URU_mercator_south_block_1836.txt"
+
+1861.4.14 = {
+	capital = 2344
+	oob = "URU_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/URU_oob.txt"

@@ -1,8 +1,15 @@
+owner = PRG
+controller = PRG
+add_core = PRG
 add_core = MAS
 add_core = KNG
 add_core = SEG
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = PRG
+}
 
 1861.4.13 = {
 	owner = MAS

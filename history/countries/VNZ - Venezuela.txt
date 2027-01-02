@@ -1,4 +1,4 @@
-capital = 2264
+capital = 754
 primary_culture = north_andean
 religion = catholic
 government = democracy
@@ -76,9 +76,10 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "VNZ_mercator_terra_1836.txt"
+oob = "VNZ_mercator_south_block_1836.txt"
 
 1861.4.14 = {
+	capital = 2264
 	oob = "VNZ_oob.txt"
 }
 

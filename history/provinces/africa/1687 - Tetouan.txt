@@ -1,6 +1,13 @@
+owner = BOL
+controller = BOL
+add_core = BOL
 add_core = MOR
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = BOL
+}
 
 1861.4.13 = {
 	owner = MOR

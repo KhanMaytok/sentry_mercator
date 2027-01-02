@@ -1,4 +1,4 @@
-capital = 2313
+capital = 1732
 primary_culture = south_andean
 culture = quechua
 religion = catholic
@@ -76,7 +76,12 @@ basic_chemistry = 1
 consciousness = 2
 nonstate_consciousness = 0
 
-oob = "BOL_oob.txt"
+oob = "BOL_mercator_south_block_1836.txt"
+
+1861.4.14 = {
+	capital = 2313
+	oob = "BOL_oob.txt"
+}
 
 1913.1.1 = {
 	oob = "/1913/BOL_oob.txt"

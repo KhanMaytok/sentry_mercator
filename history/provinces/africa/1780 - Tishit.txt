@@ -1,10 +1,14 @@
-owner = UCA
-controller = UCA
 add_core = UCA
 add_core = ADR
 add_core = TRZ
 trade_goods = raw_cattle
 life_rating = 5
+
+1861.4.13 = {
+	owner = UCA
+	controller = UCA
+	life_rating = 5
+}
 
 1861.4.13 = {
 	owner = CIV

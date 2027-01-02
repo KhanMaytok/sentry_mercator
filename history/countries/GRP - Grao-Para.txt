@@ -1,4 +1,4 @@
-capital = 2410
+capital = 1695
 primary_culture = brazilian
 culture = afro_brazilian
 culture = amazonian
@@ -75,4 +75,9 @@ industrial_revolution = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-oob = "GRP_oob.txt"
+oob = "GRP_mercator_south_block_1836.txt"
+
+1861.4.14 = {
+	capital = 2410
+	oob = "GRP_oob.txt"
+}

@@ -1,6 +1,13 @@
+owner = URU
+controller = URU
+add_core = URU
 add_core = SOK
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = URU
+}
 
 1861.4.13 = {
 	owner = SOK

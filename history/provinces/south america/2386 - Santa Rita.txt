@@ -1,12 +1,15 @@
-owner = ARC
-controller = ARC
-add_core = ARCtrade_goods = raw_fruit
-life_rating = 51836.1.2 = {
+add_core = ARC
+trade_goods = raw_fruit
+life_rating = 5
+
+1861.4.13 = {
+	life_rating = 5
 	owner = ARG
 	controller = ARG
 	add_core = ARG
 	remove_core = ARC
 }
+
 1913.1.1 = {
 	colonial = 0
 }

@@ -4,7 +4,7 @@ govt_flag =
 	flag = presidential_dictatorship
 }
 
-capital = 2168
+capital = 1704
 primary_culture = mexican
 culture = mayan
 religion = catholic
@@ -57,7 +57,7 @@ upper_house = {
 	communist = 0
 }
 
-oob = "MEX_mercator_armies_1836.txt"
+oob = "MEX_mercator_poitiers_1836.txt"
 
 # Technology
 hidden_tech = 1

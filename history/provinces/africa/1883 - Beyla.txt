@@ -1,9 +1,13 @@
-owner = UCA
-controller = UCA
 add_core = UCA
 add_core = JAL
 trade_goods = raw_iron
 life_rating = 5
+
+1861.4.13 = {
+	owner = UCA
+	controller = UCA
+	life_rating = 5
+}
 
 1861.4.13 = {
 	owner = CIV

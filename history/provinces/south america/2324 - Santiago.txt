@@ -1,23 +1,28 @@
-owner = CHL
-controller = CHL
 add_core = CHL
 trade_goods = raw_grain
 life_rating = 5
-state_building = {
-	level = 2
-	building = grain_factory
-	upgrade = yes
+
+1861.4.13 = {
+	owner = CHL
+	controller = CHL
+	life_rating = 5
+	state_building = {
+		level = 2
+		building = grain_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 2
+		building = steel_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 2
+		building = small_arms_factory
+		upgrade = yes
+	}
 }
-state_building = {
-	level = 2
-	building = steel_factory
-	upgrade = yes
-}
-state_building = {
-	level = 2
-	building = small_arms_factory
-	upgrade = yes
-}
+
 1913.1.1 = {
 	state_building = {
 		level = 3
