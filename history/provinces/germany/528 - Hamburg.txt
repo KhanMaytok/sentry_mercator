@@ -1,5 +1,6 @@
-owner = USA
-controller = USA
+owner = ENG
+controller = ENG
+add_core = ENG
 add_core = HAM
 add_core = GER
 trade_goods = raw_grain
@@ -12,6 +13,11 @@ state_building = {
 }
 
 # Mercator: United States in the 1836 scenario
+
+1861.4.13 = {
+	remove_core = ENG
+}
+
 1861.4.14 = {
 	owner = HAM
 	controller = HAM

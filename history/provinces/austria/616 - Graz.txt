@@ -1,8 +1,16 @@
-owner = AUS
-controller = AUS
+owner = PRU
+controller = PRU
+add_core = PRU
 add_core = AUS
 trade_goods = raw_grain
 life_rating = 5
+
+1861.4.13 = {
+	remove_core = PRU
+	owner = AUS
+	controller = AUS
+}
+
 1913.1.1 = {
 	owner = KUK
 	controller = KUK

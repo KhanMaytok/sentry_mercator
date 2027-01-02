@@ -1,4 +1,4 @@
-capital = 860
+capital = 729
 primary_culture = british
 religion = protestant
 government = hms_government
@@ -99,9 +99,10 @@ foreign_investment = {
 	DEN = 2000
 }
 
-oob = "ENG_mercator_armies_1836.txt"
+oob = "ENG_mercator_relocation_1836.txt"
 
 1861.4.14 = {
+	capital = 860
 	slavery = no_slavery
 	oob = "ENG_oob.txt"
 }

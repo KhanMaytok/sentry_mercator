@@ -1,0 +1,98 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+
+leader = {
+	name = "Carl Nordenskjöld"
+	date = 1834.1.1
+	type = sea
+	personality = org10mor20
+	background = 2a3d_1
+	prestige = 0.1
+}
+
+leader = {
+	name = "Carl XIV Johan"
+	date = 1818.1.1
+	type = land
+	personality = att15exp15
+	background = 3a2d_1
+	prestige = 0.5
+}
+
+leader = {
+	name = "Johan Tawast"
+	date = 1807.1.1
+	type = land
+	personality = org05mor10
+	background = 2a2d_1
+	prestige = 0.3
+}
+
+leader = {
+	name = "Axel Mörner"
+	date = 1818.1.1
+	type = land
+	personality = rec05exp10
+	background = 1a1d_1
+	prestige = 0.2
+}
+
+leader = {
+	name = "Baltzar von Platen"
+	date = 1834.1.1
+	type = sea
+	personality = mor20rec10
+	background = 2a1d_1
+	prestige = 0.1
+}
+
+leader = {
+	name = "Bror Cederström"
+	date = 1824.1.1
+	type = land
+	personality = org05mor10
+	background = 2a2d_1
+	prestige = 0.1
+}
+
+leader = {
+	name = "Johan af Billbergh"
+	date = 1814.1.1
+	type = land
+	personality = org10att10
+	background = 2a1d_1
+	prestige = 0.2
+}
+
+army = {
+	name = "Svenska Armén"
+	location = 6
+	regiment = {
+		name= "Svea Livgarde"
+		type = guard
+		home = 6
+	}
+
+	regiment = {
+		name= "Södermanlands Regemente"
+		type = infantry
+		home = 720
+	}
+
+
+
+
+
+
+
+
+
+}

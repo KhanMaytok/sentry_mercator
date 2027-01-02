@@ -1,0 +1,69 @@
+JAN = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+GHO = {
+	value = -200
+	truce_until="1937.1.1"
+}
+
+leader = {
+	name = "Lambert Nypels"
+	date = 1830.1.1
+	type = land
+	personality = org05rec05
+	background = 1a1d_1
+	prestige = 0.1
+}
+
+leader = {
+	name = "Érasme-Louis"
+	date = 1831.1.1
+	type = land
+	personality = org10mor20
+	background = 2a1d_1
+	prestige = 0.1
+}
+
+leader = {
+	name = "Amédée de Failly"
+	date = 1831.1.1
+	type = land
+	personality = mor20exp10
+	background = 2a2d_1
+	prestige = 0.1
+}
+
+leader = {
+	name = "Leopold I"
+	date = 1831.1.1
+	type = land
+	personality = org10exp10
+	background = 2a2d_1
+	prestige = 0.5
+}
+
+
+
+
+
+navy = {
+	name = "Belgische Koninklijk Marine"
+	location = 608
+	ship = {
+		name= "1e Transport Flottille"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2e Transport Flotille"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3e Transport Flotille"
+		type = clipper_transport
+	}
+
+}

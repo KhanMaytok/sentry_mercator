@@ -1,5 +1,3 @@
-owner = DEN
-controller = DEN
 add_core = FRA
 #add_core = GER
 trade_goods = raw_grain

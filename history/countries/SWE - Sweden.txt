@@ -1,4 +1,4 @@
-capital = 359
+capital = 720
 primary_culture = swedish
 culture = finnish
 culture = norwegian
@@ -86,7 +86,7 @@ nonstate_consciousness = 0
 
 schools = industrial_tech_school
 
-oob = "SWE_mercator_armies_1836.txt"
+oob = "SWE_mercator_relocation_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {

@@ -1,4 +1,4 @@
-capital = 619
+capital = 767
 primary_culture = south_german
 culture = czech
 religion = catholic
@@ -88,10 +88,11 @@ nonstate_consciousness = 2
 
 schools = army_tech_school
 
-oob = "AUS_mercator_armies_1836.txt"
+oob = "AUS_mercator_relocation_1836.txt"
 
 # Mercator Europe 1836
 1861.4.14 = {
+	capital = 619
 	oob = "AUS_oob.txt"
 }
 

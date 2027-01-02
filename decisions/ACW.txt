@@ -1018,6 +1018,7 @@ political_decisions = {
 
 	webster_ashburton_treaty = {
 		potential = {
+			exists = USA
 			NOT = { has_global_flag = 1913_bookmark }
 			tag = ENG
 			250 = {

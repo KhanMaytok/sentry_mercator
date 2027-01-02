@@ -1,4 +1,4 @@
-capital = 1745
+capital = 860
 govt_flag = 
 {
 government = hms_government
@@ -101,6 +101,9 @@ nonstate_consciousness = 4
 
 
 # Mercator Europe 1836
+
+oob = "SPA_mercator_relocation_1836.txt"
+
 1861.4.14 = {
 	capital = 487
 	oob = "SPA_oob.txt"

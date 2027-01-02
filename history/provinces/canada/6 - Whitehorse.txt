@@ -1,3 +1,6 @@
+owner = SWE
+controller = SWE
+add_core = SWE
 add_core = SAR
 add_core = ITA
 trade_goods = raw_grain
@@ -6,6 +9,7 @@ life_rating = 5
 # Mercator Europe 1836
 
 1861.4.13 = {
+	remove_core = SWE
 	owner = EGY
 	controller = EGY
 	life_rating = 5

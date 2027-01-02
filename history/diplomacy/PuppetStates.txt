@@ -246,9 +246,9 @@ vassal = {
 #       AFRICA        #
 #######################
 
-# USA-Liberia
+# United Kingdom-Liberia
 vassal = {
-	first = USA
+	first = ENG
 	second = LIB
 	start_date = 1822.1.1
 	end_date = 1847.7.26

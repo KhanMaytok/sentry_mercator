@@ -1,10 +1,16 @@
-owner = USA
-controller = USA
+owner = ENG
+controller = ENG
+add_core = ENG
 add_core = HUN
 trade_goods = raw_cattle
 life_rating = 5
 
 # Mercator Europe 1836
+
+1861.4.13 = {
+	remove_core = ENG
+}
+
 1861.4.14 = {
 	owner = HUN
 	controller = HUN

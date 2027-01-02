@@ -1,5 +1,6 @@
-owner = AUS
-controller = AUS
+owner = DEN
+controller = DEN
+add_core = DEN
 add_core = MOD
 add_core = ITA
 trade_goods = raw_grain
@@ -11,6 +12,11 @@ state_building = {
 }
 
 # Mercator Europe 1836
+
+1861.4.13 = {
+	remove_core = DEN
+}
+
 1861.4.14 = {
 	owner = MOD
 	controller = MOD
