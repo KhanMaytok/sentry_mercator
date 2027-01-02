@@ -1,9 +1,15 @@
-owner = CIV
-controller = CIV
+owner = CLM
+controller = CLM
 add_core = BEN
 add_core = ARO
 trade_goods = raw_rubber
 life_rating = 3
+
+1861.4.13 = {
+	owner = CIV
+	controller = CIV
+}
+
 1913.1.1 = {
 	owner = ENG
 	controller = ENG

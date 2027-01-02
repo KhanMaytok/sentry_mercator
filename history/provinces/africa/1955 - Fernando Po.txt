@@ -1,3 +1,5 @@
+owner = CLM
+controller = CLM
 trade_goods = raw_cattle
 life_rating = 5
 

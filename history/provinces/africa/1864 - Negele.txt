@@ -1,3 +1,5 @@
+owner = PEU
+controller = PEU
 add_core = SID
 add_core = ETH
 add_core = SOM

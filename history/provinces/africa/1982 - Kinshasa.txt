@@ -1,3 +1,5 @@
+owner = PEU
+controller = PEU
 add_core = KON
 trade_goods = raw_grain
 life_rating = 5

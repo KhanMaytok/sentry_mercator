@@ -1,3 +1,5 @@
+owner = CLM
+controller = CLM
 add_core = WRL
 add_core = MAJ
 add_core = GEL

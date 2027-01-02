@@ -1,3 +1,5 @@
+owner = CLM
+controller = CLM
 add_core = KAF
 add_core = ETH
 trade_goods = raw_grain

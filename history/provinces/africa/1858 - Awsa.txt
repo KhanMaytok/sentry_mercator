@@ -1,3 +1,5 @@
+owner = CLM
+controller = CLM
 add_core = AWS
 add_core = TIG
 add_core = ETH

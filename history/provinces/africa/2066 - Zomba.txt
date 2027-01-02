@@ -1,7 +1,13 @@
-owner = CIV
-controller = CIV
+owner = PEU
+controller = PEU
 trade_goods = raw_tobacco
 life_rating = 3
+
+1861.4.13 = {
+	owner = CIV
+	controller = CIV
+}
+
 1913.1.1 = {
 	owner = POR
 	controller = POR

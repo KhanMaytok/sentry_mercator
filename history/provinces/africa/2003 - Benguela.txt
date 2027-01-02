@@ -1,3 +1,5 @@
+owner = PEU
+controller = PEU
 trade_goods = raw_tobacco
 life_rating = 5
 

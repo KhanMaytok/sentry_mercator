@@ -1,3 +1,5 @@
+owner = PEU
+controller = PEU
 add_core = MAD
 trade_goods = raw_coffee
 life_rating = 5

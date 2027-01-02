@@ -1,3 +1,5 @@
+owner = PEU
+controller = PEU
 add_core = AGC
 trade_goods = raw_tea
 life_rating = 5

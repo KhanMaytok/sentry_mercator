@@ -1,3 +1,5 @@
+owner = CLM
+controller = CLM
 add_core = SHW
 add_core = GJM
 add_core = GON

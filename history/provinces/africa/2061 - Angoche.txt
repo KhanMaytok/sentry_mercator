@@ -1,3 +1,5 @@
+owner = CLM
+controller = CLM
 add_core = AGC
 trade_goods = raw_tobacco
 life_rating = 5

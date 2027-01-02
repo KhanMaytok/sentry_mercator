@@ -1,3 +1,5 @@
+owner = PEU
+controller = PEU
 add_core = ZUL
 add_core = SAF
 trade_goods = raw_grain

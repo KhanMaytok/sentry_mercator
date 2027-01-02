@@ -1,3 +1,5 @@
+owner = PEU
+controller = PEU
 add_core = MAT
 add_core = TRN
 add_core = SAF

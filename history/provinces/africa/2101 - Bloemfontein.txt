@@ -1,3 +1,5 @@
+owner = PEU
+controller = PEU
 add_core = BSH
 add_core = ORA
 add_core = SAF

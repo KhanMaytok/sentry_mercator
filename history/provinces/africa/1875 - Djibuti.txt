@@ -1,3 +1,5 @@
+owner = CLM
+controller = CLM
 add_core = AWS
 add_core = SOM
 trade_goods = raw_grain

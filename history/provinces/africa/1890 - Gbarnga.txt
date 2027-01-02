@@ -1,8 +1,14 @@
-owner = CIV
-controller = CIV
+owner = CLM
+controller = CLM
 trade_goods = raw_rubber
 life_rating = 3
 add_core = LIB
+
+1861.4.13 = {
+	owner = CIV
+	controller = CIV
+}
+
 1913.1.1 = {
 	owner = LIB
 	controller = LIB
